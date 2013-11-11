@@ -1,6 +1,6 @@
 Table Of Contents:
 
-[[Introduction]]  
+[[Introduction|Home]]  
 [[Virtualbox]]  
 [[Ubuntu]]  
 [[Network]]  
