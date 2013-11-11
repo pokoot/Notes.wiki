@@ -1,30 +1,10 @@
 In software development, Git /ɡɪt/ is a distributed revision control and source code management (SCM) system with an emphasis on speed.
 
-We well be using `github.com` as our scm. Signup and register at [github.com](http://github.com)
+We well be using `github.com` as our scm. Signup and register at [github.com](http://github.com).
 
 ## Install
 
     $ sudo apt-get install git-core
-
-## Configure
-
-> Apache must see your home directory
-
-    $ chmod o+rx /var/www
-
-> What does this means?
-
-`o` = Others
-`+ = Added
-`rx` = Read and Execute
-`~` = Home Directory
-
-
-## Create a shortcut
-
-    $ cd ~
-    $ ln -s /var/www www
-
 
 ## Git Setup
 
@@ -49,7 +29,7 @@ Enter same passphrase again:
       PreferredAuthentications publickey
       IdentityFile ~/.ssh/github
 
-Ctrl-C to finish
+> Ctrl-C to finish
 
 
     $ chmod 700 -R ~./.ssh
@@ -68,4 +48,3 @@ Ctrl-C to finish
 ## Test everything out
 
     ssh -T git@github.com
-
