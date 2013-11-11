@@ -1,6 +1,6 @@
-In software development, Git /ɡɪt/ is a distributed revision control and source code management (SCM) system with an emphasis on speed.
+In software development, Git is a distributed revision control and source code management (SCM) system with an emphasis on speed.
 
-We well be using `github.com` as our scm. Signup and register at [github.com](http://github.com).
+We wIll be using `github` as our scm. Signup and register at [github.com](http://github.com).
 
 ## Install
 
@@ -45,6 +45,6 @@ Enter same passphrase again:
 
     $ cat ~/.ssh/github.pub >> ~/.ssh/authorized_key
 
-## Test everything out
+## Test Everything Out
 
     ssh -T git@github.com
