@@ -2,14 +2,14 @@ This wiki is share compilation of the best well known tools in today's moderm we
 
 ## Prerequisite
 
-The command line is your best friend. Most of modern tools uses command line as a primary input. But don't worry to much about. 
-
-## Development Environment
-
-Since we will be using a virtual box machine, you need to upgrade your computer with better memories. 8 Gigs of ram is recommended.
+A familiarity of Linux command line is an added advantage.
 
 
+## Environment
+
+Since we will be using a virtual box machine, you need to upgrade your computer memory modules.
 
 
-Now, Lets get started.
+
+[[Virtualbox|Now, Lets get started.]]
 
