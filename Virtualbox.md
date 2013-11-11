@@ -8,7 +8,7 @@ Virtual box is a free software tool from Oracle that lets you run any operating 
 
 2. Download Ubuntu Iso file
 
-    `[https://www.ubuntu.com](https://www.virtualbox.org/)`
+    [https://www.ubuntu.com](https://www.virtualbox.org/)
 
 
 
