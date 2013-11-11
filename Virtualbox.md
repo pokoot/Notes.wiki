@@ -17,13 +17,19 @@ Virtual box is a free software tool from Oracle that lets you run any operating 
 
 ![alt text](https://raw.github.com/pokoot/tools/master/images/virtualbox/02.png "Step 2")
 
-> Step 3  
+> **Step 3**  
 
 ![alt text](https://raw.github.com/pokoot/tools/master/images/virtualbox/03.png "Step 3")
 
+> **Step 4**  
+
 ![alt text](https://raw.github.com/pokoot/tools/master/images/virtualbox/04.png "Step 4")
 
+> **Step 3**  
+
 ![alt text](https://raw.github.com/pokoot/tools/master/images/virtualbox/05.png "Step 5")
+
+> **Step 3**  
 
 ![alt text](https://raw.github.com/pokoot/tools/master/images/virtualbox/06.png "Step 6")
 
