@@ -31,6 +31,7 @@ Samba software, is a free, open source implementation of networking protocols to
     $ sudo vim /etc/samba/smb.conf
 
 workgroup = `WORKGROUP`
+
 security = `user`
 
 
