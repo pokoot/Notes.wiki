@@ -1,4 +1,4 @@
-Virtual box is a free software tool from Oracle that lets you run any operating system
+Virtual box is a free software tool from Oracle that lets you run any operating system on top of your operating system.
 
 ## Required Software
 
