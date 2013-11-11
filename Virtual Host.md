@@ -11,8 +11,8 @@ The term Virtual Host refers to the practice of running more than one web site (
 
     <VirtualHost *:80>
             ServerAdmin webmaster@localhost
-        ServerName sample.com
-        ServerAlias www.sample.com
+            ServerName sample.com
+            ServerAlias www.sample.com
 
             DocumentRoot /var/www/sample.com
             <Directory />
@@ -58,7 +58,7 @@ The term Virtual Host refers to the practice of running more than one web site (
     ServerName sandbox
 
 
-## Enable the site
+## Enable the Site
 
     sudo a2ensite sample.com
     sudo a2enmod rewrite
@@ -67,4 +67,8 @@ The term Virtual Host refers to the practice of running more than one web site (
 
     sudo service apache2 restart
 
- 
+##  Edit Windows Host File
+
+> C:\Windows\System32\drivers\etc\hosts
+
+    192.168.1.200 www.sample.com
