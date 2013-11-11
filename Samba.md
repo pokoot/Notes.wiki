@@ -26,7 +26,7 @@ Samba software, is a free, open source implementation of networking protocols to
     $ sudo chmod 775 -Rf /var/www
 
 
-## SMB Configuration
+## Edit SMB Configuration
 
     $ sudo vim /etc/samba/smb.conf
 
@@ -53,7 +53,7 @@ security = `user`
 
     $ sudo service smbd restart
 
-## Access on windows
+## Access on Windows
 
     \\192.168.1.200
     \\sandbox

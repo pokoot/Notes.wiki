@@ -6,7 +6,7 @@ Table of Contents:
 [[Network]]  
 [[Webmin]]  
 [[Samba]]  
-[[Htdocs]]  
+[[Virtual Host]]  
 [[Git]]  
 [[Database]]  
 [[Text Editor]]  
