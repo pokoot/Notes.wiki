@@ -1,23 +1,26 @@
-## Intro
-
 Webmin is a web-based system configuration tool for Unix-like systems. If you suck on system adminstration, this might be the best tool for you. A noted of advice don't install this in production environment.
+
+## Screenshots
+
+![alt text](https://raw.github.com/pokoot/tools/master/images/webmin.png "Webmin")
+
 
 ## Download .deb File
 
 > [http://www.webmin.com/](http://www.webmin.com/)
 
-    $ wget http://prdownloads.sourceforge.net/webadmin/xxx.deb
+    $ wget  http://prdownloads.sourceforge.net/webadmin/webmin_1.660_all.deb
 
 ## Install Debian Package
 
     $ sudo dpkg -i ./webmin_1.660_all.deb
 
-## Force Update Missing Dependecies of Webmin
+## Force Update Dependecies
 
     $ sudo apt-get -f upgrade
 
 ## Access thru your Web Browser
 
-    https://server:10000
+    https://sandbox:10000
 
 
