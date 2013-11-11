@@ -1,5 +1,3 @@
-We need to tell that 
-
 ## Broadcase Ip Address
 
 > [Calculate your broadcast address](http://www.remotemonitoringsystems.ca/broadcast.php)
