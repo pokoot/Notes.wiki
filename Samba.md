@@ -25,7 +25,6 @@ Samba software, is a free, open source implementation of networking protocols to
     $ sudo chown web:web -Rf /var/www
     $ sudo chmod 775 -Rf /var/www
 
-
 ## Add a link to /var/www
 
     $ cd ~ && ln -s /var/www www
