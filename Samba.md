@@ -11,9 +11,9 @@ Samba software, is a free, open source implementation of networking protocols to
 
 ![alt text](https://raw.github.com/pokoot/tools/master/images/samba/02.png "Samba")
 
-## Add Linux Groups
+## Add a Linux Group
 
-    > Syntax: usermod <group> <user>
+> Syntax: usermod <group> <user>
 
     $ groupadd web
     $ usermod -a -G web web
@@ -23,18 +23,18 @@ Samba software, is a free, open source implementation of networking protocols to
 
     $ sudo smbpasswd -a web
     $ sudo chown web:web -Rf /var/www
-    $ sudo chmod `775` -Rf /var/www
+    $ sudo chmod 775 -Rf /var/www
 
 
 ## SMB Configuration
 
     $ sudo vim /etc/samba/smb.conf
 
-    workgroup = `WORKGROUP`
-    security = `user`
+workgroup = `WORKGROUP`
+security = `user`
 
 
-    > Append the code below on smb.conf
+> Append the code below on smb.conf
 
 
     [www]
