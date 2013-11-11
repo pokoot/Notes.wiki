@@ -1,6 +1,8 @@
+We need to tell that 
+
 ## Broadcase Ip Address
 
-> Calculate your broadcast address [(Click Here)](http://www.remotemonitoringsystems.ca/broadcast.php)
+> [Calculate your broadcast address](http://www.remotemonitoringsystems.ca/broadcast.php)
 
 ## Change Ip Address
 
@@ -8,7 +10,8 @@
 
 ## Ipv4
 
-> You might have a hard time here on figuring on what is your ip information, so be patient.
+> You might have a hard time on figuring on what is your ip information, so be patient. 
+> YOur gateway ip address can be found in `ipconfig` of windows shell command.
 
     auto eth0
     iface eth0 inet static
