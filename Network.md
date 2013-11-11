@@ -1,0 +1,28 @@
+## Broadcase Ip Address
+
+    Calculate your broadcast address
+
+    > [http://www.remotemonitoringsystems.ca/broadcast.php](http://www.remotemonitoringsystems.ca/broadcast.php)
+
+## Change Ip Address
+
+    $ sudo vim /etc/network/interfaces
+
+## Ipv4
+
+    > You might have a hard time here on figuring on what is your ip information, so be patient.
+
+    auto eth0
+    iface eth0 inet static
+    address 192.168.1.200
+    netmask 255.255.255.0
+    network 192.198.1.0
+    broadcast 192.168.1.255
+    gateway 192.168.1.254
+    dns-nameservers 8.8.8.8 8.8.4.4
+
+
+## Restart Network
+
+    $ sudo /etc/init.d/networking restart
+

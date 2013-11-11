@@ -1,12 +1,12 @@
 Virtual box is a free software tool from Oracle that lets you run any operating system on top of your operating system.
 
-## Required Software
+## Required Softwares
 
-1. Download a copy of virutal box software
+1. Download a copy of virutal box software.
 
     > [https://www.virtualbox.org](https://www.virtualbox.org/)
 
-2. Download Ubuntu Iso file
+2. Download Ubuntu server .iso file.
 
     > [https://www.ubuntu.com](https://www.virtualbox.org/)
 

@@ -1,4 +1,4 @@
-Table Of Contents:
+Table of Contents:
 
 [[Introduction|Home]]  
 [[Virtualbox]]  
