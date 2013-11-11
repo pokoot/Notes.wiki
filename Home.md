@@ -11,5 +11,5 @@ Since we will be using a virtual box machine, you need to upgrade your computer 
 
 
 
-[[Virtualbox|Now, Lets get started.]]
+Now, Lets get started.
 
