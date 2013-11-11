@@ -1,8 +1,8 @@
 Samba software, is a free, open source implementation of networking protocols to share files between UNIX/Linux and Windows computers.
 
-`S` - Server
-`M` - Message
-`B` - Block
+`S` - Server  
+`M` - Message  
+`B` - Block  
 
 ## Screenshots
 
