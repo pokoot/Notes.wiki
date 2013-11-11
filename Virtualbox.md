@@ -4,11 +4,11 @@ Virtual box is a free software tool from Oracle that lets you run any operating 
 
 1. Download a copy of virutal box software
 
-    `[https://www.virtualbox.org](https://www.virtualbox.org/)`
+    > [https://www.virtualbox.org](https://www.virtualbox.org/)
 
 2. Download Ubuntu Iso file
 
-    [https://www.ubuntu.com](https://www.virtualbox.org/)
+    > [https://www.ubuntu.com](https://www.virtualbox.org/)
 
 
 
@@ -47,7 +47,7 @@ Virtual box is a free software tool from Oracle that lets you run any operating 
 ![alt text](https://raw.github.com/pokoot/tools/master/images/virtualbox/07.png "Step 7")
 
 > **Step 8**  
-> Point your dowloaded .iso file
+> Point your downloaded .iso file
 
 ![alt text](https://raw.github.com/pokoot/tools/master/images/virtualbox/08.png "Step 8")
 
