@@ -10,6 +10,8 @@ Since we will be using a virtual box machine, you need to upgrade your computer 
 
 ## Screenshots
 
+> This is how your development environment will look like.
+
 TODO
 
 
