@@ -11,13 +11,6 @@ Samba software, is a free, open source implementation of networking protocols to
 
 ![alt text](https://raw.github.com/pokoot/tools/master/images/samba/02.png "Samba")
 
-### Add a Linux Group
-
-> Syntax: usermod <group> <user>
-
-    $ groupadd web
-    $ usermod -a -G web web
-    $ chmod -R g+w /var/www
 
 ### Create the Samba Share
 

@@ -19,7 +19,7 @@ Webmin is a web-based system configuration tool for Unix-like systems. If you su
 
     $ sudo apt-get -f upgrade
 
-### Access thru your Web Browser
+### Access Webmin
 
     https://sandbox:10000
 
