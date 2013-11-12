@@ -1,8 +1,34 @@
-The heart of this tutorial.
+The Tools of the Modern Developer.
+
+
+### PHP INI
+
+    Browser Settings:
+    $ sudo vi /etc/php5/apache2/php.ini
+
+    error_reporting= E_ALL | E_STRICT
+    display_errors = On
+    log_errors = on
+    log_errors_max_len = 0
+    error_log = /tmp/php_error.log
+
+
+### Dependecies
+
+    $ sudo apt-get install g++
+    $ sudo apt-get install curl
+    $ sudo apt-get install libssl-dev
+    $ sudo apt-get install apache2-utils
+    $ sudo apt-get install make
+    $ sudo apt-get install rubygem
+    $ sudo apt-get install whois
+    $ sudo apt-get install traceroute
+    $ sudo apt-get install nslookup
+
 
 ### Composer
 
-> http://getcomposer.org/
+> http://getcomposer.org
 
     $ cd /var/www && mkdir composer
     $ curl -sS https://getcomposer.org/installer | php
@@ -10,4 +36,79 @@ The heart of this tutorial.
     $ composer init
 
 
+### Code Sniffer
+
+> http://pear.php.net/package/PHP_CodeSniffer/
+
+    $ pear install PHP_CodeSniffer
+
+
+
+### PHPCS Fixer
+
+> https://github.com/fabpot/PHP-CS-Fixer
+
+    $ sudo curl http://cs.sensiolabs.org/get/php-cs-fixer.phar -o /usr/local/bin/php-cs-fixer 
+    $ sudo chmod 775 /usr/local/bin/php-cs-fixer
+
+
+# PSR
+
+> https://github.com/klaussilveira/phpcs-psr
+
+    $ cd /usr/share/php/PHP/CodeSniffer/Standards
+    $ sudo git clone https://github.com/klaussilveira/phpcs-psr PSR
+    $ phpcs --config-set default_standard PSR
+
+### PHPunit
+
+> http://phpunit.de
+
+    $ wget https://phar.phpunit.de/phpunit.phar
+    $ chmod +x phpunit.phar
+    $ sudo mv phpunit.phar /usr/local/bin/phpunit
+
+
 ### Node.JS
+
+> http://nodejs.org
+
+    $ cd /var/www
+    $ git clone git://github.com/ry/node.git
+    $ cd node
+    $ ./configure
+    $ sudo make
+    $ sudo make install
+    $ sudo make doc
+    $ rm -Rf /var/www/node
+
+    $ node -v
+
+
+### NPM Packages
+
+    $ sudo npm install forever -g
+    $ sudo npm install jshint  -g
+    $ sudo npm install csslint -g
+    $ sudo npm install html-inspector -g
+    $ sudo npm install grunt-cli -g
+    $ sudo npm install bower -g
+    $ sudo npm install less -g
+
+    $ sudo npm install yo -g
+    $ sudo npm install generator-webapp -g
+    $ sudo npm install generator-angular -g
+
+
+### Gems
+
+    $ sudo gem install sass
+    $ sudo gem install compass
+
+
+
+
+
+
+
+
