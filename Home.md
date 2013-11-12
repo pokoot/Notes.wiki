@@ -7,13 +7,3 @@ A familiarity of Linux command line is an added advantage.
 ### Environment
 
 Since we will be using a virtual box machine, you need to upgrade your computer memory modules.
-
-### Screenshots
-
-> This is how your development environment will look like.
-
-TODO
-
-
-> Now, Lets get started.
-
