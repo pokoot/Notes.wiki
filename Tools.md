@@ -108,9 +108,4 @@ The Tools of the Modern Web Developer.
     $ sudo gem install compass
 
 
-
-
-
-
-
-
+ 
