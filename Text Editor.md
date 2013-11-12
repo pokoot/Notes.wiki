@@ -11,7 +11,12 @@ Aside from Vim is a cross platform editor. It is also comes with every Unix dist
 ![alt text](https://raw.github.com/pokoot/vim/master/screenshot.png "vim")
 
 
-### Full Complete Installation
+### Vim Installation Manual
 
 > https://github.com/pokoot/vim
+
+
+### Alternatives
+
+> Sublime Text 3
 
