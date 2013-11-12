@@ -42,7 +42,7 @@ Fast, secure and stylishly simple, the Ubuntu operating system is used by 20 mil
 
 > **Step 9**  
 
-![alt text](https://raw.github.com/pokoot/tools/master/images/ubuntu/9.png "Step 9")
+![alt text](https://raw.github.com/pokoot/tools/master/images/ubuntu/09.png "Step 9")
 
 > **Step 10**  
 
@@ -118,11 +118,3 @@ Fast, secure and stylishly simple, the Ubuntu operating system is used by 20 mil
     $ sudo apt-get update
     $ sudo apt-get upgrade
 
-### Bash Aliases
-
-    rm -f ~/.bash_aliases && curl -Sso ~/.bash_aliases https://raw.github.com/pokoot/workflow/master/.bash_aliases
-
-
-### Directory Colors
-
-    rm -f ~/.dircolors && curl -Sso ~/.dircolors https://raw.github.com/pokoot/workflow/master/.dircolors

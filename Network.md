@@ -25,3 +25,28 @@
 
     $ sudo /etc/init.d/networking restart
 
+### Check Internet
+
+    $ ping www.google.com
+
+
+### Download Putty
+
+> http://www.putty.org/
+
+From now on, you will be connecting to server via ssh putty.
+
+
+### Bash Aliases
+
+    $ rm -f ~/.bash_aliases && curl -Sso ~/.bash_aliases https://raw.github.com/pokoot/workflow/master/.bash_aliases
+
+
+### Directory Colors
+
+    $ rm -f ~/.dircolors && curl -Sso ~/.dircolors https://raw.github.com/pokoot/workflow/master/.dircolors
+
+
+
+
+
