@@ -47,6 +47,7 @@ From now on, you will be connecting to server via ssh putty.
     $ rm -f ~/.dircolors && curl -Sso ~/.dircolors https://raw.github.com/pokoot/tools/master/.dircolors
 
 
-IMPORTANT: To take effect, restart terminal required!
 
+### New CLI
 
+> To take effect. Restart Terminal is required.

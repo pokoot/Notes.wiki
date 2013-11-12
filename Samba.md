@@ -32,8 +32,7 @@ workgroup = `WORKGROUP`
 security = `user`
 
 
-> Append the code below on smb.conf
-
+> Append the code below to smb.conf
 
     [www]
     path = /var/www
