@@ -13,5 +13,5 @@ Aside from Vim is a cross platform editor. It is also comes with every Unix dist
 
 ### Full Complete Installation
 
-> (https://github.com/pokoot/vim)https://github.com/pokoot/vim
+> https://github.com/pokoot/vim
 
