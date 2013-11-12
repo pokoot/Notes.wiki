@@ -1,4 +1,4 @@
-The Tools of the Modern Developer.
+The Tools of the Modern Web Developer.
 
 
 ### PHP INI
@@ -52,7 +52,7 @@ The Tools of the Modern Developer.
     $ sudo chmod 775 /usr/local/bin/php-cs-fixer
 
 
-# PSR
+### PSR
 
 > https://github.com/klaussilveira/phpcs-psr
 
@@ -86,6 +86,8 @@ The Tools of the Modern Developer.
 
 
 ### NPM Packages
+
+> https://npmjs.org/
 
     $ sudo npm install forever -g
     $ sudo npm install jshint  -g
