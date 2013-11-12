@@ -6,6 +6,10 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
 
     $ sudo apt-get install git-core
 
+## Git Config
+
+    $ rm -f ~/.gitconfig &&  curl -Sso ~/.gitconfig https://raw.github.com/pokoot/workflow/master/.gitconfig
+
 ### Git Setup
 
     $ git config --global user.name "Kim"
@@ -44,6 +48,8 @@ Enter same passphrase again:
 ### Authorized the keys
 
     $ cat ~/.ssh/github.pub >> ~/.ssh/authorized_key
+
+
 
 ### Test Everything Out
 

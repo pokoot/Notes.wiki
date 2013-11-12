@@ -106,6 +106,3 @@ The Tools of the Modern Web Developer.
 
     $ sudo gem install sass
     $ sudo gem install compass
-
-
- 
