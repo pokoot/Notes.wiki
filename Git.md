@@ -12,16 +12,14 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
     $ git config --global user.email  "name@gmail.com"
 
 
-## SSH Config
+### SSH Config
 
 
     $ mkdir ~/.ssh && cd .ssh
     $ ssh-keygen -t rsa -C "name@gmail.com"
 
-Enter file in which to save the key (/home/web/.ssh/id_rsa): `github`
-
+Enter file in which to save the key (/home/web/.ssh/id_rsa): `github`  
 Enter passphrase (empty for no passphrase):
-
 Enter same passphrase again:
 
     $ cat >> ~/.ssh/config
