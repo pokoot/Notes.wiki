@@ -6,8 +6,9 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 
 ### Access Phpmyadmin Thru Browser
 
-> http://sandbox/phpmyadmin/
-> http://192.168.1.200/phpmyadmin/
+> http://sandbox/phpmyadmin  
+
+> http://192.168.1.200/phpmyadmin
 
 
 ### Configuration
@@ -16,14 +17,14 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 
     bind-address = 192.168.1.200
 
-    
+
 ### Restart Mysql
 
     $ sudo service mysql restart
 
 ### Connect Via CLI
 
-    $ mysql -u root -p 
+    $ mysql -u root -p
 
 > Enter webdevel as your password
 
