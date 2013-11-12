@@ -1,12 +1,12 @@
-## Broadcase Ip Address
+### Broadcase Ip Address
 
 > [Calculate your broadcast address](http://www.remotemonitoringsystems.ca/broadcast.php)
 
-## Change Ip Address
+### Change Ip Address
 
     $ sudo vim /etc/network/interfaces
 
-## Ipv4
+### Ipv4
 
 > You might have a hard time on figuring on what is your ip information, so be patient. 
 > YOur gateway ip address can be found in `ipconfig` of windows shell command.
@@ -21,7 +21,7 @@
     dns-nameservers 8.8.8.8 8.8.4.4
 
 
-## Restart Network
+### Restart Network
 
     $ sudo /etc/init.d/networking restart
 

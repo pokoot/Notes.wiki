@@ -1,12 +1,12 @@
 The term Virtual Host refers to the practice of running more than one web site (such as website1.com and website2.com) on a single machine.
 
-## Config Template
+### Config Template
 
     $ sudo cp /etc/apache2/sites-available/default /etc/apache2/sites-available/sample.com
 
 
 
-## Configuration Example
+### Configuration Example
 
 
     <VirtualHost *:80>
@@ -53,21 +53,21 @@ The term Virtual Host refers to the practice of running more than one web site (
 
     </VirtualHost>
 
-## Edit httpd.conf
+### Edit httpd.conf
 
     ServerName sandbox
 
 
-## Enable the Site
+### Enable the Site
 
     sudo a2ensite sample.com
     sudo a2enmod rewrite
 
-## Restart Apache
+### Restart Apache
 
     sudo service apache2 restart
 
-##  Edit Windows Host File
+###  Edit Windows Host File
 
 > C:\Windows\System32\drivers\etc\hosts
 
