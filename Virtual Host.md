@@ -1,6 +1,6 @@
 The term Virtual Host refers to the practice of running more than one web site (such as website1.com and website2.com) on a single machine.
 
-## Copy Config
+## Config Template
 
     $ sudo cp /etc/apache2/sites-available/default /etc/apache2/sites-available/sample.com
 

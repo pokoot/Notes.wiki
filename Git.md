@@ -19,7 +19,9 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
     $ ssh-keygen -t rsa -C "name@gmail.com"
 
 Enter file in which to save the key (/home/web/.ssh/id_rsa): `github`
+
 Enter passphrase (empty for no passphrase):
+
 Enter same passphrase again:
 
     $ cat >> ~/.ssh/config
