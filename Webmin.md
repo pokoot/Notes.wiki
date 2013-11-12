@@ -9,7 +9,7 @@ Webmin is a web-based system configuration tool for Unix-like systems. If you su
 
 > [http://www.webmin.com/](http://www.webmin.com/)
 
-    $ wget  http://prdownloads.sourceforge.net/webadmin/webmin_1.660_all.deb
+    $ cd /tmp && wget  http://prdownloads.sourceforge.net/webadmin/webmin_1.660_all.deb
 
 ### Install Debian Package
 
