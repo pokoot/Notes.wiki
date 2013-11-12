@@ -10,5 +10,5 @@ Table of Contents:
 [[Git]]  
 [[Database]]  
 [[Text Editor]]  
-[[PHP Tools]]  
+[[Tools]]  
 [[FAQ]]  
