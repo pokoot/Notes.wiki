@@ -14,7 +14,7 @@ The Tools of the Modern Web Developer.
 
 Change both php.ini for CLI and APACHE
 
-    $ sudo vi /etc/php5/apache2/php.ini
+    $ sudo vi /etc/php5/apache2/php.ini  
 
     error_reporting= E_ALL | E_STRICT
     display_errors = On
@@ -23,7 +23,7 @@ Change both php.ini for CLI and APACHE
     error_log = /tmp/php_apache_error.log
 
 
-    $ sudo vi /etc/php5/cli/php.ini
+    $ sudo vi /etc/php5/cli/php.ini  
 
     error_reporting= E_ALL | E_STRICT
     display_errors = On
