@@ -28,6 +28,9 @@ The term Virtual Host refers to the practice of running more than one web site (
             allow from all
         </Directory>
 
+        ...
+
+
     </VirtualHost>
  
 
