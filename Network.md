@@ -21,6 +21,14 @@
     dns-nameservers 8.8.8.8 8.8.4.4
 
 
+### Resolv.conf
+
+    $ sudo vi /etc/resolv.conf
+
+    nameserver 8.8.8.8
+    nameserver 8.8.4.4
+
+
 ### Restart Network
 
     $ sudo /etc/init.d/networking restart
