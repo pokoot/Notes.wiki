@@ -1,9 +1,12 @@
 The term Virtual Host refers to the practice of running more than one web site (such as website1.com and website2.com) on a single machine.
 
+### Create the Website Directory
+
+    $ mkdir www.sandbox.com
+
 ### Config Template
 
     $ sudo cp /etc/apache2/sites-available/default /etc/apache2/sites-available/www.sandbox.com
-
 
 
 ### Configuration Example
@@ -32,19 +35,21 @@ The term Virtual Host refers to the practice of running more than one web site (
 
 
     </VirtualHost>
- 
+
 
 ### Enable the Site
 
     $ sudo a2ensite www.sandbox.com
+    $ sudo service apache2 reload
     $ sudo a2enmod rewrite
-
-### Restart Apache
-
     $ sudo service apache2 restart
 
-###  Edit Windows Host File
+### Edit Windows Host File
 
 > C:\Windows\System32\drivers\etc\hosts
 
     192.168.1.200 www.sandbox.com
+
+### Test it
+
+> http://www.sandbox.com
