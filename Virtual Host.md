@@ -13,11 +13,9 @@ The term Virtual Host refers to the practice of running more than one web site (
 > Add these values
 
 
-ServerAdmin `webmaster@localhost`  
-
-ServerName `sample.com`  
-
-ServerAlias `www.sample.com`  
+    ServerAdmin **webmaster@localhost**  
+    ServerName **sample.com**  
+    ServerAlias **www.sample.com**  
 
 
 ServerName sample.com  
