@@ -2,28 +2,26 @@ The term Virtual Host refers to the practice of running more than one web site (
 
 ### Config Template
 
-    $ sudo cp /etc/apache2/sites-available/default /etc/apache2/sites-available/sample.com
+    $ sudo cp /etc/apache2/sites-available/default /etc/apache2/sites-available/www.sandbox.com
 
 
 
 ### Configuration Example
 
-    $ sudo vi /etc/apache2/sites-available/sample.com
-
-> Add these values
+    $ sudo vi /etc/apache2/sites-available/www.sandbox.com
 
     <VirtualHost *:80>
         ServerAdmin webmaster@localhost
-        ServerName sample.com
-        ServerAlias www.sample.com
+        ServerName sandbox.com
+        ServerAlias www.sandbox.com
 
-        DocumentRoot /var/www
+        DocumentRoot /var/www/www.sandbox.com
 
         <Directory />
             Options FollowSymLinks
             AllowOverride None
         </Directory>
-        <Directory /var/www/>
+        <Directory /var/www/www.sandbox.com>
             Options Indexes FollowSymLinks MultiViews
             AllowOverride None
             Order allow,deny
@@ -31,24 +29,19 @@ The term Virtual Host refers to the practice of running more than one web site (
         </Directory>
 
     </VirtualHost>
-
-
-### Edit httpd.conf
-
-    ServerName sandbox
-
+ 
 
 ### Enable the Site
 
-    sudo a2ensite sample.com
-    sudo a2enmod rewrite
+    $ sudo a2ensite www.sandbox.com
+    $ sudo a2enmod rewrite
 
 ### Restart Apache
 
-    sudo service apache2 restart
+    $ sudo service apache2 restart
 
 ###  Edit Windows Host File
 
 > C:\Windows\System32\drivers\etc\hosts
 
-    192.168.1.200 www.sample.com
+    192.168.1.200 www.sandbox.com
