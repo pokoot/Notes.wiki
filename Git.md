@@ -12,12 +12,13 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
 
 ### Git Setup
 
+> Replace `name` with your name
+
     $ git config --global user.name "Name"
     $ git config --global user.email  "name@gmail.com"
 
 
 ### SSH Config
-
 
     $ mkdir ~/.ssh && cd .ssh
     $ ssh-keygen -t rsa -C "name@gmail.com"
