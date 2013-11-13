@@ -1,9 +1,18 @@
 The Tools of the Modern Web Developer.
 
 
-### PHP INI
+### PHP  
 
-    Browser Settings:
+    $ rm /var/www/index.html
+    
+    $ cat >> phpinfo.php
+    <?php phpinfo();
+
+> Control C to finish
+
+
+Browser Settings:
+
     $ sudo vi /etc/php5/apache2/php.ini
 
     error_reporting= E_ALL | E_STRICT
