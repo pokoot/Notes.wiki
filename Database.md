@@ -52,10 +52,6 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 ![alt text](https://raw.github.com/pokoot/tools/master/images/phpmyadmin/05.png "Step 5")
 
 
-> **Step 6**  
-
-![alt text](https://raw.github.com/pokoot/tools/master/images/phpmyadmin/06.png "Step 6")
-
 
 ### Access Phpmyadmin Thru Browser
 
