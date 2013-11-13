@@ -12,13 +12,26 @@ The term Virtual Host refers to the practice of running more than one web site (
 
 > Add these values
 
+    <VirtualHost *:80>
+        ServerAdmin webmaster@localhost
+        ServerName sample.com
+        ServerAlias www.sample.com
 
-    ServerAdmin ``webmaster@localhost**``
-    ServerName ``sample.com``
-    ServerAlias ``www.sample.com``
+        DocumentRoot /var/www
 
+        <Directory />
+            Options FollowSymLinks
+            AllowOverride None
+        </Directory>
+        <Directory /var/www/>
+            Options Indexes FollowSymLinks MultiViews
+            AllowOverride None
+            Order allow,deny
+            allow from all
+        </Directory>
 
-ServerName sample.com  
+    </VirtualHost>
+
 
 ### Edit httpd.conf
 
