@@ -44,6 +44,7 @@ Change both php.ini for CLI and APACHE
     $ sudo apt-get install whois
     $ sudo apt-get install traceroute
     $ sudo apt-get install nslookup
+    $ sudo apt-get install php-pear
 
 
 ### Composer
@@ -53,7 +54,6 @@ Change both php.ini for CLI and APACHE
     $ cd /var/www && mkdir composer
     $ curl -sS https://getcomposer.org/installer | php
     $ sudo mv composer.phar /usr/local/bin/composer
-    $ composer init
 
 
 ### Code Sniffer
