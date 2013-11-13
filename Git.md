@@ -23,7 +23,7 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
     $ mkdir ~/.ssh && cd .ssh
     $ ssh-keygen -t rsa -C "name@gmail.com"
 
-Enter file in which to save the key (/home/web/.ssh/id_rsa): `github`  
+Enter file in which to save the key (/home/web/.ssh/id_rsa): `git`  
 Enter passphrase (empty for no passphrase):  
 Enter same passphrase again:  
 
@@ -32,7 +32,7 @@ Enter same passphrase again:
       User git
       Hostname github.com
       PreferredAuthentications publickey
-      IdentityFile ~/.ssh/github
+      IdentityFile ~/.ssh/git
 
 > Ctrl-C to finish
 
@@ -44,11 +44,11 @@ Enter same passphrase again:
 
 ### Add SSH keys to Github.com
 
-    $ cat ~/.ssh/github.pub
+    $ cat ~/.ssh/git.pub
 
 ### Authorized the keys
 
-    $ cat ~/.ssh/github.pub >> ~/.ssh/authorized_key
+    $ cat ~/.ssh/git.pub >> ~/.ssh/authorized_key
 
 
 
