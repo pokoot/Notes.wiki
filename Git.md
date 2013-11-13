@@ -5,6 +5,7 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
 ### Install
 
     $ sudo apt-get install git-core
+    $ sudo apt-get install openssh-client
 
 ## Git Config
 
@@ -37,8 +38,8 @@ Enter same passphrase again:
 > Ctrl-C to finish
 
 
-    $ chmod 700 -R ~./.ssh
-    $ chmod 600 -R ~./.ssh/*
+    $ chmod 700 -R ~/.ssh
+    $ chmod 600 -R ~/.ssh/*
 
 
 
