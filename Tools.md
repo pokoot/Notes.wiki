@@ -60,7 +60,7 @@ Change both php.ini for CLI and APACHE
 
 > http://pear.php.net/package/PHP_CodeSniffer/
 
-    $ pear install PHP_CodeSniffer
+    $ sudo pear install PHP_CodeSniffer
 
 
 
@@ -78,7 +78,7 @@ Change both php.ini for CLI and APACHE
 
     $ cd /usr/share/php/PHP/CodeSniffer/Standards
     $ sudo git clone https://github.com/klaussilveira/phpcs-psr PSR
-    $ phpcs --config-set default_standard PSR
+    $ sudo phpcs --config-set default_standard PSR
 
 ### PHPunit
 
