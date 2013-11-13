@@ -1,17 +1,18 @@
 The Tools of the Modern Web Developer.
 
 
-### PHP  
+### PHP Info
 
     $ rm /var/www/index.html
-    
+
     $ cat >> phpinfo.php
     <?php phpinfo();
 
 > Control C to finish
 
+### Phi.ini 
 
-Browser Settings:
+Change both php.ini for CLI and APACHE
 
     $ sudo vi /etc/php5/apache2/php.ini
 
@@ -19,7 +20,17 @@ Browser Settings:
     display_errors = On
     log_errors = on
     log_errors_max_len = 0
-    error_log = /tmp/php_error.log
+    error_log = /tmp/php_apache_error.log
+
+
+    $ sudo vi /etc/php5/cli/php.ini
+
+    error_reporting= E_ALL | E_STRICT
+    display_errors = On
+    log_errors = on
+    log_errors_max_len = 0
+    error_log = /tmp/php_cli_error.log
+
 
 
 ### Dependecies
