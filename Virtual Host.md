@@ -8,50 +8,17 @@ The term Virtual Host refers to the practice of running more than one web site (
 
 ### Configuration Example
 
+    $ sudo vi /etc/apache2/sites-available/sample.com
 
-    <VirtualHost *:80>
-            ServerAdmin webmaster@localhost
-            ServerName sample.com
-            ServerAlias www.sample.com
+> Add these values
 
-            DocumentRoot /var/www/sample.com
-            <Directory />
-                    Options FollowSymLinks
-                    AllowOverride None
-            </Directory>
-            <Directory /var/www/>
-                    Options Indexes FollowSymLinks MultiViews
-                    AllowOverride None
-                    Order allow,deny
-                    allow from all
-            </Directory>
 
-            ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/
-            <Directory "/usr/lib/cgi-bin">
-                    AllowOverride None
-                    Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
-                    Order allow,deny
-                    Allow from all
-            </Directory>
+ServerAdmin `webmaster@localhost`
+ServerName `sample.com`
+ServerAlias `www.sample.com`
 
-            ErrorLog ${APACHE_LOG_DIR}/error.log
 
-            # Possible values include: debug, info, notice, warn, error, crit,
-            # alert, emerg.
-            LogLevel warn
-
-            CustomLog ${APACHE_LOG_DIR}/access.log combined
-
-        Alias /doc/ "/usr/share/doc/"
-        <Directory "/usr/share/doc/">
-            Options Indexes MultiViews FollowSymLinks
-            AllowOverride None
-            Order deny,allow
-            Deny from all
-            Allow from 127.0.0.0/255.0.0.0 ::1/128
-        </Directory>
-
-    </VirtualHost>
+ServerName sample.com  
 
 ### Edit httpd.conf
 
