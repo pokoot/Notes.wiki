@@ -8,11 +8,11 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
 
 ## Git Config
 
-    $ rm -f ~/.gitconfig &&  curl -Sso ~/.gitconfig https://raw.github.com/pokoot/workflow/master/.gitconfig
+    $ rm -f ~/.gitconfig &&  curl -Sso ~/.gitconfig https://raw.github.com/pokoot/tools/master/.gitconfig
 
 ### Git Setup
 
-    $ git config --global user.name "Kim"
+    $ git config --global user.name "Name"
     $ git config --global user.email  "name@gmail.com"
 
 
