@@ -31,7 +31,7 @@
 
 ### Restart Network
 
-    $ sudo /etc/init.d/networking restart
+    $ sudo service networking restart
 
 ### Check Internet
 
