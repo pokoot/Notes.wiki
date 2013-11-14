@@ -15,17 +15,12 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 
     $ mysql -u root -p
 
-> Enter `webdevel` as your password
-
-
 ### Phpmyadmin
 
     $ sudo apt-get install phpmyadmin
 
 
 ### Screencast
-
-> All password set to `webdevel`
 
 
 > **Step 1**  

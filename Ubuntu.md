@@ -2,9 +2,6 @@
 
 Fast, secure and stylishly simple, the Ubuntu operating system is used by 20 million people worldwide every day.
 
-> All password is `webdevel`
-
-
 > **Step 1**  
 
 ![alt text](https://raw.github.com/pokoot/tools/master/images/ubuntu/01.png "Step 1")
