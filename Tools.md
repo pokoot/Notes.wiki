@@ -12,7 +12,7 @@ The Tools of the Modern Web Developer.
 
 ### Phi.ini 
 
-Change both php.ini for CLI and APACHE
+Change both php.ini for `CLI` and `APACHE`
 
     $ sudo vi /etc/php5/apache2/php.ini  
 
