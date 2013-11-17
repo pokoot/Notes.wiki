@@ -10,7 +10,7 @@ The Tools of the Modern Web Developer.
 
 > Control C to finish
 
-### Phi.ini 
+### Phi.ini
 
 Change both `php.ini` for `CLI` and `APACHE`
 
@@ -47,7 +47,7 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ sudo apt-get install php-pear
 
 
-### Composer
+### Composer - Installer
 
 > http://getcomposer.org
 
@@ -55,6 +55,15 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ curl -sS https://getcomposer.org/installer | php
     $ sudo mv composer.phar /usr/local/bin/composer
 
+    $ composer
+
+
+### Composer - Iniscan
+
+    $ cd ~ && composer global require "psecio/iniscan=dev-master"
+
+    $ iniscan scan --path=/etc/php5/cli/php.ini
+    $ iniscan scan --path=/etc/php5/apache2/php.ini
 
 ### Code Sniffer
 
@@ -62,15 +71,17 @@ Change both `php.ini` for `CLI` and `APACHE`
 
     $ sudo pear install PHP_CodeSniffer
 
+    $ phpcs test.php
 
 
 ### PHPCS Fixer
 
 > https://github.com/fabpot/PHP-CS-Fixer
 
-    $ sudo curl http://cs.sensiolabs.org/get/php-cs-fixer.phar -o /usr/local/bin/php-cs-fixer 
-    $ sudo chmod 775 /usr/local/bin/php-cs-fixer
+    $ sudo curl http://cs.sensiolabs.org/get/php-cs-fixer.phar -o /usr/local/bin/phpcs-fixer 
+    $ sudo chmod 775 /usr/local/bin/phpcs-fixer
 
+    $ phpcs-fixer fix test.php
 
 ### PSR
 
@@ -87,6 +98,8 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ wget https://phar.phpunit.de/phpunit.phar
     $ chmod +x phpunit.phar
     $ sudo mv phpunit.phar /usr/local/bin/phpunit
+
+    $ phpunit
 
 
 ### Node.JS
