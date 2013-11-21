@@ -125,8 +125,9 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ sudo npm install forever -g
     $ sudo npm install jshint  -g
     $ sudo npm install csslint -g
-    $ sudo npm install html-inspector -g    
+    $ sudo npm install html-inspector -g
     $ sudo npm install bower -g
+    $ sudo npm install grunt-cli -g
     $ sudo npm install less -g
 
     $ sudo npm install yo -g
@@ -138,7 +139,4 @@ Change both `php.ini` for `CLI` and `APACHE`
 
     $ sudo gem install sass
     $ sudo gem install compass
-
-
-
-### [[Next >>|Grunt]]
+ 

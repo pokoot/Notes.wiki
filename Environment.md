@@ -16,4 +16,4 @@ Loving your development environment is a good way to start your programming road
 > To take effect. Restart Terminal is required.
 
 
-### [[Next >>|Wemin]]
+### [[Next >>|Webmin]]
