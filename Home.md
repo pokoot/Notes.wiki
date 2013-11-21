@@ -17,7 +17,9 @@ Things that you will learn on this whole process
 - Virtualbox
 - Ubuntu
 - Command Line (CLI)
+- Grunt
+- VIM
 - 
 
 
-# [Virtualbox]
+# [[Virtualbox|NEXT]]
