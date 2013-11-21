@@ -12,4 +12,3 @@ Table of Contents:
 [[Database]]  
 [[Text Editor]]  
 [[Tools]]  
-[[Grunt]]  
