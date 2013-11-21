@@ -19,7 +19,10 @@ Things that you will learn on this whole process
 - Command Line (CLI)
 - Grunt
 - VIM
- 
+- Webmin
+- Samba
+- Nodejs
+- And a lot more ...
 
 
-## [[Next >>|Virtualbox]]  
+### [[Next >>|Virtualbox]]  
