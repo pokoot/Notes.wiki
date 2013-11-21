@@ -55,5 +55,4 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 > http://192.168.1.200/phpmyadmin
 
 
-
-
+### [[Next >>|Text Editor]]

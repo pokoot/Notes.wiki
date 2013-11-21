@@ -14,3 +14,6 @@ Loving your development environment is a good way to start your programming road
 ### New CLI
 
 > To take effect. Restart Terminal is required.
+
+
+### [[Next >>|Wemin]]
