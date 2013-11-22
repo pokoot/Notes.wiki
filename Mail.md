@@ -102,4 +102,10 @@ Exim is a message transfer agent (MTA)
     $ echo "This is a test." | mail -s Testing someone@gmail.com
 
 
+### Check logs
+
+    $ tail -F  /var/log/exim4/mainlog
+
+
+
 ### [[Next >>|Git]]
