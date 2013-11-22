@@ -6,10 +6,10 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
     $ sudo vi /etc/mysql/my.cnf
 
     bind-address = 0.0.0.0
-        
+
     [mysqld]
     log-error = /tmp/mysql_error.log
-    log=/tmp/mysql_query.log
+    log = /tmp/mysql_query.log
     long_query_time = 1
     log-slow-queries = /tmp/mysql_slow_query.log
     log-queries-not-using-indexes
