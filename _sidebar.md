@@ -8,6 +8,7 @@ Table of Contents:
 [[Webmin]]  
 [[Samba]]  
 [[Virtual Host]]  
+[[Mail]]  
 [[Git]]  
 [[Database]]  
 [[Text Editor]]  
