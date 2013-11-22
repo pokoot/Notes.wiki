@@ -5,11 +5,23 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 
     $ sudo vi /etc/mysql/my.cnf
 
-    bind-address = 192.168.1.200
+    bind-address = 0.0.0.0
+        
+    [mysqld]
+    log-error = /tmp/mysql_error.log
+    log=/tmp/mysql_query.log
+    long_query_time = 1
+    log-slow-queries = /tmp/mysql_slow_query.log
+    log-queries-not-using-indexes
 
 ### Restart Mysql
 
     $ sudo service mysql restart
+
+
+### Check if mysql is running and listining to th right ports
+
+    $ sudo netstat -nap | grep mysql
 
 ### Connect Via CLI
 
@@ -53,6 +65,11 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 > http://sandbox/phpmyadmin  
 
 > http://192.168.1.200/phpmyadmin
+
+
+### Alternative Client
+
+> http://www.heidisql.com/
 
 
 ### [[Next >>|Text Editor]]
