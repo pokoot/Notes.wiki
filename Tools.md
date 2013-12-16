@@ -45,6 +45,7 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ sudo apt-get install traceroute
     $ sudo apt-get install nslookup
     $ sudo apt-get install php-pear
+    $ sudo apt-get install php5-curl
 
 
 ### Composer - Installer
