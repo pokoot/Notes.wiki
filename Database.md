@@ -37,26 +37,26 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 
 > **Step 1**  
 
-![alt text](https://raw.github.com/pokoot/tools/master/images/phpmyadmin/01.png "Step 1")
+![alt text](https://raw.github.com/pokoot/Tools/master/images/phpmyadmin/01.png "Step 1")
 
 > **Step 2**  
 
-![alt text](https://raw.github.com/pokoot/tools/master/images/phpmyadmin/02.png "Step 2")
+![alt text](https://raw.github.com/pokoot/Tools/master/images/phpmyadmin/02.png "Step 2")
 
 
 > **Step 3**  
 
-![alt text](https://raw.github.com/pokoot/tools/master/images/phpmyadmin/03.png "Step 3")
+![alt text](https://raw.github.com/pokoot/Tools/master/images/phpmyadmin/03.png "Step 3")
 
 
 > **Step 4**  
 
-![alt text](https://raw.github.com/pokoot/tools/master/images/phpmyadmin/04.png "Step 4")
+![alt text](https://raw.github.com/pokoot/Tools/master/images/phpmyadmin/04.png "Step 4")
 
 
 > **Step 5**  
 
-![alt text](https://raw.github.com/pokoot/tools/master/images/phpmyadmin/05.png "Step 5")
+![alt text](https://raw.github.com/pokoot/Tools/master/images/phpmyadmin/05.png "Step 5")
 
 
 

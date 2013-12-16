@@ -9,7 +9,7 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
 
 ## Git Config
 
-    $ rm -f ~/.gitconfig &&  curl -Sso ~/.gitconfig https://raw.github.com/pokoot/tools/master/.gitconfig
+    $ rm -f ~/.gitconfig &&  curl -Sso ~/.gitconfig https://raw.github.com/pokoot/Tools/master/.gitconfig
 
 ### Git Setup
 

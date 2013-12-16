@@ -6,10 +6,10 @@ Samba software, is a free, open source implementation of networking protocols to
 
 ### Screenshots
 
-![alt text](https://raw.github.com/pokoot/tools/master/images/samba/01.png "Accessing via run")
+![alt text](https://raw.github.com/pokoot/Tools/master/images/samba/01.png "Accessing via run")
 
 
-![alt text](https://raw.github.com/pokoot/tools/master/images/samba/02.png "Samba")
+![alt text](https://raw.github.com/pokoot/Tools/master/images/samba/02.png "Samba")
 
 
 ### Create the Samba Share

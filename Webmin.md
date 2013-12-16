@@ -2,7 +2,7 @@ Webmin is a web-based system configuration tool for Unix-like systems. If you su
 
 ### Screenshots
 
-![alt text](https://raw.github.com/pokoot/tools/master/images/webmin.png "Webmin")
+![alt text](https://raw.github.com/pokoot/Tools/master/images/webmin.png "Webmin")
 
 
 ### Download .deb File
