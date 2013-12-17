@@ -73,6 +73,9 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ sudo pear install PHP_CodeSniffer
 
     $ phpcs test.php
+    $ phpcs --standard=psr test.php
+    $ phpcs --standard=psr1 test.php
+    $ phpcs --standard=psr2 test.php
 
 
 ### PHPCS Fixer
