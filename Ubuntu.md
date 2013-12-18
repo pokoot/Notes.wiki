@@ -1,5 +1,3 @@
-### Ubuntu
-
 Fast, secure and stylishly simple, the Ubuntu operating system is used by 20 million people worldwide every day.
 
 > **Step 1**  
