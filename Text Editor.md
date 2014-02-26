@@ -19,7 +19,7 @@ Aside from Vim is a cross platform editor. It is also comes with every Unix dist
 ### Alternatives
 
 > Sublime Text 3
-
+> PHPStorm
 
 ### [[Next >>|Tools]]
 
