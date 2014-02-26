@@ -1,0 +1,71 @@
+PHP IDE that goes beyond the language.
+
+
+### Plugins
+
+Here are some of the plugins that I do like personally. 
+
+- Symfony 2 
+- NodeJS 
+- Markdown 
+- Handlebards/Mustache 
+- PHPUnit code coverage 
+- RegexxpTester 
+- Grep Console 
+- Dummy TextEditor 
+
+
+### IDE Settings
+
+- `Appearance` 
+  - (check) Show tool window bars
+
+- `Editor`
+  - Strip trailing spaces on Save: All
+  - `Colors & Fonts` 
+    - Scheme: Monakai Edited
+        - `Font`
+            - Size: 16
+        - `General`
+            - Background (#000B28)
+  - `Editor Tabs`
+    - (check) Mark modified tabs with asterisk
+- `Updates`
+  - (uncheck) Check for updates in channel 
+- `Usage Statistics` 
+  - (uncheck) Allow to send usages statistics to JetBrains s.r.o
+
+
+### Project Settings
+
+- `Code Style`
+  - Manage > Save as ... > Fig Standards 
+  - `General`
+    - Line separator (for new files): Unix and OS X(\n) 
+    - Right margin (column): 120
+    - Tab size: 4
+  - `PHP` 
+    - Default > Set from ... > Predefined Style > PSR1/PSR2
+- `File Encoding` 
+    - IDE Encoding: UTF-8
+    - Project Encoding: UTF-8
+- `Inspections`
+    - `PHP` 
+      - `PHPDoc` 
+        - (check) Missing @return tag
+        - (check) Missing @throws tag(s)
+        - (check) Missing PHPDoc comment
+        - (check) PHPDoc comment matches function/method signature
+- `Javascript`
+  - `Code Quality Tools`
+    - `JSlint`
+      - (check) Enable
+    - `JSHint`
+      - (uncheck) Enable
+- `PHP`
+  - PHP language level: 5.4
+  - Interpreter: Xampp or Wamp
+- `SSH Terminal`
+  - Deployment server: Sandbox (Server to be configured)
+- `Symonyfony 2 Plugin`
+  - (check) Enable plugin for this project
