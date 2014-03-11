@@ -1,4 +1,6 @@
-(LINUX) Table of Contents:
+Table of Contents: 
+
+LINUX
 
 [[Introduction|Home]]  
 [[Virtualbox]]  
