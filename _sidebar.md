@@ -18,4 +18,4 @@ LINUX
 
 WINDOWS 
 
-[[Text Editor|PHPStorm]]  
+[[PHPStorm]]  
