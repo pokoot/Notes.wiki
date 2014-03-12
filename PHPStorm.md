@@ -78,5 +78,14 @@ Here are some of the plugins that I do like personally.
 - `Browse Bookmarks` : `Shift-F11`
 - `Navigate a project or file` : `Ctrl - N` 
 - `Close a window` : `Ctrl-F4`
+- `Code Suggestion/Information` : `Alt-Enter`
+- `Switching between tabs` : `Alt-Arrow`
+- `Switching between tabs and other windows` : `Ctrl-Tab`
+- `Code Refactor` : `Ctrl-Alt-M`
+
+
+
+
+
 
 
