@@ -82,7 +82,8 @@ Here are some of the plugins that I do like personally.
 - `Switching between tabs` : `Alt-Arrow`
 - `Switching between tabs and other windows` : `Ctrl-Tab`
 - `Code Refactor` : `Ctrl-Alt-M`
-
+- `Surround With` : `Ctrl-T`
+- `Optimize Imports` : `Ctrl-Alt-O`
 
 
 
