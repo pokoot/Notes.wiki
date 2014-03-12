@@ -72,18 +72,19 @@ Here are some of the plugins that I do like personally.
 
 ### Tips and Tricks
 
-- `Access All Shortcuts` : `Ctrl-Shift-A`
-- `Access Settings` : `Ctrl-S`
+- `Access All Shortcuts` : `Ctrl+Shift+A`
+- `Access Settings` : `Ctrl+S`
 - `Bookmarks` : `F11`
-- `Browse Bookmarks` : `Shift-F11`
-- `Navigate a project or file` : `Ctrl - N` 
-- `Close a window` : `Ctrl-F4`
-- `Code Suggestion/Information` : `Alt-Enter`
-- `Switching between tabs` : `Alt-Arrow`
-- `Switching between tabs and other windows` : `Ctrl-Tab`
-- `Code Refactor` : `Ctrl-Alt-M`
-- `Surround With` : `Ctrl-T`
-- `Optimize Imports` : `Ctrl-Alt-O`
+- `Browse Bookmarks` : `Shift+F11`
+- `Navigate a project or file` : `Ctrl+N` 
+- `Close a window` : `Ctrl+F4`
+- `Code Suggestion/Information` : `Alt+Enter`
+- `Switching between tabs` : `Alt+Arrow`
+- `Switching between tabs and other windows` : `Ctrl+Tab`
+- `Code Refactor` : `Ctrl+Alt+M`
+- `Surround With` : `Ctrl+T`
+- `Optimize Imports` : `Ctrl+Alt+O`
+- `Conditional Debug` : `Ctrl+Shift+F8`
 
 
 
