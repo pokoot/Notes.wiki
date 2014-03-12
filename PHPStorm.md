@@ -69,3 +69,14 @@ Here are some of the plugins that I do like personally.
   - Deployment server: Sandbox (Server to be configured)
 - `Symonyfony 2 Plugin`
   - (check) Enable plugin for this project
+
+### Tips and Tricks
+
+- `Access All Shortcuts` : `Ctrl-Shift-A`
+- `Access Settings` : `Ctrl-S`
+- `Bookmarks` : `F11`
+- `Browse Bookmarks` : `Shift-F11`
+- `Navigate a project or file` : `Ctrl - N` 
+- `Close a window` : `Ctrl-F4`
+
+
