@@ -64,9 +64,11 @@ Here are some of the plugins that I do like personally.
       - (check) Enable
     - `JSHint`
       - (uncheck) Enable
+- `Phing`
+    - Path to Phing executable: C:\BIN\phing-latest.phar
 - `PHP`
   - PHP language level: 5.4
-  - Interpreter: Xampp or Wamp
+  - Interpreter: Wamp (5.4.3)
 - `SSH Terminal`
   - Deployment server: Sandbox (Server to be configured)
 - `Symonyfony 2 Plugin`
