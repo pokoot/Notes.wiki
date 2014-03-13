@@ -14,6 +14,7 @@ Here are some of the plugins that I do like personally.
 - Grep Console 
 - Dummy TextEditor 
 - Live Edit
+- JSTestDriver
 
 ### IDE Settings
 
