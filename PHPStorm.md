@@ -13,7 +13,7 @@ Here are some of the plugins that I do like personally.
 - RegexxpTester 
 - Grep Console 
 - Dummy TextEditor 
-
+- Live Edit
 
 ### IDE Settings
 
