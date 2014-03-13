@@ -46,6 +46,8 @@ Here are some of the plugins that I do like personally.
     - Tab size: 4
   - `PHP` 
     - Default > Set from ... > Predefined Style > PSR1/PSR2
+- `Command Line Tool Support`
+    - Add > Choose Tool > Composer > Global 
 - `File Encoding` 
     - IDE Encoding: UTF-8
     - Project Encoding: UTF-8
