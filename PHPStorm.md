@@ -69,6 +69,13 @@ Here are some of the plugins that I do like personally.
 - `PHP`
   - PHP language level: 5.4
   - Interpreter: Wamp (5.4.3)
+  - `Servers`
+      - Name: Wamp, Host: 127.0.0.1, Port: 80, Debugger: XDebug
+  - `Composer`
+      - Path to composer.phar: C:\BIN\composer.phar
+  - `PHPUnit`
+      - Path to phpunit.phar: C:\BIN\phpunit.phar
+   
 - `SSH Terminal`
   - Deployment server: Sandbox (Server to be configured)
 - `Symonyfony 2 Plugin`
