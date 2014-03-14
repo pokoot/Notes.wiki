@@ -15,6 +15,8 @@ Here are some of the plugins that I do like personally.
 - Dummy TextEditor 
 - Live Edit
 - JSTestDriver
+- Key Promoter
+- Spell Checker
 
 ### IDE Settings
 
