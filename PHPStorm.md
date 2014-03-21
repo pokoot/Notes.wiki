@@ -51,6 +51,8 @@ Here are some of the plugins that I do like personally.
     - Default > Set from ... > Predefined Style > PSR1/PSR2
 - `Command Line Tool Support`
     - Add > Choose Tool > Composer > Global 
+- `Deployment` 
+    - Options > Upload changed filed files automatically to the default server: On explicit action (Ctrl+s)
 - `File Encoding` 
     - IDE Encoding: UTF-8
     - Project Encoding: UTF-8
