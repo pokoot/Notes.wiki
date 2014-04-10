@@ -32,7 +32,11 @@ Here are some of the plugins that I do like personally.
         - `General`
             - Background (#000B28)
   - `Editor Tabs`
+    - Placement: left
     - (check) Mark modified tabs with asterisk
+    - (check) Show tabs in single row
+
+
 - `Updates`
   - (uncheck) Check for updates in channel 
 - `Usage Statistics` 
