@@ -105,7 +105,7 @@ Here are some of the plugins that I do like personally.
 - Surround With : `Ctrl`+`T`
 - Optimize Imports : `Ctrl`+`Alt`+`O`
 - Conditional Debug : `Ctrl`+`Shift`+`F8`
-- Comment 1 linke: `Ctrl` + `/`
+- Comment lines: `Ctrl` + `/`
 
 
 
