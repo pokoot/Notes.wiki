@@ -35,6 +35,7 @@ Here are some of the plugins that I do like personally.
     - Placement: left
     - (check) Mark modified tabs with asterisk
     - (check) Show tabs in single row
+    - Tab limit: 30
 
 
 - `Updates`
