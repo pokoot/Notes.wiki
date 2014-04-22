@@ -32,10 +32,10 @@ Here are some of the plugins that I do like personally.
         - `General`
             - Background (#000B28)
   - `Editor Tabs`
-    - Placement: left
+    - Placement: top
     - (check) Mark modified tabs with asterisk
     - (check) Show tabs in single row
-    - Tab limit: 30
+    - Tab limit: 10
 
 
 - `Updates`
