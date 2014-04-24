@@ -54,6 +54,12 @@ Here are some of the plugins that I do like personally.
     - Tab size: 4
   - `PHP` 
     - Default > Set from ... > Predefined Style > PSR1/PSR2
+    - Other
+       - (check) Align key-value pairs
+       - (check) Align consecutive assignments
+    - PHPDoc
+       - (check) Blank lines around parameters
+       - (check) Blank line before the first tag
 - `Command Line Tool Support`
     - Add > Choose Tool > Composer > Global 
 - `Deployment` 
