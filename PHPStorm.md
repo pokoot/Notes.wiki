@@ -97,6 +97,10 @@ Here are some of the plugins that I do like personally.
 - `Symonyfony 2 Plugin`
   - (check) Enable plugin for this project
 
+### Custom Shortcuts Keymap
+- Main menu > Window > Editor tabs > Close : `Ctrl`+`W`
+
+
 ### Tips and Tricks
 
 - Access All Shortcuts : `Ctrl`+`Shift`+`A`
