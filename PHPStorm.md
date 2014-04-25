@@ -99,6 +99,9 @@ Here are some of the plugins that I do like personally.
 
 ### Custom Shortcuts Keymap
 - Main menu > Window > Editor tabs > Close : `Ctrl`+`W`
+- Main menu > View > Tool Window > Structure : `Alt`+`2`
+- Main menu > View > Tool Window > Favorites : `Alt`+`3`
+- Main menu > View > Tool Window > Terminal: `Alt`+`4`
 
 
 ### Tips and Tricks
