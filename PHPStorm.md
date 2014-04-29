@@ -18,30 +18,6 @@ Here are some of the plugins that I do like personally.
 - Key Promoter
 - Spell Checker
 
-### IDE Settings
-
-- `Appearance` 
-  - (check) Show tool window bars
-
-- `Editor`
-  - Strip trailing spaces on Save: All
-  - `Colors & Fonts` 
-    - Scheme: Monakai Edited
-        - `Font`
-            - Size: 16
-        - `General`
-            - Background (#000B28)
-  - `Editor Tabs`
-    - Placement: top
-    - (check) Mark modified tabs with asterisk
-    - (check) Show tabs in single row
-    - Tab limit: 10
-
-
-- `Updates`
-  - (uncheck) Check for updates in channel 
-- `Usage Statistics` 
-  - (uncheck) Allow to send usages statistics to JetBrains s.r.o
 
 
 ### Project Settings
@@ -97,11 +73,49 @@ Here are some of the plugins that I do like personally.
 - `Symonyfony 2 Plugin`
   - (check) Enable plugin for this project
 
+
+
+### IDE Settings
+
+- `Appearance` 
+  - (check) Show tool window bars
+
+- `Editor`
+  - Strip trailing spaces on Save: All
+  - `Colors & Fonts` 
+    - Scheme: Monakai Edited
+        - `Font`
+            - Size: 16
+        - `General`
+            - Background (#000B28)
+            - Search result (#FF0000)
+            - Search result (write access) (#FF0000)
+            - Identifier under caret (#FF0000)
+            - Identifier under caret (write) (#FF0000)
+            - Text search result (#FF0000)
+            - Unknown symbol (#FF0000)
+            - Selection background (#FF0000)
+       
+
+  - `Editor Tabs`
+    - Placement: top
+    - (check) Mark modified tabs with asterisk
+    - (check) Show tabs in single row
+    - Tab limit: 10
+
+- `Updates`
+  - (uncheck) Check for updates in channel 
+- `Usage Statistics` 
+  - (uncheck) Allow to send usages statistics to JetBrains s.r.o
+
+
+
 ### Custom Shortcuts Keymap
 - Main menu > Window > Editor tabs > Close : `Ctrl`+`W`
 - Main menu > View > Tool Window > Structure : `Alt`+`2`
 - Main menu > View > Tool Window > Favorites : `Alt`+`3`
 - Main menu > View > Tool Window > Terminal: `Alt`+`4`
+
 
 
 ### Tips and Tricks
@@ -120,9 +134,3 @@ Here are some of the plugins that I do like personally.
 - Optimize Imports : `Ctrl`+`Alt`+`O`
 - Conditional Debug : `Ctrl`+`Shift`+`F8`
 - Comment lines: `Ctrl` + `/`
-
-
-
-
-
-
