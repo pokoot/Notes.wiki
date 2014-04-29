@@ -94,7 +94,6 @@ Here are some of the plugins that I do like personally.
             - Identifier under caret (write) (#FF0000)
             - Text search result (#FF0000)
             - Unknown symbol (#FF0000)
-            - Selection background (#FF0000)
        
 
   - `Editor Tabs`
