@@ -88,12 +88,12 @@ Here are some of the plugins that I do like personally.
             - Size: 16
         - `General`
             - Background (#000B28)
-            - Search result (#FF0000)
-            - Search result (write access) (#FF0000)
-            - Identifier under caret (#FF0000)
-            - Identifier under caret (write) (#FF0000)
-            - Text search result (#FF0000)
-            - Unknown symbol (#FF0000)
+            - Search result (#2050D0)
+            - Search result (write access) (#2050D0)
+            - Identifier under caret (#2050D0)
+            - Identifier under caret (write) (#2050D0)
+            - Text search result (#2050D0)
+            - Unknown symbol (#2050D0)
        
 
   - `Editor Tabs`
