@@ -114,6 +114,8 @@ Here are some of the plugins that I do like personally.
 - Main menu > View > Tool Window > Structure : `Alt`+`2`
 - Main menu > View > Tool Window > Favorites : `Alt`+`3`
 - Main menu > View > Tool Window > Terminal: `Alt`+`4`
+- Main menu > Window > Editor Tabs > Select Next Tab : `Ctrl`+`Tab`
+- Main menu > Window > Editor Tabs > Select Previous Tab : `Ctrl`+`Shift`+`Tab`
 
 
 
