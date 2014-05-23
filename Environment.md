@@ -3,7 +3,7 @@ Loving your development environment is a good way to start your programming road
 
 ### Bash Aliases
 
-    $ rm -f ~/.bash_aliases && curl -Sso ~/.bash_aliases https://raw.github.com/pokoot/Tools/master/.bash_aliases
+    $ rm -f ~/.bash_aliases && curl -Sso ~/.bash_aliases https://raw.githubusercontent.com/pokoot/Tools/master/.bash_aliases
 
 
 ### Directory Colors
