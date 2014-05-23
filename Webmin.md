@@ -9,11 +9,11 @@ Webmin is a web-based system configuration tool for Unix-like systems. If you su
 
 > [http://www.webmin.com/](http://www.webmin.com/)
 
-    $ cd /tmp && wget  http://prdownloads.sourceforge.net/webadmin/webmin_1.660_all.deb
+    $ cd /tmp && wget  http://prdownloads.sourceforge.net/webadmin/webmin_1.690_all.deb
 
 ### Install Debian Package
 
-    $ sudo dpkg -i ./webmin_1.660_all.deb
+    $ sudo dpkg -i ./webmin_1.690_all.deb
 
 ### Force Update Dependecies
 
