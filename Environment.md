@@ -8,7 +8,7 @@ Loving your development environment is a good way to start your programming road
 
 ### Directory Colors
 
-    $ rm -f ~/.dircolors && curl -Sso ~/.dircolors https://raw.github.com/pokoot/Tools/master/.dircolors
+    $ rm -f ~/.dircolors && curl -Sso ~/.dircolors https://raw.githubusercontent.com/pokoot/Tools/master/.dircolors
 
 
 ### New CLI
