@@ -15,12 +15,12 @@ Samba software, is a free, open source implementation of networking protocols to
 ### Create the Samba Share
 
     $ sudo smbpasswd -a web
-    $ sudo chown web:web -Rf /var/www
-    $ sudo chmod 775 -Rf /var/www
+    $ sudo chown web:web -Rf /var/www/html
+    $ sudo chmod 775 -Rf /var/www/html
 
-### Add a link to /var/www
+### Add a link to /var/www/html
 
-    $ cd ~ && ln -s /var/www www
+    $ cd ~ && ln -s /var/www/html www
 
 
 ### Edit SMB Configuration
@@ -35,7 +35,7 @@ security = `user`
 > Append the code below to smb.conf
 
     [www]
-    path = /var/www
+    path = /var/www/html
     available = yes
     valid users = web
     browsable = yes
