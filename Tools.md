@@ -3,7 +3,7 @@ The Tools of the Modern Web Developer.
 
 ### PHP Info
 
-    $ rm /var/www/index.html
+    $ rm /var/www/html/index.html
 
     $ cat >> phpinfo.php
     <?php phpinfo();
