@@ -6,7 +6,7 @@ The term Virtual Host refers to the practice of running more than one web site (
 
 ### Config Template
 
-    $ sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/www.sandbox.com
+    $ sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/www.sandbox.com.conf
 
 
 ### Configuration Example
