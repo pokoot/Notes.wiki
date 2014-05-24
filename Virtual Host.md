@@ -1,6 +1,6 @@
 The term Virtual Host refers to the practice of running more than one web site (such as website1.com and website2.com) on a single machine.
 
-### Create the Website Directory
+### Create the Website Directory Under /var/www/html
 
     $ mkdir www.sandbox.com
 
