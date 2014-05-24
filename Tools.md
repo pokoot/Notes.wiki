@@ -52,7 +52,7 @@ Change both `php.ini` for `CLI` and `APACHE`
 
 > http://getcomposer.org
 
-    $ cd /var/www && mkdir composer
+    $ cd /var/www/html && mkdir composer
     $ curl -sS https://getcomposer.org/installer | php
     $ sudo mv composer.phar /usr/local/bin/composer
 
@@ -110,7 +110,7 @@ Change both `php.ini` for `CLI` and `APACHE`
 
 > http://nodejs.org
 
-    $ cd /var/www
+    $ cd /var/www/html
     $ git clone git://github.com/ry/node.git
     $ cd node
     $ ./configure
