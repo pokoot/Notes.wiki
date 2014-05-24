@@ -87,7 +87,7 @@ Change both `php.ini` for `CLI` and `APACHE`
 
     $ phpcs-fixer fix test.php
 
-### PSR
+### PSR (Broken Repo?)
 
 > https://github.com/klaussilveira/phpcs-psr
 
