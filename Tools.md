@@ -40,7 +40,7 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ sudo apt-get install libssl-dev
     $ sudo apt-get install apache2-utils
     $ sudo apt-get install make
-    $ sudo apt-get install rubygems
+    $ sudo apt-get install ruby
     $ sudo apt-get install whois
     $ sudo apt-get install traceroute
     $ sudo apt-get install nslookup
