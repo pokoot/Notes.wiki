@@ -18,21 +18,18 @@ The term Virtual Host refers to the practice of running more than one web site (
         ServerName sandbox.com
         ServerAlias www.sandbox.com
 
-        DocumentRoot /var/www/www.sandbox.com
+        DocumentRoot /var/www/html/www.sandbox.com
 
         <Directory />
             Options FollowSymLinks
             AllowOverride None
         </Directory>
-        <Directory /var/www/www.sandbox.com>
+        <Directory /var/www/html/www.sandbox.com>
             Options Indexes FollowSymLinks MultiViews
             AllowOverride None
             Order allow,deny
             allow from all
         </Directory>
-
-        ...
-
 
     </VirtualHost>
 
