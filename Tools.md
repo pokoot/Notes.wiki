@@ -151,8 +151,15 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ sudo apt-get update
     $ sudo apt-get install mongodb-org
 
-    Starting Mongo DB 
-    $ sudo mongod --smallfiles  
+Starting Mongo DB 
+$ sudo mongod --smallfiles  
+
+Common mongodb commands
+$ sudo service mongod start
+$ sudo service mongod stop
+$ sudo service mongod restart
+
+Log File location 
     
     
 
