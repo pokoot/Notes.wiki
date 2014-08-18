@@ -15,7 +15,7 @@ LINUX
 [[Database]]  
 [[Text Editor]]  
 [[Tools]]  
-[[MongoDB]]  
+[[Mongo DB]]  
 
 WINDOWS 
 
