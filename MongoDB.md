@@ -20,6 +20,17 @@
     /var/log/mongodb/mongod.log    
     
 
-### 
+### Loading a Data
+
+    $ mongo 127.0.0.1/users data.js 
+
+
+### Common Queries Command 
+
+    db.users.find();
+    db.users.find().forEach(printjson);
+
+
+
 
 
