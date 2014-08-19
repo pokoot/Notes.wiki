@@ -32,7 +32,22 @@
     db.users.find({ email : "pokoot@gmail.com" });
     db.users.findOne({ email: "pokoot@gmail.com"}).name;
 
-    db.links.find({tags : 'websites'}).forEach(printjson);
+    db.links.find({tags : 'tutorials'}).forEach(printjson);
+
+    // Find with specific fields
+    db.links.find({favourites: 100}, {title: 1, url: true});
+
+    // Exclude specific fields
+    db.links.find({favourites: 100}, {title: 0});
+
+
+   
+
+
+   
+
+
+    
 
 
 
