@@ -66,27 +66,24 @@
     // Mod and Not
     db.links.find( { favourites: { $not: $mod: [5,0] }}} . {title: 1, favourites: 1, _id: 0});
     
-
+    // ElementMatch
+    db.links.find({ logins: { $elemMatch: { at: { $lt: new Date(2012,3,30)} } } }, { name: 1, logins:1} )
     
 
+### Making Where More Complex
 
+    // Where
+    db.users.find( {$where: 'this.name.first === "John"'} )
 
-    
+    db.users.find( {$where: 'this.name.first === "John"'} , age: 30 ) 
 
+    var f = function(){ return this.name.first === "John" };
+    db.user.find(f);
 
-    
+    db.users.find( { $where: f });    
+
 
    
-
-
-
-    
-      
-
-
-   
-
-
     
 
 
@@ -95,7 +92,6 @@
 
  
     
-
 
 
 
