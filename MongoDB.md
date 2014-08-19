@@ -35,7 +35,7 @@
     db.links.find({tags : 'tutorials'}).forEach(printjson);
 
     // Find with specific fields
-    db.links.find({favourites: 100}, {title: 1, url: true});
+    db.links.find({favourites: 100}, {title: 1, url: 1, _id: 0 });
 
     // Exclude specific fields
     db.links.find({favourites: 100}, {title: 0});
