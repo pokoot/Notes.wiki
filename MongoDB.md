@@ -54,6 +54,11 @@
     // All - needs to satisfy all conditions 
     db.links.find({ 'name.first' : { $all : ['John' , 'Jane' ]}, { 'name.first' : 1})
 
+    // Not Equal
+    db.links.find({ tags : { $ne : 'code'}, { 'title' : 1, tags: 1});
+
+    // Or and Nor
+    db.users.find({ $or: [{'name.first' : 'John'}, {'name.last' : 'Doe' }] }, { name: 1});
 
     
 
@@ -79,7 +84,6 @@
 
  
     
-
 
 
 
