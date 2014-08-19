@@ -15,7 +15,7 @@
     $ sudo service mongod stop
     $ sudo service mongod restart
 
-### Log File location 
+### Log File Location 
     
     /var/log/mongodb/mongod.log    
     
