@@ -30,7 +30,10 @@
     db.users.find();
     db.users.find().forEach(printjson);
     db.users.find({ email : "pokoot@gmail.com" });
+    db.users.findOne({ email: "pokoot@gmail.com"}).name;
+
     db.links.find({tags : 'websites'}).forEach(printjson);
+
 
 
     
