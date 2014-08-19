@@ -97,7 +97,14 @@
     })
 
 
-   
+### Regular expression
+    
+    db.links.find( {title: /test\+$/ } , {title: 1});   
+    db.links.find( {title: { $regex: /test\+$/ } }, {title: 1} );   
+
+
+
+
     
 
 
