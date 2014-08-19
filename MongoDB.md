@@ -114,9 +114,27 @@
     db.blinks.find( {} , { title: 1, _id: 0}).sort( { title: 1 });
     db.blinks.find( {} , { title: 1, favourites: 1, _id: 0}).sort( {favourites: -1 , title: 1});
 
-### Limit N Documentents
+### Limit N Documents
 
-   db.blinks.find( {} , { title: 1, favourites: 1, _id: 0}).sort( {favourites: -}).limit(10);
+    db.blinks.find( {} , { title: 1, favourites: 1, _id: 0}).sort( {favourites: -}).limit(10);
+
+
+### Pagination example
+
+    // Page 1
+    db.links.find({}, {title: 1, _id: 0}).skip(0 * 3).limit(3);
+   
+    // Page 2
+    db.links.find({}, {title: 1, _id: 0}).skip(1 * 3).limit(3);
+
+
+
+
+
+
+
+
+
 
 
 
@@ -143,5 +161,4 @@
 
  
     
-
 
