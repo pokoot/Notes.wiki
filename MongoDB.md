@@ -82,6 +82,20 @@
 
     db.users.find( { $where: f });    
 
+### Distinct
+   
+    db.links.distinct('url');
+    db.links.distinct('favourites');
+
+### Group
+
+    db.links.group({ 
+        key: { userId: true },
+        initial: { favCount: 0 },
+        reduce: function (doc, o) { o.favCount += doc.favourites }, 
+        finalize: function(o) { o.name = db.users.findOne({ _id: o.userId}).name; }} ) }
+    })
+
 
    
     
