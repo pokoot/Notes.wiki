@@ -31,11 +31,13 @@
     db.users.find().forEach(printjson);
     db.users.find({ email : "pokoot@gmail.com" });
     db.users.findOne({ email: "pokoot@gmail.com"}).name;
+    db.users.findOne({ 'name.first' : 'Kim'});
 
     db.links.find({tags : 'tutorials'}).forEach(printjson);
 
     // Find with specific fields
     db.links.find({favourites: 100}, {title: 1, url: 1, _id: 0 });
+    db.users.findOne({ 'name.first' : 'Kim'} , { 'name.last' : 1});
 
     // Exclude specific fields
     db.links.find({favourites: 100}, {title: 0});
