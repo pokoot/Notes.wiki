@@ -103,6 +103,32 @@
     db.links.find( {title: { $regex: /test\+$/ } }, {title: 1} );   
     db.links.find( {title: { $regex: /test\+$/ , $ne: "sample" } }, {title: 1} );   
 
+### Count
+
+    db.users.find({ 'name.first' : "John"}).count();
+    db.users.count({ 'name.first' : "John"});
+
+
+### Ordering (1) Ascending (-1) Descending
+
+    db.blinks.find( {} , { title: 1, _id: 0}).sort( { title: 1 });
+    db.blinks.find( {} , { title: 1, favourites: 1, _id: 0}).sort( {favourites: -1 , title: 1});
+
+### Limit N Documentents
+
+   db.blinks.find( {} , { title: 1, favourites: 1, _id: 0}).sort( {favourites: -}).limit(10);
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -117,6 +143,5 @@
 
  
     
-
 
 
