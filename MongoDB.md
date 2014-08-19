@@ -9,7 +9,7 @@
     
     $ sudo mongod --smallfiles  
 
-### Common Commands
+### Common Administration Commands
 
     $ sudo service mongod start
     $ sudo service mongod stop
@@ -20,5 +20,6 @@
     /var/log/mongodb/mongod.log    
     
 
+### 
 
 
