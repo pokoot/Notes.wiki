@@ -42,8 +42,30 @@
     // Exclude specific fields
     db.links.find({favourites: 100}, {title: 0});
 
+### Advance Queries
+
+    // Operators
+    db.links.find({ favourites : { $gt: 50 }, {title: 1, favourites: 1 , _id: 0} });
+    db.links.find({ favourites : { $gt: 100 , $lt: 300 }, {title: 1, favourites: 1 , _id: 0} });
+
+    // In Array ( $in ) and Not In Array ( $nin)
+    db.links.find({ 'name.first' : { $in : ['John' , 'Jane' ]}, { 'name.first' : 1})
+
+    // All - needs to satisfy all conditions 
+    db.links.find({ 'name.first' : { $all : ['John' , 'Jane' ]}, { 'name.first' : 1})
+
+
+    
+
+
+    
 
    
+
+
+
+    
+      
 
 
    
