@@ -119,7 +119,7 @@
     db.blinks.find( {} , { title: 1, favourites: 1, _id: 0}).sort( {favourites: -}).limit(10);
 
 
-### Pagination example
+### Pagination Example
 
     // Page 1
     db.links.find({}, {title: 1, _id: 0}).skip(0 * 3).limit(3);
