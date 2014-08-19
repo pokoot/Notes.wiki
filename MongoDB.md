@@ -127,7 +127,9 @@
     // Page 2
     db.links.find({}, {title: 1, _id: 0}).skip(1 * 3).limit(3);
 
+### Updating documents
 
+    db.users.update({'name.first' : 'John'} , { job: 'developer'})
 
 
 
