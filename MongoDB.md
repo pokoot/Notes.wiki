@@ -57,8 +57,19 @@
     // Not Equal
     db.links.find({ tags : { $ne : 'code'}, { 'title' : 1, tags: 1});
 
-    // Or and Nor
+    // Or And Nor
     db.users.find({ $or: [{'name.first' : 'John'}, {'name.last' : 'Doe' }] }, { name: 1});
+
+    // Exist - means find all users that has emails values
+    db.users.find( {email: { $exist: true} } , { name: 1, _id: 0});
+
+    // Mod and Not
+    db.links.find( { favourites: { $not: $mod: [5,0] }}} . {title: 1, favourites: 1, _id: 0});
+    
+
+    
+
+
 
     
 
