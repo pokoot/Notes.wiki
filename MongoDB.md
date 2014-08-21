@@ -178,6 +178,51 @@
     })
     
 
+### Push (Push to an object)
+
+    var n = { title: "Sample" };
+    db.links.update(n, { $push: { tags: 'blog' } } );
+
+    // Push all values
+    db.links.update(n, { $pushAll: { tags: ['one','two', 'three'] }} );
+
+    // Adding items to an array.
+    db.links.update(n, { $addToSet: { tags: { $each: ['one', 'four'] } } });
+
+### Pull (Removing an object)
+
+    // Remove one item
+    db.link.update(n, { $pull: { tags : 'four'} });
+   
+    // Remove multiple items
+    db.link.update(n, { $pullAll: { tags : ['two' , 'three'] } });
+
+
+### Pop
+
+    var n = { title: "Sample" };
+   
+    // Pop at the end
+    db.links.pop(n, { $pop : { tags: -1 }); 
+
+    // Pop array at the beginning
+    db.links.pop(n, { $pop : { tags: 1 }); 
+
+### Rename all fields
+
+    db.user.update( { field_old: true} , { $rename ; { 'field_old' : 'new_field'} } , false, true);
+
+
+
+
+
+
+
+     
+
+
+
+    
 
 
 
