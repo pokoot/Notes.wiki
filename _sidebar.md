@@ -16,6 +16,7 @@ LINUX
 [[Text Editor]]  
 [[Tools]]  
 [[MongoDB]]  
+[[Hadoop]]  
 
 WINDOWS 
 
