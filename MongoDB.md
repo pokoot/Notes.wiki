@@ -265,82 +265,22 @@
         $name = $u["name"];
     }
 
+    // Retrieving by Id
+    $user = $user->findOne( array( "_id" => new  MongoId( $_GET['id'])) );
+    print_r($user);
 
 
-
-
-    
-  
-
-
-
-
-
-
-
-    
-
-
-
-
-
-
-
-
-    
-
-
-
-
-
-
-     
-
-
-
-    
-
-
-
-
+   // Update
+   $user->update(
+      array( '_id' => new MongoID( $_GET['id'),  
+      array(
+          "name" => "Test Name", 
+          "job"  => "Web Developer"
+      )
+   );
    
-  
-    
-    
+   // Delete
+   $user->remove( array( "_id" => new MongoID( $_GET['id'] ));
 
 
 
-    
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-    
-
- 
-    
