@@ -148,6 +148,35 @@
     var q = { name: "Harold Kim" }
     db.users.update( q, { $unset : { job: "Web Developer" } } );
 
+    // Updating multiple documents
+    // 3rd parameter = false - we are not doing upserts
+    // 4th parameter = true - we are updating multiple fields
+    db.users.update( { name : 'Jane' }, { $set : { job: "developer" } , false, true }
+
+
+### Saving (Another way)
+
+    var o = db.users.findOne( { name: "Kim" } );
+    o.job = "Web Developer";
+    db.users.save(o);
+
+### Find And Modify
+    
+    // new : true -- is to display the modified document
+    db.users.findAndModify({
+        query: { name: "Kate Wills" }
+        update: { $set : { age: 20 } }
+        new: true
+    });
+   
+    db.links.findAndModify({
+        query: { favourites: 110 }
+        update: { $inc : { favourites: 10 }, 
+        sort: { title: 1 },
+        new: true, 
+        fields: { title: 1, favourites: 1, _id: 0 } 
+    })
+    
 
 
 
