@@ -298,11 +298,17 @@
     });
 
 
+    app.get("/update/:id", function( req, res) {
+       users.findOne( _id : new mongo.ObjectID( req.params.id), function( err, doc){
+          if(err) throw err;
+          res.render("update.jade", {people: docs} );
+      }}); 
+    });
+
 
 
     
     
     
-
 
 
