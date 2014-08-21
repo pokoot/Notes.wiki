@@ -208,10 +208,73 @@
     // Pop array at the beginning
     db.links.pop(n, { $pop : { tags: 1 }); 
 
-### Rename all fields
+### Rename All Fields
 
     db.user.update( { field_old: true} , { $rename ; { 'field_old' : 'new_field'} } , false, true);
 
+### Deleting
+
+    db.users.remove({ name: 'Kim' });
+
+    db.users.findAndModify({
+       query: { 'name.first' : /Kim/ },
+       remove: true
+    });
+
+    // Deleting collection
+    db.users.drop();
+   
+    // Deleting database
+    db.dropDatabase();
+
+### Indexing
+
+    db.links.find( {title: "Test"}).explain();
+    db.system.indexes.find();
+
+    // 1 - as ascending
+    db.links.ensureIndex({title:1 });
+
+    // Deletes all duplicates base on unique title
+    db.links.ensureIndex({title:1 } , unique: true, dropsDups: true);
+
+    // Means only index that has a "Title" field
+    db.links.ensureIndex({title:1 } , sparse: true);
+
+    // Compound Indexes
+    db.links.ensureIndex({title: 1 , url: 1})
+
+    // Delete an Index
+    db.system.indexes.find();
+    db.links.dropIndex( "title_1_url_1");
+    
+
+
+
+
+
+
+
+
+    
+  
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+    
 
 
 
