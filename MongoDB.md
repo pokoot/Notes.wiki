@@ -249,8 +249,21 @@
     db.links.dropIndex( "title_1_url_1");
     
 
+### PHP
 
+    $m = new Mongo();
+    $db = $m->Projec;
+    $user = $db->users;
 
+    $user->insert( array(
+         "name" => "Kim" 
+      )
+    );
+
+    foreach( $user->find() AS $u ){
+        $id   = $u["_id"];
+        $name = $u["name"];
+    }
 
 
 
