@@ -127,10 +127,41 @@
     // Page 2
     db.links.find({}, {title: 1, _id: 0}).skip(1 * 3).limit(3);
 
-### Updating documents
-
+### Updating Documents
+ 
+    // 1st parameter = Condition
+    // 2nd parameter = Change its job to developer 
     db.users.update({'name.first' : 'John'} , { job: 'developer'})
 
+    // Upsert - Update first if nothing found Do an Insert
+    db.users.update({'name.first' : 'John'} , { job: 'developer'} , true)
+
+    // Update to increment value. This increment by 5.
+    var n = { title : "test book" }
+    db.links.update( n, { $inc : { favourites: 5 } });
+
+    // Update a document
+    var q = { name: "Harold Kim" }
+    db.users.update( q, { $set : { job : "web developer" } } );
+   
+    // Unset a field 
+    var q = { name: "Harold Kim" }
+    db.users.update( q, { $unset : { job: "Web Developer" } } );
+
+
+
+
+
+
+   
+  
+    
+    
+
+
+
+    
+    
 
 
 
@@ -163,4 +194,3 @@
 
  
     
-
