@@ -270,17 +270,17 @@
     print_r($user);
 
 
-   // Update
-   $user->update(
-      array( '_id' => new MongoID( $_GET['id'),  
-      array(
-          "name" => "Test Name", 
-          "job"  => "Web Developer"
-      )
-   );
+    // Update
+    $user->update(
+       array( '_id' => new MongoID( $_GET['id'),  
+       array(
+           "name" => "Test Name", 
+           "job"  => "Web Developer"
+       )
+    );
    
-   // Delete
-   $user->remove( array( "_id" => new MongoID( $_GET['id'] ));
+    // Delete
+    $user->remove( array( "_id" => new MongoID( $_GET['id'] ));
 
 
 
