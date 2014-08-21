@@ -283,4 +283,26 @@
     $user->remove( array( "_id" => new MongoID( $_GET['id'] ));
 
 
+### NodeJS + Express Framework
+ 
+    mongo = require("mongodb");
+    
+    db = new mongo.Db("myapp", new mongo.Server('localhost', 27017));
+    users = db.collection("users");
+
+    app.get("/", function( req, res) {
+        users.find().toArray( function(err, docs) {
+            if(err) throw err;
+            res.render("index.jade", {people: docs} );
+        });
+    });
+
+
+
+
+    
+    
+    
+
+
 
