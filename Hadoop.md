@@ -49,6 +49,32 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     $ hadoop/bin/hadoop jar hadoop/hadoop*examples*.jar wordcount /data/words.txt /data/resuts
 
 ### Installation Single Node Cluster
+   
+    $ sudo apt-get install openssh-server
+    $ ssh hnname
+
+    @ Name Node
+    // Authorize and create ssh keys
+
+    $ ssh-keygen
+    $ cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+    $ ssh localhost 
+
+    // Copy keys to our client server
+    $ ssh-copy-id -i ~/.ssh/id_rsa.pub web@hncclient
+    $ ssh hnclient
+
+
+
+
+
+
+
+
+
+    
+
+
 
     
 
