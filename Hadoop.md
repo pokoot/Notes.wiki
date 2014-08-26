@@ -40,6 +40,17 @@ Incubator Projects:
     http://incubator.apache.org/projects/ 
 
 
+To browse name node:
+
+    hnname:50070
+
+A simple Mapreducer example
+
+    $ hadoop/bin/hadoop fs -mkdir /data
+    $ hadoop/bin/hadoop fs -copyFromLocal words.txt /data
+    $ hadoop/bin/hadoop jar hadoop/hadoop*examples*.jar wordcount /data/words.txt /data/resuts
+
+
 
 
 
