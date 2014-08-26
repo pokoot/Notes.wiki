@@ -107,7 +107,7 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
   
      Save it.
 
-    // Edit 
+    // Edit Core Site
     $ sudo vim /user/local/hadoop/conf/core-site.xml
 
     <configuration>
@@ -120,6 +120,50 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
             <value>/usr/local/hadoop/tmp</value>
         </property>
     </configuration>
+
+    // Edit Mapred-site.xml
+
+    $ sudo vim /user/local/hadoop/conf/mapred-site.xml
+
+    <configuration>
+        <property>  
+            <name>mapred.job.tracker</name>
+            <value>HNName:10002</value>
+        </property>      
+    </configuration>
+    
+    Save it
+
+    // Create the tmp directory
+    $ sudo mkdir /usr/local/hadoop/tmp    
+    $ sudo chown web /usr/local/hadoop/tmp 
+      
+    // Format name node
+    $ hadoop namenode -format
+
+    // Fire hadoop
+    $ start-all.sh 
+   
+    // Check if node is working
+    $ jps 
+
+
+
+   
+
+    
+
+
+
+   
+
+
+
+
+
+
+
+
 
 
 
@@ -177,7 +221,6 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
 
 
     
-
 
 
 
