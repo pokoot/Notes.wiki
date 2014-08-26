@@ -255,7 +255,8 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
 
     http://hnname:50070/dfshealth.jsp
 
-
+    // Start the balancer
+    $ start-balancer.sh 
 
  
 
