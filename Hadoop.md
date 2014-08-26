@@ -156,6 +156,121 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
  
 ### Installing Hadoop Multi Node 
 
+     // Assumtions
+     - HNName (Name Node and Job Tracker)
+     - HN2ndName (Secondary Node)
+     - HNData1
+     - HNData2
+     - HNData3
+    
+     
+###  @HNName 
+
+     // Copy Ssh keys
+     $ ssh-copy-id i $HOME/.ssh/id_rsa.pub web@HNData1
+     $ ssh-copy-id i $HOME/.ssh/id_rsa.pub web@HNData2
+     $ ssh-copy-id i $HOME/.ssh/id_rsa.pub web@HNData3
+     $ ssh-copy-id i $HOME/.ssh/id_rsa.pub web@HN2ndName
+
+     // Test keys from HNName
+     $ ssh HNData1
+     $ ssh HNData2
+     $ ssh HNData3
+     $ ssh HN2ndName
+
+     // Edit masters and Slave
+     
+     $ sudo vi /usr/local/hadoop/conf/masters
+
+     HN2ndName    
+
+     $ sudo vi /usr/local/hadoop/conf/slaves
+ 
+     HNData1
+     HNData2
+     HNData3
+
+
+    $ hadoop namenode -format  
+    $ start-dfs.sh
+    $ start-mapred.sh
+
+
+### How to decommission a node
+    $ sudo touch /usr/local/hadoop/excludes
+    $ sudo vi /usr/local/hadoop/excludes
+   
+    HNData3
+
+    $ sudo vi /usr/local/hadoop/conf/core-site.xml
+
+    Add the following : 
+   ...
+   <property>
+      <name>dfs.hosts.exclude</name>
+      <value>/usr/local/hadoop/exludes/</value>
+   </propery>
+
+
+
+  
+ 
+
+
+
+
+
+
+
+
+### @HNData1, @HNData2, @HNData3 
+
+     // Point task tracker to job tracker (mapred.site.xml)
+     // Point data nodes to name nodes (core-site.xml)
+     
+     $ sudo vi /usr/local/hadoop/conf/core-site.xml 
+   
+     <configuratoin>
+         <property>
+             <name>fs.default.name</name>
+             <value>hdfs://HNName:10001</value>
+         </property>
+         <property>
+             <name>hadoop.tmp.dir</name>
+             <value>/usr/local/hadoop/tmp</value>
+         </property> 
+     </configuration>
+
+
+     $ sudo vi /usr/local/hadoop/conf/mapred-site.xml 
+
+     <configuratoin>
+         <property>
+             <name>mapred.job.tracker</name>
+             <value>HNNAME:10002</value>
+         </property>
+     </configuration>
+     
+
+
+    
+
+
+
+ 
+
+    
+
+
+ 
+
+
+
+
+
+
+
+       
 
 
    
@@ -230,7 +345,6 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
 
 
     
-
 
 
 
