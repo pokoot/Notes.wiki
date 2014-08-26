@@ -3,6 +3,11 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
 (Name Node) ---> (Data Nodes)
 
 Hadoop Technology Stack:
+
+- Hadoop Core
+    - HDFS
+    - Mapreduce
+    - Yarn 2.0 
 - Data Acess 
     - Pig
     - Hive (HiveQL)
