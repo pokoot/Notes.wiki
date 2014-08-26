@@ -38,9 +38,11 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     http://incubator.apache.org/projects/ 
 
 
-### Browse Name Node:
+### Browse Hadoop Common URL's
 
-    hnname:50070
+    (Name Node) http://hnname:50070
+    (Job Tracker) http://hnname:50030
+    (Task Tracker) http://hnname:50060
 
 ### Mapreducer Example
 
@@ -228,7 +230,6 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
 
 
     
-
 
 
 
