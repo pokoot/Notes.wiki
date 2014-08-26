@@ -64,7 +64,66 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     $ ssh-copy-id -i ~/.ssh/id_rsa.pub web@hncclient
     $ ssh hnclient
 
+    // Install Java 7 (Prefered)
+    $ sudo apt-get install openjdk-7-jdk
+    $ java -version
 
+    // Install Java 7 SE (Optional)
+    $ sudo add-apt-repository ppa:webupd8team/java
+    $ sudo apt-get udpate
+    $ sudo apt-get install oracle-java7-installer
+
+    // Download hadoop   
+    $ wget http://mirror.nus.edu.sg/apache/hadoop/common/hadoop-2.5.0/hadoop-2.5.0.tar.gz 
+    $ tar -zxvf hadoop-2.5.0.tar.gz
+    $ sudo cp -r hadoop-2.5.0 /usr/local/hadoop
+
+    // Edit .bashrc
+    $ sudo vi $HOME/.bashrc
+
+    export HADOOP_PREFIX=/usr/local/hadoop
+    export PATH=$PATH:$HADOOP_PREFIX/bin
+ 
+    save it.
+
+    // Execute and check Path
+    $ exec bash
+    $ $PATH
+
+
+
+
+
+
+    
+
+
+ 
+
+    
+
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+
+   
+
+
+    
+
+
+    
+
+  
 
 
 
@@ -77,7 +136,6 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
 
 
     
-
 
 
 
