@@ -154,7 +154,7 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     $ hadoop-daemons.sh start namenode 
 
  
-  
+### Installing Hadoop Multi Node 
 
 
 
