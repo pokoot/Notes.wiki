@@ -38,11 +38,11 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     http://incubator.apache.org/projects/ 
 
 
-### To browse name node:
+### Browse Name Node:
 
     hnname:50070
 
-### A simple Mapreducer example
+### Mapreducer Example
 
     $ hadoop/bin/hadoop fs -mkdir /data
     $ hadoop/bin/hadoop fs -copyFromLocal words.txt /data
@@ -146,6 +146,13 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
    
     // Check if node is working
     $ jps 
+
+    // Hadoop administration commands
+    $ stop-all.sh
+    $ hadoop-daemons.sh start namenode 
+
+ 
+  
 
 
 
