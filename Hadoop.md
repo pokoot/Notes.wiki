@@ -34,7 +34,12 @@ Hadoop Technology Stack:
     - Zookeeper
     - Ambari
     - Oozie
-- 
+
+Incubator Projects:
+
+    http://incubator.apache.org/projects/ 
+
+
 
 
 
