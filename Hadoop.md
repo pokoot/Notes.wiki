@@ -196,26 +196,6 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     $ start-mapred.sh
 
 
-### How to decommission a node
-    $ sudo touch /usr/local/hadoop/excludes
-    $ sudo vi /usr/local/hadoop/excludes
-   
-    HNData3
-
-    $ sudo vi /usr/local/hadoop/conf/core-site.xml
-
-    Add the following : 
-   ...
-   <property>
-      <name>dfs.hosts.exclude</name>
-      <value>/usr/local/hadoop/exludes/</value>
-   </propery>
-
-
-
-  
- 
-
 
 
 
@@ -251,13 +231,37 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
          </property>
      </configuration>
      
+ 
+ 
+### Decommission A Node 
 
+    $ sudo touch /usr/local/hadoop/excludes
+    $ sudo vi /usr/local/hadoop/excludes
+   
+    HNData3
 
-    
+    $ sudo vi /usr/local/hadoop/conf/core-site.xml
+
+    Add the following : 
+    ...
+    <property>
+      <name>dfs.hosts.exclude</name>
+      <value>/usr/local/hadoop/exludes/</value>
+    </propery>
+
+    $ hadoop dfsadmin -refreshNodes 
+
+    // Validate the decommissioned node
+
+    http://hnname:50070/dfshealth.jsp
 
 
 
  
+
+  
+ 
+
 
     
 
