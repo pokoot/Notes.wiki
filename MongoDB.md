@@ -22,7 +22,7 @@
 
 ### Loading a Data
 
-    $ mongo 127.0.0.1/users data.js 
+    $ mongo 127.0.0.1/your_database data.js 
 
 
 ### Common Queries Command 
