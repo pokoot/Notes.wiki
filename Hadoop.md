@@ -258,7 +258,32 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     // Start the balancer
     $ start-balancer.sh 
 
+ ### Troubleshooting Hadoop
+
+    $HADOOP_PREFIX/logs
+
+    .out file are startup information
+    .log file are log file information
+
+    On web browser:
+    hndata3:50075/logs
+
+    Check for corruption
+    $ fsck
+
+   
+    
  
+
+  
+
+
+    
+
+
+
+
+
 
   
  
