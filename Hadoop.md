@@ -232,7 +232,6 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
      </configuration>
      
  
- 
 ### Decommission A Node 
 
     $ sudo touch /usr/local/hadoop/excludes
@@ -258,7 +257,7 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     // Start the balancer
     $ start-balancer.sh 
 
- ### Troubleshooting Hadoop
+### Troubleshooting Hadoop  
 
     $HADOOP_PREFIX/logs
 
