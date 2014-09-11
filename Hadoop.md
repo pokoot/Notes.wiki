@@ -278,12 +278,29 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
 * http://www.infochimps.com/
 
 
-# Pig 
+# Pig Latin
 
 High level data flow scripting language
 
+Load -> Transform -> Result
 
- 
+    custs = LOAD `/data/big/customers` AS (cust_id, region, name);
+    sales = LOAD `/data/big/sales` AS (sale_id, cust_id, date, amount);
+    salesNA = FILTER custs BY region == 'NORTH AMERICA'
+    joined = JOIN custs BY cust_id, salesNA by cust_id;
+    grouped = GROUP joined by cust_id;
+    summed = FOREACH grouped GENERATE GROUP, 
+                 SUM(joined.salesNA::amount
+    bigSpenders = FILTER summed BY $1 > 100000;
+    sorted = ORDER bigSpender BY $1 DESC
+    DUMP sorted;
+
+
+
+
+
+
+
 
 
 
