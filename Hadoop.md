@@ -278,6 +278,12 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
 * http://www.infochimps.com/
 
 
+# Pig 
+
+High level data flow scripting language
+
+
+ 
 
 
 
