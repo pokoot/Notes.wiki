@@ -270,110 +270,14 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     Check for corruption
     $ fsck
 
-   
-    
- 
+### Data Data Data, Sample datas
 
-  
+* http://www.gutenberg.org
+* http://aws.amazon.com/datasets
+* http://en.wikipedia.org/wiki/Wikipedia:Database_download
+* http://www.infochimps.com/
 
 
-    
-
-
-
-
-
-
-  
- 
-
-
-    
-
-
- 
-
-
-
-
-
-
-
-       
-
-
-   
-
-    
-
-
-
-   
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-   
-     
-
-
-
-
-
-
-    
-
-
- 
-
-    
-
-
-
-
-
-
- 
-
-
- 
-
-
-
-
-   
-
-
-    
-
-
-    
-
-  
-
-
-
-
-
-
-
-    
-
-
-
-    
 
 
 
