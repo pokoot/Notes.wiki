@@ -290,10 +290,13 @@ Load -> Transform -> Result
     joined = JOIN custs BY cust_id, salesNA by cust_id;
     grouped = GROUP joined by cust_id;
     summed = FOREACH grouped GENERATE GROUP, 
-                 SUM(joined.salesNA::amount
+             SUM(joined.salesNA::amount)
     bigSpenders = FILTER summed BY $1 > 100000;
     sorted = ORDER bigSpender BY $1 DESC
     DUMP sorted;
+
+
+
 
 
 
