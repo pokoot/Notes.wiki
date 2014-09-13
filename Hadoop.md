@@ -408,6 +408,11 @@ A transferring tool from HDFS data to SQl or the other way around.
 
      http://www.cloudera.com/content/support/en/downloads.html
 
+     http://www.cloudera.com/content/support/en/downloads/quickstart_vms/cdh-5-1-x1.html
+
+
+
+
 
    
 
