@@ -327,6 +327,51 @@ Example
            sort by count desc;
 
 
+### HBASE
+
+Installation 
+    
+    wget http://mirrors.advancedhosters.com/apache/hbase/hbase-0.98.6/hbase-0.98.6-hadoop1-bin.tar.gz
+    tar -zxvf hbase-0.98.6-hadoop1-bin.tar.gz
+    sudo mv hbase-0.98.6-hadoop1-bin
+    export HBASE_PREFIX=/usr/local/hbase
+    export PATH=$PATH:$HBASE_PREFIX/bin
+
+Configuration
+
+    Change java path
+    sudo vi $HBASE_PREFIX/conf/hbase-env.sh
+
+    
+    sudo vi $HBASE_PREFIX/conf/hbase-site.xml
+
+    <configuration>
+       <property>
+           <name>hbase.rootdir</name>
+           <value>hdfs://HNName:10001/hbase</value>
+       </property>
+       <property>
+           <name>hbase.zookeeper.quorum</name>
+           <value>HNZookeeper,HNZookeeper2</value>
+       </property>
+       <property>
+           <name>hbase.cluster.distributed</name>
+           <value>false</value>
+       </property>
+    </configuration>
+
+
+
+
+   
+
+    
+
+
+  
+
+    
+    
 
 
 
