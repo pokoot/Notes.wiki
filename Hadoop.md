@@ -296,16 +296,54 @@ Load -> Transform -> Result
     DUMP sorted;
 
 ### Hive
- 
+
+Installation
+    
+    wget http://www.motorlogy.com/apache/hive/hive-0.13.1/apache-hive-0.13.1-bin.tar.gz
+    tar -zxvf apache-hive-0.13.1-bin.tar.gz
+    sudo mv apache-hive-0.13.1 /usr/local/hive
+    export HIVE_PREFIX=/usr/local/hive
+    export PATH=$PATH:$HIVE_PREFIX/bin
+    hive    
+
+Example
+
+    hive > CREATE TABLE book(word STRING)
+         > ROW FORMAT DELIMITED
+         > FIELDS TERMINATED BY ' ' 
+         > LINES TERMINATED BY '\n';
+
+    hive > LOAD DATA INPATH 'hdfs:/data/small/data.txt' INTO TABLE book;
+
+    hive > describe book;
+
+    hive > select * from book;
+    hive > select count(*) from book;
+    hive > select lower(word), count(*) as count 
+           from book 
+           where lower(substring(word, 1, 1)) = 'w'
+           group by word
+           having count > 50 
+           sort by count desc;
+
+
+
+
+
+
     
 
 
 
 
 
+         
 
 
 
 
 
 
+
+
+    
