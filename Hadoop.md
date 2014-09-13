@@ -361,6 +361,91 @@ Configuration
     </configuration>
 
 
+Running
+
+     http://hnhnmaster:60010
+
+     start-hbase.sh
+     local-regionservers.sh start 1 2 3 
+
+     hbase shell
+
+     create 'htest', 'cf'
+     put 'htest', 'r1' , 'cf:c1', 'v1'
+     put 'htest', 'r2' , 'cf:c2', 'v2'
+     put 'htest', 'r3' , 'cf:c3', 'v3'
+
+     scan 'htest
+ 
+     get 'htest', 'r2'
+
+     // update 
+     put 'htest', 'r2' 'cf:c2' , 'v2updated' 
+
+     // delete
+     delete 'htest', 'r3', 'cf:c3'
+
+     // drop table
+     disable 'htest'
+     drop 'htest' 
+
+### Sqoop
+
+A transferring tool from HDFS data to SQl or the other way around. 
+
+     sqoop list-databases --connect "jdbc:mysql://localhost" -username root --password root 
+
+     //importing from relational to hdfs
+     sqoop import --connect jdbc:mysql://hnclient/demodb --username root --password root --table Movies --target-dir /data/small/movies 
+
+     // importing from relational > hdfs > hive 
+     sqoop import --connect "jdbc:sqlserver://192.168.0.12:14323;database=demodb" --username sa --password root --table Movies --hive-import  --columns "Name, Year, Rating" -m 1
+
+
+
+
+
+
+
+
+     
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+     
+    
+ 
+     
+    
+
+ 
+
+
+
+
+
+
+
+
+    
+
+
+     
+
+
+
+
 
 
    
