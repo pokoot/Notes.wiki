@@ -401,6 +401,15 @@ A transferring tool from HDFS data to SQl or the other way around.
      // importing from relational > hdfs > hive 
      sqoop import --connect "jdbc:sqlserver://192.168.0.12:14323;database=demodb" --username sa --password root --table Movies --hive-import  --columns "Name, Year, Rating" -m 1
 
+     // Export
+     sqoop export --connect "jdbc:sqlserver://192.168.0.12:1433;database=demodb" --username sa --password root --export-dir /data/big/output/part-00000 --table HadoopResults --input-fields-terminated-by '\t'
+
+### Cloudera 
+
+     http://www.cloudera.com/content/support/en/downloads.html
+
+
+   
 
 
 
