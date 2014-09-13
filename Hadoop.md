@@ -411,6 +411,27 @@ A transferring tool from HDFS data to SQl or the other way around.
      http://www.cloudera.com/content/support/en/downloads/quickstart_vms/cdh-5-1-x1.html
 
 
+### Amazon EMR
+
+     EC2 for processing
+     S3 for data storage
+     EMR Elastic Map Reduce
+
+     http://aws.amazon.com
+
+### Microsoft HDInsight
+
+    HD - Hadoop Distribution
+
+
+    https://azure.microsoft.com/en-us/pricing/free-trial/
+
+
+
+
+     
+
+
 
 
 
