@@ -13,5 +13,13 @@
 
     </IfModule>
 
+### Configurations
+
+./config/development
+./config/production
+
+    * config.php
+    * database.php
+
 
 
