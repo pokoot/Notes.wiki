@@ -9,7 +9,7 @@
         RewriteCond %{REQUEST_FILENAME} !-f
         RewriteCond %{REQUEST_FILENAME} !-d
         RewriteRule ^(.*)$ index.php/$1 [L]
-    </IfModule>
+    </IfModule> 
 
 ### Configurations
 
@@ -72,7 +72,49 @@
     ...
     $this->benchmark->mark("sample_end");    
     
+### Helpers
 
+    ./config/autoload.php
+
+    $autoload['helper] = array('url', 'html', 'form', 'general_helper');
+
+    // Nice Helper
+    https://gist.github.com/accent-interactive/3838495
+
+
+### Replacing an Existing Library
+
+    ./libraries/session.php
+
+     <?php 
+     class CI_Session {
+     }
+
+### Extending Core Class
+
+    ./core/MY_Controller 
+     
+    <?php
+    class MY_Controller extends CI_Controller {
+        function __construct() {             
+            // Check for Authentication
+            $no_redirect = array("users/login");
+            if($this->ion+_auth->logged_in() == false && !in_array(uri_string(), $no_redirect)) {
+                redirect('users/login');
+            }  
+        }
+    }
+     
+    // Your controller will now be
+
+
+
+ 
+
+
+
+
+    
 
 
     
