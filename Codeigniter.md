@@ -1,5 +1,10 @@
 ### Codeigniter Best Practices and Notes
 
+
+### Build a cms in codeigniter
+
+    http://code.tutsplus.com/courses/build-a-cms-in-codeigniter
+
 ### .htaccess
 
     <IfModule mod_rewrite.c>
@@ -112,10 +117,40 @@
             parent::__contruct();
             ...
         }
+
+        public functin login() {
+            $this->load_model('question_model');
+            //$questions = $this->question_model->get_all();
+            $questions = $this->question_model->get(1);
+            dump($questions);
+        }
     }
 
 
-### 
+### MY_Model
+
+    A good model class?
+
+    https://github.com/jamierumbelow/codeigniter-base-model
+
+
+    ./models/question_model.php
+
+    <?php 
+    class Question_model extends MY_Model {
+     
+        protected $belongs_to = array('user');
+        protected $has_many = array('answers');
+
+        public function __construct() {
+            parent::__construct();
+            $this=>_database = $this->db;
+        }  
+    }
+    
+
+
+    
 
  
 
