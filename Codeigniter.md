@@ -106,8 +106,16 @@
     }
      
     // Your controller will now be
+    <?php
+    class Users extends MY_Controller {
+        public function __contruct(){
+            parent::__contruct();
+            ...
+        }
+    }
 
 
+### 
 
  
 
