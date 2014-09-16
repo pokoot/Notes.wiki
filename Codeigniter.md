@@ -23,6 +23,35 @@
 
     http://getsparks.org/
 
+### Composer
+
+    index.php
+
+    require "/vendor/autoload.php';
+
+    on controller
+    
+    <?php if( !defined('BASEPATH')) exit('No direct script access allowed');
+
+    use Netcarver\Textile;
+
+    ...
+     
+    public function index(){
+        $parser = new Textile\Praser();
+    }
+
+
+
+
+
+
+
+
+
+
+
+    
 
 
 
