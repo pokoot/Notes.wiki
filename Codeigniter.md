@@ -15,10 +15,10 @@
 
 ### Configurations
 
-./config/development
-./config/production
+./config/development  
+./config/production  
 
-    * config.php
+    * config.php  
     * database.php
 
 
