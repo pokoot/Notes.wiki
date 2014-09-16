@@ -46,7 +46,17 @@
         print $parser->textileThis($string);
     }
 
+### Project Template
+   
+    views/layouts/layout.php
 
+    <div class="container"
+        <?php $this->load->view('navigation');
+
+        <!-- SUBVIEW -->
+        <?php $this->load->view($subview); ?>
+    </div>
+    
 
 
 
