@@ -19,7 +19,7 @@
     * config.php  
     * database.php
 
-### Package manager for Codeigniter
+### Package Manager for Codeigniter
 
     http://getsparks.org/
 
