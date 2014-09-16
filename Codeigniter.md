@@ -147,8 +147,7 @@
             $this=>_database = $this->db;
         }  
     }
-    
-
+      
 
     
 
