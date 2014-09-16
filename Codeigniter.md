@@ -25,7 +25,7 @@
 
 ### Composer
 
-    index.php
+    on index.php
 
     require "/vendor/autoload.php';
 
@@ -39,8 +39,18 @@
      
     public function index(){
         $parser = new Textile\Praser();
+        $string = 'h1. Welcome' . PHP_EOL;
+        $strnmg .= '* List item' . PHP_EOL;
+        $string .= '* Another list item' . PHP_EOL;
+
+        print $parser->textileThis($string);
     }
 
+
+
+
+
+  
 
 
 
