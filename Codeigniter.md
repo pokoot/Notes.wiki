@@ -58,6 +58,26 @@
     </div>
     
 
+### Debugging Tips
+
+    $message = "Hacking attempt!";
+    log_message($message, 'error');
+    mail('pokoot@gmail.com', 'Hack', $message);
+
+    // Profiler
+    $this->output->enable_profiler(ENVIRONMENT == 'development');
+
+    // Benchmarking
+    $this->benchmark->mark("sample_start");
+    ...
+    $this->benchmark->mark("sample_end");    
+    
+
+
+
+    
+
+    
 
 
   
