@@ -150,15 +150,104 @@
       
 ### Caching
 
-   // cached for 60 minutes
-   // This is only good for static pages
+   // cached for 60 minutes  
+   // This is only good for static pages  
    $this->output->cache(60);
     
-   // APC
+   // APC  
    https://ellislab.com/codeigniter/user-guide/libraries/caching.html
 
+   // Zend
+   http://framework.zend.com/manual/1.12/en/zend.cache.html
+
+   
+### Modular HMVC
+  
+   https://wiredesignz/codeigniter=-modular-extensions-hmvc  
+   https://bitbucket.org/wanwizard/modular-ci
+
+
+### Migration Command Line
+
+	<?php
+	class Migrate extends CI_Controller
+	{
+
+		public function __construct ()
+		{
+			parent::__construct();
+			
+			// Only run this through terminal
+			if ($this->input->is_cli_request() == FALSE) {
+				show_404();
+			}
+			
+			$this->load->library('migration');
+			$this->load->dbforge();
+		}
+
+		public function latest ()
+		{
+			$this->migration->latest();
+			echo $this->migration->error_string() . PHP_EOL;
+		}
+
+		public function reset ()
+		{
+			$this->migration->version(0);
+			echo $this->migration->error_string() . PHP_EOL;
+		}
+
+		public function version ($version = 0)
+		{
+			$version = (int) $version;
+			if ($version == 0) {
+				die('You need to paas a version greater than zero') . PHP_EOL;
+			}
+			
+			$this->migration->version($version);
+			echo $this->migration->error_string() . PHP_EOL;
+		}
+
+	}
  
 
+
+	./migrations/001_create_blog.php
+
+	class Migration_Create_blog extends CI_Migration
+	{
+
+		public function up ()
+		{
+			$this->dbforge->add_field(array(
+				'id' => array(
+					'type' => 'INT', 
+					'unsigned' => TRUE, 
+					'auto_increment' => TRUE), 
+				'pubdate' => array(
+					'type' => 'DATETIME'), 
+				'title' => array(
+					'type' => 'VARCHAR', 
+					'constraint' => 250), 
+				'text' => array(
+					'type' => 'TEXT'))
+			);
+			
+			$this->dbforge->add_key('id', TRUE);
+			$this->dbforge->create_table('blog');
+		}
+
+		public function down ()
+		{
+			$this->dbforge->drop_table('blog');
+		}
+	}
+
+
+
+
+   
 
 
 
