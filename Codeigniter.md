@@ -150,21 +150,21 @@
       
 ### Caching
 
-   // cached for 60 minutes  
-   // This is only good for static pages  
-   $this->output->cache(60);
+    // cached for 60 minutes  
+    // This is only good for static pages  
+    $this->output->cache(60);
     
-   // APC  
-   https://ellislab.com/codeigniter/user-guide/libraries/caching.html
+    // APC  
+    https://ellislab.com/codeigniter/user-guide/libraries/caching.html
 
-   // Zend
-   http://framework.zend.com/manual/1.12/en/zend.cache.html
+    // Zend
+    http://framework.zend.com/manual/1.12/en/zend.cache.html
 
    
 ### Modular HMVC
   
-   https://wiredesignz/codeigniter=-modular-extensions-hmvc  
-   https://bitbucket.org/wanwizard/modular-ci
+    https://wiredesignz/codeigniter=-modular-extensions-hmvc  
+    https://bitbucket.org/wanwizard/modular-ci
 
 
 ### Migration Command Line
