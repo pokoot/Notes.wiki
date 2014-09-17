@@ -245,7 +245,29 @@
 	}
 
 
+### Tips and Tricks
+ 
+     // xss
+     $this->input->post('username', TRUE);
 
+     // Directory Structure
+     $this->load->helper('directory');
+     $map = directory_map('../', 1);
+     dump($map);
+
+     // Output the contents fo the view
+     $data = array('name' => 'Tester 123');
+     $string = $this->load->view('mailbody', array('data' => $data), TRUE);
+
+     // Getting Configuration
+     config_item('base_url');
+     $this->config->item('base_url');
+     dump(is_really_writable('./index.php'));
+
+
+
+
+   
 
    
 
