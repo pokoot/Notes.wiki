@@ -148,8 +148,14 @@
         }  
     }
       
+### Caching
 
+   // cached for 60 minutes
+   // This is only good for static pages
+   $this->output->cache(60);
     
+   // APC
+   https://ellislab.com/codeigniter/user-guide/libraries/caching.html
 
  
 
