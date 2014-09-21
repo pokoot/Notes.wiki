@@ -91,6 +91,24 @@ A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, 
         <li class="active"></li>   
     </ol>
 
+### Responsive Navigation (With The Pancake Button)
+
+    <nav class="navbar navbar-default navbar-inverse navbar-fixed-top" role="navigation">
+       <div class="navbar-header">
+          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#collapse">
+              <span class="sr-only">Toggle navigation</span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+          </button>
+       </div>
+       <div class="collapse navbar-collapse" id="collapse">
+           <ul class="nav navbar-nav">
+               <li><a href="">Home</a></li>
+               <li><a href="" class="active">Home</a></li>
+           </ul> 
+       </div>
+     
 
 
 
