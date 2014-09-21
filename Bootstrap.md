@@ -1,6 +1,6 @@
 ### Em
 
-When working with responsive webiste it is prefered to use Em asUnits
+When working with responsive webiste it is prefered to use Em as units
 
 1em is equal to the current font size. 2em means 2 times the size of the current font. E.g., if an element is displayed with a font of 12 pt, then '2em' is 24 pt. The 'em' is a very useful unit in CSS, since it can adapt automatically to the font that the reader uses
 
@@ -14,7 +14,7 @@ A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, 
 * aside 
 * article 
 * small
-
+* nav
 
 ### Overiding Core CSS
     
@@ -83,7 +83,14 @@ A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, 
     </div>
 
 
-   
+### Breadcrumbs
+
+    <ol class="breadcrumb">
+        <li></li>   
+        <li></li>   
+        <li class="active"></li>   
+    </ol>
+
 
 
 
