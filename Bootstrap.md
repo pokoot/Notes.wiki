@@ -1,3 +1,9 @@
+### Em
+
+When working with responsive webiste it is prefered to use Em asUnits
+
+1em is equal to the current font size. 2em means 2 times the size of the current font. E.g., if an element is displayed with a font of 12 pt, then '2em' is 24 pt. The 'em' is a very useful unit in CSS, since it can adapt automatically to the font that the reader uses
+
 ### Respond JS
 A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, and more)
 
@@ -7,6 +13,37 @@ A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, 
 * footer
 * aside 
 * article 
+* small
+
+
+### Overiding Core CSS
+    
+    <link href="css/boostrap.min.css" rel="stylesheet">
+    <link href="css/custom.css" rel="stylesheet">
+
+
+
+    -- Custom.css
+    footer {
+        padding: 2em 0;
+        margin: 3em 0;
+        border-top: 1px solid #ddd;
+        color: #999;
+    }
+    
+    .glyphicon {
+        color: #cdae51;
+    }
+    .glyphicon-pushpin {
+        color: #3F
+    }
+
+    /* Note: there is no space */
+    .pull-right.img-responsive {
+        margin: 0 0 1em 1em;
+    }
+
+    .btn-info { ... }  
 
 ### Offsets
 
@@ -19,7 +56,44 @@ A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, 
         <img src="banner.jpg" class="pull-right">
         <h1>Title</h1>
         <p>Slogon Message</p>
-    </div.
+    </div>
+
+### Responsive Utilities
+
+    .hidden-xs 
+    .visible-*-*
+
+### Responsive Images
+
+    .img-responsive 
+    .img-circle
+    .img-rounded
+    .img-thumbnail
+
+### Glyph Icons
+
+    <span clas="glyphicon glyphicon-pushpin">
+
+### Table Data
+
+    <div class="table-responsive">
+        <table class="table table-striped table-condensed table-bordered">
+        ...
+        </table>
+    </div>
 
 
+   
+
+
+
+
+
+
+
+
+
+
+
+    
      
