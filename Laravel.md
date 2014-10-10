@@ -25,6 +25,10 @@
     return $view;
 
 
+### Helper functions
+
+    dd - dump and die. Eg(dd(array(...));
+
 
 
 
