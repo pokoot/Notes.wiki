@@ -8,7 +8,7 @@
     php artisan key:generate
 
 
-## Passing variable to view
+### Passing variable to view
     
     return View::make('home.index')->with(array('var_1' => '1', 'var_2' => '2');
 
