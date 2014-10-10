@@ -19,6 +19,7 @@ LINUX
 [[Hadoop]]  
 [[Codeigniter]]  
 [[Bootstrap]]  
+[[Laravel]]  
 
 
 
