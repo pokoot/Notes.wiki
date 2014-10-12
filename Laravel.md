@@ -80,7 +80,58 @@
         )
     );
 
+### Migration of DB
 
+    php artisan migrate:install
+    php artisan migrate:make create_users_table
+
+    // up
+
+    Schema::create('users', function($table) {
+       $table->increments('id');
+       $table->string('name', 50);
+       $table->integer('age')->nullable();
+       $table->string('email');
+       $table->string('password');
+       $table->boolean('activated')->default(0);
+       $table->timestamps();
+    });
+
+    // down
+    
+    Schema::drop('users');
+
+    // Then run the script
+    php artisan migrate
+    php artisan migrate::rollback
+
+    // Update your tables
+    php artisan migrate:make add_email_address
+   
+    // up
+    Schema::table('users', function($table) {
+       $table->string('email');
+    });
+
+    // down
+    Schema::table('users'), function($table) {
+       $table->drop_column('email');
+   });
+
+
+   // updating to unique
+   // up
+   $table->unique('email');
+   // down
+   $table->drop_unique('users_email_unique');
+
+
+
+
+    
+
+
+    
 
 
 
@@ -112,7 +163,6 @@
 
   
   
-
 
 
 
