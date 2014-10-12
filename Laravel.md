@@ -151,7 +151,27 @@
         }   
     }
 
+### Controllers
+
+    // Register route
+    Route::get('/', 'home@index');    
+    Route::get('about', 'home@about');    
+
+    or register 
+    Route::controller('modules');  // accessing http://k.com/modules/test
+    Route::controller(array('home', 'users'))
+
+    or register all
+    Route::controller(Contgroller::detect());
+
+    // Controller
+    public function action_about()
+    {
+        return View::make('home.about');
+    }
     
+
+
 
 
     
@@ -189,7 +209,6 @@
 
   
   
-
 
 
 
