@@ -126,7 +126,12 @@
     // down
     $table->drop_unique('users_email_unique');
 
+### Generator
 
+    https://github.com/JeffreyWay/Laravel-4-Generators
+
+
+    
 
 
     
@@ -164,7 +169,6 @@
 
   
   
-
 
 
 
