@@ -168,20 +168,6 @@
     public function action_about()
     {
         return View::make('home.about');
-    }
-    
-
-### Restful Controller
-
-    class Users_Controller extends Base_Controller {
-        public $restful = true;
-
-        public function get_index() {
-           return View::make('users.index');
-        }  
-
-        public function post_index() {      
-        }
     }    
 
 ### Restful Guides
@@ -197,9 +183,27 @@
 |DELETE	|/photos/:id	|photos#destroy	| delete a specific photo |
     
 
+### Restful Controller
 
 
-    
+    // Route
+    Route::get('users/(:any)/edit', 'users.edit'); 
+
+    class Users_Controller extends Base_Controller {
+        public $restful = true;
+        public function get_index() {
+           return View::make('users.index');
+        }  
+        public function get_new() {      
+        }
+        public function post_index() {      
+        }
+        public function get_edit() {
+        }
+        public function put_update() {
+        }
+    }    
+
 
 
     
@@ -234,6 +238,5 @@
 
   
   
-
 
 
