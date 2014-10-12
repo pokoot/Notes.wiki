@@ -52,7 +52,50 @@
         $query->where('title', !=', 'My title');
     });
  
+### Eloquent
 
+    $user = User::find(1);
+    print $user->email;
+
+    $user = User::find(1)->only('email');
+
+
+    // create a new user
+    $user = new User;
+    $user->email = 'jan@doe.com';
+    $user->password = Has::make('123');
+    $user->save();
+
+    // Model
+    class User extends Eloquent {
+        private static $timestamps = false; // false ignore created_at and modified_at
+    }
+
+    or
+  
+    User::create(
+        array( 
+            'email' => 'jon@doe.com', 
+            'password' => Hash::make(1234)
+        )
+    );
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+   
+
+    
 
    
 
