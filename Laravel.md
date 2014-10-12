@@ -148,10 +148,7 @@
             if (static::where_shortened($shortened)->first()){
                 static::get_unique_short_url();
             }
-        }
-
-
-    
+        }   
     }
     
 
