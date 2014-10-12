@@ -82,6 +82,7 @@
 
 ### Migration of DB
 
+    php artisan migrate:reset
     php artisan migrate:install
     php artisan migrate:make create_users_table
 
@@ -116,14 +117,14 @@
     // down
     Schema::table('users'), function($table) {
        $table->drop_column('email');
-   });
+    });
 
 
-   // updating to unique
-   // up
-   $table->unique('email');
-   // down
-   $table->drop_unique('users_email_unique');
+    // updating to unique
+    // up
+    $table->unique('email');
+    // down
+    $table->drop_unique('users_email_unique');
 
 
 
