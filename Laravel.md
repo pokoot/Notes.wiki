@@ -287,7 +287,12 @@ Teach a dog to rest : http://vimeo.com/17785736
 
 ### Eager Loading
     
-    Post::with('author')->where('author_id', '=', $id)->get();
+    $posts = Post::with('author')->where('author_id', '=', $id)->get();
+
+    rather than
+    $posts = Author:find($id)->posts()->get();
+
+    
 
 
 
