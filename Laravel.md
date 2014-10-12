@@ -222,8 +222,16 @@ Teach a dog to rest : http://vimeo.com/17785736
     {{ HTML::link_to_route("new_movie", 'Create a new movie'); }}
     {{ HTML::link_to_route("movie", "show a moview", array(36)) }}
 
+### Nested Controller
 
-    
+    // Folder path admin/...
+    // Url path http://l.com/admin/preferences/edit  
+
+    class Admin_Preferences_Controller extends Base_Controller {
+       ...
+    }
+
+
 
 
 
