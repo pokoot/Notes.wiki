@@ -282,6 +282,19 @@ Teach a dog to rest : http://vimeo.com/17785736
         var_dump($sql);
     });
       
+    // Delete Post
+    Author::find(1)->posts()->delete();
+
+### Eager Loading
+    
+    Post::with('author')->where('author_id', '=', $id)->get();
+
+
+
+
+
+        
+  
 
 
 
