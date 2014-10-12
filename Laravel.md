@@ -172,6 +172,8 @@
 
 ### Restful Guides
 
+Teach a dog to rest : http://vimeo.com/17785736
+
 |HTTP Verb| Path |Controller#Action|Used for|  
 |---|---|---|---|---|
 | GET  | /photos | photos#index  | display a list of all photos  | 
@@ -182,6 +184,8 @@
 |PATCH/PUT	|/photos/:id	|photos#update	|update a specific photo |
 |DELETE	|/photos/:id	|photos#destroy	| delete a specific photo |
     
+
+
 
 ### Restful Controller
 
@@ -238,5 +242,4 @@
 
   
   
-
 
