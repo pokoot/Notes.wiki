@@ -209,6 +209,15 @@ Teach a dog to rest : http://vimeo.com/17785736
     }    
 
 
+### Named Route
+    
+    Route::get('movies', array('s' => 'moviews', 'uses => 'movies@index'));
+    Route::get('movies/(:any)', array('as' => 'movie', 'uses' => 'movies@show');
+    Route::get('movies/new'), array('as' => 'new_movie', 'uses' => 'movies@new'));
+
+    {{ HTML::link_to_route("new_movie", 'Create a new movie'); }}
+    {{ HTML::link_to_route("movie", "show a moview", array(36)) }}
+
 
     
 
