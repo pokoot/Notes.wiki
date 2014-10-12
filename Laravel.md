@@ -253,8 +253,46 @@ Teach a dog to rest : http://vimeo.com/17785736
     }));
 
 
+### Eloquent 201
+
+    Class Author extends Eloquent {      
+      public function posts() {
+          return $this->has_many('Post');
+      } 
+    }
+
+    Class Post extends Eloquent {
+       public function author() {
+            return $this->belongs_to('Author');
+       }
+    }
+         
+
+    // Insert 
+
+    Author::find(1)->posts->insert(array(
+        'title' => 'My first post', 
+        'body' => Body for the post'
+    ));
+   
+    // Find
+    Author::find(1)->posts;
+    Author::find(1)->author;
+
+    // Event listener
+    Event::listen('laravel.query', function($sql) {
+        var_dump($sql);
+    });
+      
+
+
+
+
     
 
+
+
+   
 
     
 
