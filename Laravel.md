@@ -130,7 +130,29 @@
 
     https://github.com/JeffreyWay/Laravel-4-Generators
 
+### Sample Model
 
+    class Url extends Eloquent {
+        public static $timestamps = false;
+        public statuc $rules = array( 'url' => 'required|url' );    
+
+        public static function validate($input)
+        {
+            $v = Validator::make($input, static::$rules);
+            return $v->fails() ? $v : true;    
+        }
+
+        public static function get_unique_short_url()
+        {
+            $shortened = base_convert(rand(100,999), 10, 36);
+            if (static::where_shortened($shortened)->first()){
+                static::get_unique_short_url();
+            }
+        }
+
+
+    
+    }
     
 
 
