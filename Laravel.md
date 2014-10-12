@@ -232,6 +232,33 @@ Teach a dog to rest : http://vimeo.com/17785736
     }
 
 
+### Authentication
+
+    $credentials = array(
+        'username' => 'kim@pokoot.com', 
+        'password' => '123456'
+    );
+
+    if ( Auth::attempt($credentials) ) {
+        if (Auth::check()) return "session has been set, and user is logged in.";
+    }
+
+    // To do logout
+    Auth::logout
+
+    // Filter
+    Route::get('admin', array('before' => 'auth', function () {
+        $user = Auth::user();
+        return 'Private area admin';
+    }));
+
+
+    
+
+
+    
+
+
 
 
 
