@@ -265,11 +265,9 @@ Teach a dog to rest : http://vimeo.com/17785736
        public function author() {
             return $this->belongs_to('Author');
        }
-    }
-         
+    }         
 
     // Insert 
-
     Author::find(1)->posts->insert(array(
         'title' => 'My first post', 
         'body' => Body for the post'
