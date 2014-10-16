@@ -18,20 +18,11 @@ Here are the some list and settings that I generally use and like.
  * HTMLBeautify - https://sublime.wbond.net/packages/HTMLBeautify
  * Markdown Preview - https://sublime.wbond.net/packages/Markdown%20Preview
  * Bootstrap 3 - https://sublime.wbond.net/packages/Bootstrap%203%20Snippets
- * 
- 
-
-
  * SublimeLinter - https://sublime.wbond.net/packages/SublimeLinter
  * SublimeLinter-jshint - https://sublime.wbond.net/packages/SublimeLinter-jshint
  * SublimeLinter-php https://sublime.wbond.net/packages/SublimeLinter-php
+ * SublimeLinter-csslint - https://sublime.wbond.net/packages/SublimeLinter-csslint
  * Theme Soda - https://sublime.wbond.net/packages/Theme%20-%20Soda
- * 
-
-
-
-
-
 
 ### Settings - User
  
