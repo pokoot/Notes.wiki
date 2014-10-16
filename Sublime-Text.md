@@ -10,7 +10,16 @@ Here are the some list and settings that I generally use and like.
  * TrailingSpaces - https://sublime.wbond.net/packages/TrailingSpaces
  * Git - https://sublime.wbond.net/packages/Git
  * Emmet - https://sublime.wbond.net/packages/Emmet
+ * SideBarEnhancements - https://sublime.wbond.net/packages/SideBarEnhancements
+ * jQuery - https://sublime.wbond.net/packages/jQuery
+ * HTML5 - https://sublime.wbond.net/packages/HTML5
+ * Color Highligter - https://sublime.wbond.net/packages/Color%20Highlighter
+ * Pretty JSON - https://sublime.wbond.net/packages/Pretty%20JSON
+ * HTMLBeautify - https://sublime.wbond.net/packages/HTMLBeautify
+ * Markdown Preview - https://sublime.wbond.net/packages/Markdown%20Preview
+ * Bootstrap 3 - https://sublime.wbond.net/packages/Bootstrap%203%20Snippets
  * 
+ 
 
 
  * SublimeLinter - https://sublime.wbond.net/packages/SublimeLinter
