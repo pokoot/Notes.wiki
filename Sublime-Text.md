@@ -26,6 +26,7 @@ Here are the some list and settings that I generally use and like.
  * [Laravel Blade Highlighter](https://sublime.wbond.net/packages/Laravel%20Blade%20Highlighter)
  * [Laravel 4 Snippets](https://sublime.wbond.net/packages/Laravel%204%20Snippets)
  * [Laravel 4 Artisan](https://sublime.wbond.net/packages/Laravel%204%20Artisan)
+ * [Pretty Yaml](https://sublime.wbond.net/packages/Pretty%20YAML)
 
 ### Settings - User
 
