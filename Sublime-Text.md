@@ -24,6 +24,8 @@ Here are the some list and settings that I generally use and like.
  * [SublimeLinter-csslint](https://sublime.wbond.net/packages/SublimeLinter-csslint)
  * [Theme Soda](https://sublime.wbond.net/packages/Theme%20-%20Soda)
  * [Laravel Blade Highlighter](https://sublime.wbond.net/packages/Laravel%20Blade%20Highlighter)
+ * [Laravel 4 Snippets](https://sublime.wbond.net/packages/Laravel%204%20Snippets)
+ * [Laravel 4 Artisan](https://sublime.wbond.net/packages/Laravel%204%20Artisan)
 
 ### Settings - User
  
