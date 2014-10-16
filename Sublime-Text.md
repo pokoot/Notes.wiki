@@ -42,8 +42,8 @@ Here are the some list and settings that I generally use and like.
 		80,
 		120
 	],
-        "highlight_modified_tabs": true,
-	"highlight_line": false,
+    "highlight_modified_tabs": true,
+    "highlight_line": false,
 	"translate_tabs_to_spaces": true,
 	"theme": "Soda Dark 3.sublime-theme",
 	"soda_classic_tabs": true,
