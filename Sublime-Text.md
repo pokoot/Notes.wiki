@@ -2,27 +2,27 @@ Here are the some list and settings that I generally use and like.
 
 ### Curator
 
- * Alignment - https://sublime.wbond.net/packages/Alignment
- * BracketHighligter - https://sublime.wbond.net/packages/BracketHighlighter 
- * DocBlockr - https://sublime.wbond.net/packages/DocBlockr
- * LiveReload - https://sublime.wbond.net/packages/LiveReload
- * Markdown Preview - https://sublime.wbond.net/packages/Markdown%20Preview
- * TrailingSpaces - https://sublime.wbond.net/packages/TrailingSpaces
- * Git - https://sublime.wbond.net/packages/Git
- * Emmet - https://sublime.wbond.net/packages/Emmet
- * SideBarEnhancements - https://sublime.wbond.net/packages/SideBarEnhancements
- * jQuery - https://sublime.wbond.net/packages/jQuery
- * HTML5 - https://sublime.wbond.net/packages/HTML5
- * Color Highligter - https://sublime.wbond.net/packages/Color%20Highlighter
- * Pretty JSON - https://sublime.wbond.net/packages/Pretty%20JSON
- * HTMLBeautify - https://sublime.wbond.net/packages/HTMLBeautify
- * Markdown Preview - https://sublime.wbond.net/packages/Markdown%20Preview
- * Bootstrap 3 - https://sublime.wbond.net/packages/Bootstrap%203%20Snippets
- * SublimeLinter - https://sublime.wbond.net/packages/SublimeLinter
- * SublimeLinter-jshint - https://sublime.wbond.net/packages/SublimeLinter-jshint
- * SublimeLinter-php https://sublime.wbond.net/packages/SublimeLinter-php
- * SublimeLinter-csslint - https://sublime.wbond.net/packages/SublimeLinter-csslint
- * Theme Soda - https://sublime.wbond.net/packages/Theme%20-%20Soda
+ * [Alignment](https://sublime.wbond.net/packages/Alignment)
+ * [BracketHighligter]( https://sublime.wbond.net/packages/BracketHighlighter )
+ * [DocBlockr](https://sublime.wbond.net/packages/DocBlockr)
+ * [LiveReload](https://sublime.wbond.net/packages/LiveReload)
+ * [Markdown Preview](https://sublime.wbond.net/packages/Markdown%20Preview)
+ * [TrailingSpaces](https://sublime.wbond.net/packages/TrailingSpaces)
+ * [Git](https://sublime.wbond.net/packages/Git)
+ * [Emmet](https://sublime.wbond.net/packages/Emmet)
+ * [SideBarEnhancements](https://sublime.wbond.net/packages/SideBarEnhancements)
+ * [jQuery]( https://sublime.wbond.net/packages/jQuery)
+ * [HTML5](https://sublime.wbond.net/packages/HTML5)
+ * [Color Highligter](https://sublime.wbond.net/packages/Color%20Highlighter)
+ * [Pretty JSON](https://sublime.wbond.net/packages/Pretty%20JSON)
+ * [HTMLBeautify](https://sublime.wbond.net/packages/HTMLBeautify)
+ * [Markdown Preview](https://sublime.wbond.net/packages/Markdown%20Preview)
+ * [Bootstrap 3](https://sublime.wbond.net/packages/Bootstrap%203%20Snippets)
+ * [SublimeLinter](https://sublime.wbond.net/packages/SublimeLinter)
+ * [SublimeLinter-jshint](https://sublime.wbond.net/packages/SublimeLinter-jshint)
+ * [SublimeLinter-php](https://sublime.wbond.net/packages/SublimeLinter-php)
+ * [SublimeLinter-csslint](https://sublime.wbond.net/packages/SublimeLinter-csslint)
+ * [Theme Soda](https://sublime.wbond.net/packages/Theme%20-%20Soda)
 
 ### Settings - User
  
@@ -44,7 +44,6 @@ Here are the some list and settings that I generally use and like.
 	"soda_classic_tabs": true,
 	"soda_folder_icons": true
 }
-
 
 
 
