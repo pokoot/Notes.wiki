@@ -28,7 +28,6 @@ Here are the some list and settings that I generally use and like.
  * [Laravel 4 Artisan](https://sublime.wbond.net/packages/Laravel%204%20Artisan)
 
 ### Settings - User
- 
 
 {
 	 
@@ -47,5 +46,16 @@ Here are the some list and settings that I generally use and like.
 	"soda_classic_tabs": true,
 	"soda_folder_icons": true
 }
+
+
+### Key Bindings - User
+
+[
+
+{ "keys": ["ctrl+tab"], "command": "next_view" },
+{ "keys": ["ctrl+shift+tab"], "command": "prev_view" }
+
+]
+
 
 
