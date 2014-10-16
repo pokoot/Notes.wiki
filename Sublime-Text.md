@@ -29,7 +29,7 @@ Here are the some list and settings that I generally use and like.
 
 ### Settings - User
 
-{
+    {
 	 
 	"font_size": 11,
 	"ignored_packages":
@@ -45,17 +45,17 @@ Here are the some list and settings that I generally use and like.
 	"theme": "Soda Dark 3.sublime-theme",
 	"soda_classic_tabs": true,
 	"soda_folder_icons": true
-}
+    }
 
 
 ### Key Bindings - User
 
-[
+    [
 
-{ "keys": ["ctrl+tab"], "command": "next_view" },
-{ "keys": ["ctrl+shift+tab"], "command": "prev_view" }
+        { "keys": ["ctrl+tab"], "command": "next_view" },
+        { "keys": ["ctrl+shift+tab"], "command": "prev_view" }
 
-]
+    ]
 
 
 
