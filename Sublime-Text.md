@@ -23,6 +23,7 @@ Here are the some list and settings that I generally use and like.
  * [SublimeLinter-php](https://sublime.wbond.net/packages/SublimeLinter-php)
  * [SublimeLinter-csslint](https://sublime.wbond.net/packages/SublimeLinter-csslint)
  * [Theme Soda](https://sublime.wbond.net/packages/Theme%20-%20Soda)
+ * [Laravel Blade Highlighter](https://sublime.wbond.net/packages/Laravel%20Blade%20Highlighter)
 
 ### Settings - User
  
@@ -44,6 +45,5 @@ Here are the some list and settings that I generally use and like.
 	"soda_classic_tabs": true,
 	"soda_folder_icons": true
 }
-
 
 
