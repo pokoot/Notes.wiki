@@ -19,7 +19,8 @@ LINUX
 [[Hadoop]]  
 [[Codeigniter]]  
 [[Bootstrap]]  
-[[Laravel]]  
+[[Laravel 4.2]]  
+[[Laravel 5]]  
 [[Sublime Text]]  
 
 
