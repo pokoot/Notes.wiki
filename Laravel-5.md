@@ -6,4 +6,17 @@
 
     php artisan app:name Groovey
 
+### Generators
 
+    //Composer
+    "way/generators" : "~3.0"
+
+    //Service Provider (config/app.php)
+    'Way\Generators\GeneratorsServiceProvider'
+
+
+   
+    
+    
+
+    
