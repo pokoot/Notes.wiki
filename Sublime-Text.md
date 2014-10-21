@@ -16,6 +16,7 @@ Here are the some list and settings that I generally use and like.
  * [Color Highligter](https://sublime.wbond.net/packages/Color%20Highlighter)
  * [Pretty JSON](https://sublime.wbond.net/packages/Pretty%20JSON)
  * [HTMLBeautify](https://sublime.wbond.net/packages/HTMLBeautify)
+ * [HTML-CSS-JS-Prettify](https://sublime.wbond.net/packages/HTML-CSS-JS%20Prettify)
  * [Markdown Preview](https://sublime.wbond.net/packages/Markdown%20Preview)
  * [Bootstrap 3](https://sublime.wbond.net/packages/Bootstrap%203%20Snippets)
  * [SublimeLinter](https://sublime.wbond.net/packages/SublimeLinter)
