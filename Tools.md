@@ -87,13 +87,11 @@ Change both `php.ini` for `CLI` and `APACHE`
 
     $ phpcs-fixer fix test.php
 
-### PSR (Broken Repo?)
+### PHPLOC
 
-> https://github.com/klaussilveira/phpcs-psr
+> https://github.com/sebastianbergmann/phploc
 
-    $ cd /usr/share/php/PHP/CodeSniffer/Standards
-    $ sudo git clone https://github.com/klaussilveira/phpcs-psr PSR
-    $ sudo phpcs --config-set default_standard PSR
+    $ composer global require 'phploc/phploc=*'
 
 ### PHPunit
 
