@@ -28,6 +28,8 @@ Here are the some list and settings that I generally use and like.
  * [Laravel 4 Snippets](https://sublime.wbond.net/packages/Laravel%204%20Snippets)
  * [Laravel 4 Artisan](https://sublime.wbond.net/packages/Laravel%204%20Artisan)
  * [Pretty Yaml](https://sublime.wbond.net/packages/Pretty%20YAML)
+ * [Sass Snippets](https://sublime.wbond.net/packages/SASS%20Snippets)
+ * [SassBeautify](https://sublime.wbond.net/packages/SassBeautify)
 
 ### Settings - User
 
