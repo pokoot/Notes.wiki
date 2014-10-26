@@ -140,7 +140,9 @@ Change both `php.ini` for `CLI` and `APACHE`
 ### Gems
 
     $ sudo gem install sass
+    $ sudo gem install scss-lint
     $ sudo gem install compass
+
  
 
    
