@@ -1,5 +1,16 @@
 Things you need to know in-order to setup a high traffic website.
 
+## LHNMPRR Stack
+
+* Linux
+* HAProxy
+* Nginx
+* Mysql
+* PHP 5.5 / PHP-FPM
+* Redis
+* Reque
+
+
 ## Tools
 
 Things you need to install.
