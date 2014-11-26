@@ -51,6 +51,8 @@ Bottom line, `nscd` is easy to install.
 
 http://www.haproxy.org/
 
+Good tutorial: https://www.youtube.com/watch?v=dRU7rqqX7ho  
+
 
     $ apt-get install haproxy
     $ vi /etc/haproxy/haproxy.cfg
