@@ -107,6 +107,17 @@ http://www.haproxy.org/
 
     $ service haproxy start
 
+## Web-UI
+
+    example.com:1936
+
+## CLi Monitoring
+
+Haproxy cli monitoring service
+
+    $ sudo apt-get install hatop
+    $ hatop -s /tmp/haproxy
+
 
 
 
