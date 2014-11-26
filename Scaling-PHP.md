@@ -47,7 +47,7 @@ There are 2 choices here. `nscd` and `dnsmasq`.
 
 Bottom line, `nscd` is easy to install.
 
-## HAProxy
+## HAProxy (High Availability Proxy)
 
 http://www.haproxy.org/
 
