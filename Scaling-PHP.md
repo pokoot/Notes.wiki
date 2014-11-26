@@ -118,12 +118,16 @@ Haproxy cli monitoring service
 
 ## Automatic Failover With Keepalived
 
+Host            
+    Virtual IP (192.168.56.200)
+    LoadBalancer.example.com (192.168.56.201)
+    LoadBalancerSpare.example.com (192.168.56.202)
 
+When the primary LoadBalancer.example.com dies. The spare part goes up automaticaly.
 
     $ apt-get install keepalived
 
-    // Configure settings (LoadBalancer.example.com)
-   
+    // Configure settings (LoadBalancer.example.com)  
 
     $ vi /etc/keepalived/keepalived.conf
     vrrp_instance VI_1 {
@@ -132,12 +136,11 @@ Haproxy cli monitoring service
         virtual_router_id 51
         priority 101
         virtual_ipaddress {
-            192.51.100.40
+            192.168.56.200
         }
     }
 
-
-
+    // Configure settings (LoadBalancerSpare.example.com)  
     $ vi /etc/keepalived/keepalived.conf
     vrrp_instance VI_1 {
         interface eth0
@@ -145,15 +148,13 @@ Haproxy cli monitoring service
         virtual_router_id 51
         priority 100
         virtual_ipaddress {
-            192.51.100.40
+            192.168.56.200
         }
     }
 
-
-
     $ sudo service keepalive start
 
-    Nice to have if you have the money to support failover.
+Nice to have if you have the money to support failover.
 
    
     
