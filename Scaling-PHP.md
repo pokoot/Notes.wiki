@@ -119,11 +119,12 @@ Haproxy cli monitoring service
 ## Automatic Failover With Keepalived
 
 Host            
+
     Virtual IP (192.168.56.200)
     LoadBalancer.example.com (192.168.56.201)
     LoadBalancerSpare.example.com (192.168.56.202)
 
-When the primary LoadBalancer.example.com dies. The spare part goes up automaticaly.
+When the primary `LoadBalancer.example.com` dies. The spare part goes up automaticaly.
 
     $ apt-get install keepalived
 
