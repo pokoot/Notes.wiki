@@ -116,6 +116,47 @@ Haproxy cli monitoring service
     $ sudo apt-get install hatop
     $ hatop -s /tmp/haproxy
 
+## Automatic Failover With Keepalived
+
+
+
+    $ apt-get install keepalived
+
+    // Configure settings (LoadBalancer.example.com)
+   
+
+    $ vi /etc/keepalived/keepalived.conf
+    vrrp_instance VI_1 {
+        interface eth0
+        state MASTER
+        virtual_router_id 51
+        priority 101
+        virtual_ipaddress {
+            192.51.100.40
+        }
+    }
+
+
+
+    $ vi /etc/keepalived/keepalived.conf
+    vrrp_instance VI_1 {
+        interface eth0
+        state MASTER
+        virtual_router_id 51
+        priority 100
+        virtual_ipaddress {
+            192.51.100.40
+        }
+    }
+
+
+
+    $ sudo service keepalive start
+
+    Nice to have if you have the money to support failover.
+
+   
+    
 
 
 
