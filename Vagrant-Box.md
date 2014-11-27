@@ -6,7 +6,6 @@ http://www.vagrantbox.es/
 https://vagrantcloud.com
 
 * hashicorp/precise64
-* hashicorp/precise32
 
 
 ## Up 
