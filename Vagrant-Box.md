@@ -25,7 +25,7 @@ https://vagrantcloud.com
 
 Open via sublime and change syntax to Ruby and change line below.
 
-    config.vm.network "private_network", ip: "1.1.1.1"
+    config.vm.network "private_network", ip: "1.1.1.100"
 
 Then 
 
@@ -44,7 +44,7 @@ Install a web server
 
     $ sudo vim /etc/host
 
-    1.1.1.1 sandbox.com
+    1.1.1.100 sandbox.com
 
 ## Video Tutorial
 
