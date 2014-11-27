@@ -5,8 +5,7 @@ http://www.vagrantbox.es/
 
 https://vagrantcloud.com
 
-* hashicorp/precise64
-
+* ubuntu/trusty64
 
 ## Up 
 
