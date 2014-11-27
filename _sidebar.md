@@ -23,7 +23,7 @@ LINUX
 [[Laravel 5]]  
 [[Sublime Text]]  
 [[Scaling PHP]]  
-
+[[Vagrant Box]]  
 
 
 WINDOWS 
