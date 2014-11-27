@@ -54,7 +54,7 @@ https://www.youtube.com/watch?v=PmOMc4zfCSw
 
     $ rm -f ~/.bash_aliases && curl -Sso ~/.bash_aliases https://raw.githubusercontent.com/pokoot/Tools/master/.bash_aliases
 
-## Universal Colors
+## Dir Colors
     $ rm -f ~/.dircolors && curl -Sso ~/.dircolors https://raw.githubusercontent.com/huyz/dircolors-solarized/master/dircolors.ansi-universal
 
 
