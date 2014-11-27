@@ -10,8 +10,8 @@ https://vagrantcloud.com
 
 ## Up 
 
-    $ vagrant box add hashicorp/precise32
-    $ vagrant init hashicorp/precise32
+    $ vagrant box add hashicorp/precise64
+    $ vagrant init hashicorp/precise64
     $ vagrant up
     $ vagrant ssh
 
