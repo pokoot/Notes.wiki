@@ -9,8 +9,8 @@ https://vagrantcloud.com
 
 ## Up 
 
-    $ vagrant box add hashicorp/precise64
-    $ vagrant init hashicorp/precise64
+    $ vagrant box add ubuntu/trusty64
+    $ vagrant init ubuntu/trusty64
     $ vagrant up
     $ vagrant ssh
 
@@ -54,7 +54,6 @@ Install a web server
 ## Video Tutorial
 
 https://www.youtube.com/watch?v=PmOMc4zfCSw
-
 
 
 
