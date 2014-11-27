@@ -32,6 +32,26 @@ Then
     $ vagrant reload
 
 
+## Nginx
+
+Install a web server
+
+    $ sudo apt-get install nginx 
+    $ sudo service nginx start
+    $ curl localhost
+
+## Change Host File
+
+    $ sudo vim /etc/host
+
+    1.1.1.1 sandbox.com
+
+
+
+
+
+
+
 
 
 
