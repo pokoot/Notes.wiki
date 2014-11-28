@@ -49,7 +49,8 @@ Install a web server
 
 ## PHP5 - FPM
 
-    $ sudo apt-get install php5-fpm
+    $ sudo apt-get install php5-fpm 
+    $ sudo apt-get install php5-cli
     $ sudo vim /etc/php5/fpm/php.ini
     
     cgi.fix_pathinfo=0;
