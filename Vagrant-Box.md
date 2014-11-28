@@ -25,6 +25,9 @@ Open via sublime and change syntax to Ruby and change line below.
 
     config.vm.network "private_network", ip: "1.1.1.100"    
     config.vm.synced_folder "./www", "/usr/share/nginx/html"
+    config.vm.provider "virtualbox" do |vb|
+        vb.customize ["modifyvm", :id, "--memory", "1024"]
+    end
 
 Then create a folder ./www 
 
