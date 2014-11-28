@@ -156,7 +156,11 @@ Backup my.cnf
 
     $ sudo cp /etc/mysql/my.cnf /etc/mysql/my.cnf.backup   
 
+Debugging my.cnf
 
+    $ /usr/sbin/mysqld --help --verbose --skip-networking --defaults-file=/etc/mysql/my.cnf --pid-file=$(tempfile) 1>/dev/null
+
+   
 
    
 
