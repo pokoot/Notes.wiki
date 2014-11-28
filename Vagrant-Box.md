@@ -152,7 +152,9 @@ Note: Must have at least 1Gig of RAM.
 
 ## Configure Mysql
    
-   
+Backup my.cnf
+
+    $ sudo cp /etc/mysql/my.cnf /etc/mysql/my.cnf.backup   
 
 
 
