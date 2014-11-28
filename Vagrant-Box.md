@@ -54,6 +54,11 @@ Install a web server
     $ sudo vim /etc/php5/fpm/php.ini
     
     cgi.fix_pathinfo=0;
+    error_reporting= E_ALL | E_STRICT
+    display_errors = On
+    log_errors = on
+    log_errors_max_len = 0
+    error_log = /tmp/php_nginx_error.log
 
     $ sudo vim /etc/php5/fpm/pool.d/www.conf
 
