@@ -70,7 +70,13 @@ Restart php
 
 ## Configure Nginx
 
-    $ sudo vim /etc/nginx/sites-available/default
+Remove existing configuration
+   
+    $ cd /etc/nginx/sites-enabled/
+    $ sudo rm default
+    $ sudo touch sandbox.com
+
+    $ sudo vim /etc/nginx/sites-available/sandbox.com
    
     server {
             listen   80;         
