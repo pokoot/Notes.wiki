@@ -71,9 +71,7 @@ Restart php
 ## Configure Nginx
 
     $ sudo vim /etc/nginx/sites-available/default
-
-
-     [...]
+   
     server {
             listen   80;         
 
@@ -104,8 +102,7 @@ Restart php
             }
 
     }
-    [...]
-
+    
     
 Restart nginx
 
