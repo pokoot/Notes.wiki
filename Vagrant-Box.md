@@ -118,6 +118,7 @@ Restart nginx
 
 Note: Must have at least 1Gig of RAM.
 
+ 
     // Remove mysql, make sure you backup the data.
     $ sudo apt-get remove mysql-server mysql-client mysql-common
     $ sudo apt-get autoremove
@@ -149,6 +150,7 @@ Note: Must have at least 1Gig of RAM.
 
     // Secure Mysql
     /usr/bin/mysql_secure_installation
+ 
 
 ## Configure Mysql
    
