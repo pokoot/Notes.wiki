@@ -136,7 +136,7 @@ Restart nginx
     deb http://repo.percona.com/apt trusty main
     deb-src http://repo.percona.com/apt trusty main
 
-    $ touch /etc/apt/preferences.d/00percona.pref
+    $ sudo touch /etc/apt/preferences.d/00percona.pref
     $ sudo vim /etc/apt/preferences.d/00percona.pref
 
     Package: *
