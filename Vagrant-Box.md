@@ -47,7 +47,25 @@ Install a web server
 
     1.1.1.100 sandbox.com
 
+## PHP5 - FPM
 
+    $ sudo apt-get install php5-fpm
+    $ sudo vim /etc/php5/fpm/php.ini
+    
+    cgi.fix_pathinfo=0;
+
+    $ sudo vim /etc/php5/fpm/pool.d/www.conf
+
+    listen = /var/run/php5-fpm.sock
+
+Restart php
+
+    $ sudo service php5-fpm restart
+
+
+
+    
+    
 
 
 
