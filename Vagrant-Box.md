@@ -33,13 +33,6 @@ Then create a folder ./www
 
     $ vagrant reload
 
-## Bash Aliases
-
-    $ rm -f ~/.bash_aliases && curl -Sso ~/.bash_aliases https://raw.githubusercontent.com/pokoot/Tools/master/.bash_aliases
-
-## Dir Colors
-    $ rm -f ~/.dircolors && curl -Sso ~/.dircolors https://raw.githubusercontent.com/huyz/dircolors-solarized/master/dircolors.ansi-universal
-
 ## Nginx
 
 Install a web server
