@@ -165,8 +165,19 @@ Debugging my.cnf
     $ /usr/sbin/mysqld --help --verbose --skip-networking --defaults-file=/etc/mysql/my.cnf --pid-file=$(tempfile) 1>/dev/null
  
  
+## Phpmyadmin
+
+    $ sudo apt-get install phpmyadmin
+    
+    // or download the phpmyadmin from the website and paste to the html folder
+    $ sudo ln -s /usr/share/phpmyadmin /usr/share/nginx/html
+
+    $ sudo php5enmod mcrypt
+    $ sudo service php5-fpm restart
 
 
+
+    
    
 
    
