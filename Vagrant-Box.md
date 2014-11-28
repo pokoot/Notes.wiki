@@ -114,13 +114,48 @@ Restart nginx
 
     $ sudo service nginx restart
 
+## Percona
+
+
+    // Remove mysql, make sure you backup the data.
+    $ sudo apt-get remove mysql-server mysql-client mysql-common
+    $ sudo apt-get autoremove
+
+
+    // Add package
+    $ sudo apt-key adv --keyserver keys.gnupg.net --recv-keys 1C4CBDCDCD2EFD2A
+   
+    // Check distribution
+    $ lsb_release -c
+    Codename: trusty
+
+    // Install 
+    // Note about `trusty` distribution
+    $ sudo vim /etc/apt/sources.list
+
+    deb http://repo.percona.com/apt trusty main
+    deb-src http://repo.percona.com/apt trusty main
+
+    $ touch /etc/apt/preferences.d/00percona.pref
+    $ sudo vim /etc/apt/preferences.d/00percona.pref
+
+    Package: *
+    Pin: release o=Percona Development Team
+    Pin-Priority: 1001
+
+    $ sudo apt-get update
+    $ sudo apt-get install percona-server-server
+
+    // Secure Mysql
+    /usr/bin/mysql_secure_installation
+
+
+   
+   
 
 
 
+   
 
-
-
-
-
-
-
+    
+   
