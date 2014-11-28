@@ -116,6 +116,7 @@ Restart nginx
 
 ## Percona
 
+Note: Must have at least 1Gig of RAM.
 
     // Remove mysql, make sure you backup the data.
     $ sudo apt-get remove mysql-server mysql-client mysql-common
@@ -149,7 +150,7 @@ Restart nginx
     // Secure Mysql
     /usr/bin/mysql_secure_installation
 
-
+## Configure Mysql
    
    
 
