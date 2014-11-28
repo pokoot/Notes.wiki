@@ -23,8 +23,8 @@ https://vagrantcloud.com
 
 Open via sublime and change syntax to Ruby and change line below.
 
-    config.vm.network "private_network", ip: "1.1.1.100"
-    config.vm.synced_folder "./www", "/var/www"
+    config.vm.network "private_network", ip: "1.1.1.100"    
+    config.vm.synced_folder "./www", "/usr/share/nginx/html"
 
 Then create a folder ./www 
 
