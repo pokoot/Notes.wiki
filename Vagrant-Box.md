@@ -23,7 +23,7 @@ https://vagrantcloud.com
 
 Open via sublime and change syntax to Ruby and change line below.
 
-    config.vm.network "private_network", ip: "1.1.1.100"    
+    config.vm.network "private_network", ip: "2.2.2.2"    
     config.vm.synced_folder "./www", "/usr/share/nginx/html"
     config.vm.provider "virtualbox" do |vb|
         vb.customize ["modifyvm", :id, "--memory", "1024"]
@@ -51,7 +51,7 @@ Install a web server
 
     $ sudo vim /etc/host
 
-    1.1.1.100 sandbox.com
+    2.2.2.2 sandbox.com
 
 ## PHP5 - FPM
 
