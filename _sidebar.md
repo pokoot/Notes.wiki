@@ -12,7 +12,7 @@
 [[Laravel 5]]  
 [[Sublime Text]]  
 [[PHPStorm]]  
-[[Vagrant Box]]  
+[[Vagrant]]  
 [[Redis]]  
 [[Linux]]  
 [[Vim]]   
