@@ -57,5 +57,4 @@ Enter same passphrase again:
 
     ssh -T git@github.com
 
-
-### [[Next >>|Database]]
+ 
