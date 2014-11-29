@@ -1,7 +1,7 @@
 The Tools of the Modern Web Developer.
 
 
-### PHP Info
+## PHP Info
 
     $ rm /var/www/html/index.html
 
@@ -10,7 +10,7 @@ The Tools of the Modern Web Developer.
 
 > Control C to finish
 
-### Phi.ini
+## Phi.ini
 
 Change both `php.ini` for `CLI` and `APACHE`
 
@@ -33,7 +33,7 @@ Change both `php.ini` for `CLI` and `APACHE`
 
 
 
-### Dependecies
+## Dependecies
 
     $ sudo apt-get install g++
     $ sudo apt-get install curl
@@ -48,7 +48,7 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ sudo apt-get install php5-curl
 
 
-### Composer - Installer
+## Composer - Installer
 
 > http://getcomposer.org
 
@@ -59,14 +59,14 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ composer
 
 
-### Composer - Iniscan
+## Composer - Iniscan
 
     $ cd ~ && composer global require "psecio/iniscan=dev-master"
 
     $ iniscan scan --path=/etc/php5/cli/php.ini
     $ iniscan scan --path=/etc/php5/apache2/php.ini
 
-### Code Sniffer
+## Code Sniffer
 
 > http://pear.php.net/package/PHP_CodeSniffer/
 
@@ -78,7 +78,7 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ phpcs --standard=psr2 test.php
 
 
-### PHPCS Fixer
+## PHPCS Fixer
 
 > https://github.com/fabpot/PHP-CS-Fixer
 
@@ -87,13 +87,13 @@ Change both `php.ini` for `CLI` and `APACHE`
 
     $ phpcs-fixer fix test.php
 
-### PHPLOC
+## PHPLOC
 
 > https://github.com/sebastianbergmann/phploc
 
     $ composer global require 'phploc/phploc=*'
 
-### PHPunit
+## PHPunit
 
 > http://phpunit.de
 
@@ -104,7 +104,7 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ phpunit
 
 
-### Node.JS
+## Node.JS
 
 > http://nodejs.org
 
@@ -137,7 +137,7 @@ Change both `php.ini` for `CLI` and `APACHE`
     $ sudo npm install generator-angular -g
 
 
-### Gems
+## Gems
 
     $ sudo gem install sass
     $ sudo gem install scss-lint
