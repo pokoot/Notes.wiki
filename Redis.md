@@ -1,0 +1,22 @@
+## Installation
+
+    $ sudo apt-get install build-essential
+    $ sudo apt-get install tcl8.5
+    $ wget http://download.redis.io/releases/redis-2.8.9.tar.gz
+    $ tar xzf redis-2.8.9.tar.gz
+    $ cd redis-2.8.9
+    $ make
+    $ make test
+    $ sudo make install
+    $ cd utils
+    $ sudo ./install_server.sh
+    
+## Start and Stop
+    
+    $ sudo service redis_6379 start
+    $ sudo service redis_6379 stop
+
+## Start
+
+    $ redis-cli
+
