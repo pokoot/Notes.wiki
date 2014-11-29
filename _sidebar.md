@@ -19,6 +19,7 @@
 [[DNS]]  
 [[HAProxy]]  
 [[Failover]]  
+[[Nginx]]  
 
 **Archive**
 
