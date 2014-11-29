@@ -1,8 +1,7 @@
 **Table of Contents:**
 
-[[Introduction|Home]]  
-[[Apache]]  
 [[Git]]  
+[[Apache]]  
 [[Mysql]]  
 [[Tools]]  
 [[Mongodb]]  
