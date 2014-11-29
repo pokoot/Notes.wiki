@@ -1,7 +1,7 @@
-We will be using Mysql as our primary datatabase. Mysql is an open-source relational database management system (RDBMS). The SQL phrase stands for Structured Query Language.[4]
+We will be using Mysql as our primary datatabase. Mysql is an open-source relational database management system (RDBMS). The SQL phrase stands for Structured Query Language.
 
 
-### Configuration
+## Configuration
 
     $ sudo vi /etc/mysql/my.cnf
 
@@ -14,7 +14,7 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
     log-slow-queries = /tmp/mysql_slow_query.log
     log-queries-not-using-indexes
 
-### Restart Mysql
+## Restart Mysql
 
     $ sudo service mysql restart
 
@@ -29,12 +29,12 @@ Check if mysql is running and listining to the right ports
 
     $ mysql -u root -p
 
-### Phpmyadmin
+## Phpmyadmin
 
     $ sudo apt-get install phpmyadmin
 
 
-### Screencast
+## Screencast
 
 
 > **Step 1**  
@@ -62,13 +62,8 @@ Check if mysql is running and listining to the right ports
 
 
 
-### Access Phpmyadmin Thru Browser
+## Access Phpmyadmin Thru Browser
 
 > http://sandbox/phpmyadmin  
 
 > http://192.168.1.200/phpmyadmin
-
-
-### Alternative Client
-
-> http://www.heidisql.com/
