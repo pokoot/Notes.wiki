@@ -1,6 +1,6 @@
 Here are the some list and settings that I generally use and like. 
 
-### Curator
+## Curator
 
  * [Alignment](https://sublime.wbond.net/packages/Alignment)
  * [BracketHighligter]( https://sublime.wbond.net/packages/BracketHighlighter )
@@ -31,7 +31,7 @@ Here are the some list and settings that I generally use and like.
  * [Sass Snippets](https://sublime.wbond.net/packages/SASS%20Snippets)
  * [SassBeautify](https://sublime.wbond.net/packages/SassBeautify)
 
-### Settings - User
+## Settings - User
 
     {
 	 
@@ -54,7 +54,7 @@ Here are the some list and settings that I generally use and like.
     }
 
 
-### Key Bindings - User
+## Key Bindings - User
 
     [
 
