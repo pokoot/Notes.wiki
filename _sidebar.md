@@ -6,7 +6,6 @@ LINUX
 [[Virtualbox]]  
 [[Ubuntu]]  
 [[Network]]  
-[[Environment]]  
 [[Webmin]]  
 [[Samba]]  
 [[Virtual Host]]  
