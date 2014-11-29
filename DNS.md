@@ -2,9 +2,12 @@
 
 There are 2 choices here. `nscd` and `dnsmasq`. 
 
+## NSCD
+
     $ sudo apt-get install nscd
     $ sudo service nscd start
 
+## DNSMasq
 
     $ apt-get install dnsmasq
     $ vi /etc/dnsmasq.conf
