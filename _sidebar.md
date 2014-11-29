@@ -9,7 +9,7 @@ LINUX
 [[Webmin]]  
 [[Samba]]  
 [[Apache]]  
-[[Mail]]  
+[[Exim]]  
 [[Git]]  
 [[Database]]  
 [[Text Editor]]  
