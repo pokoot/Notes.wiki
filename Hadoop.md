@@ -1,6 +1,6 @@
 EMR = Elastic Map Reduce from Amazon (Cloud Solution) 
 
-### Hadoop Technology Stack:
+## Hadoop Technology Stack:
 
 - Hadoop Core
     - HDFS
@@ -33,24 +33,24 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     - Ambari
     - Oozie
 
-### Incubator Projects:
+## Incubator Projects:
 
     http://incubator.apache.org/projects/ 
 
 
-### Browse Hadoop Common URL's
+## Browse Hadoop Common URL's
 
     (Name Node) http://hnname:50070
     (Job Tracker) http://hnname:50030
     (Task Tracker) http://hnname:50060
 
-### Mapreducer Example
+## Mapreducer Example
 
     $ hadoop/bin/hadoop fs -mkdir /data
     $ hadoop/bin/hadoop fs -copyFromLocal words.txt /data
     $ hadoop/bin/hadoop jar hadoop/hadoop*examples*.jar wordcount /data/words.txt /data/resuts
 
-### Installation Single Node Cluster
+## Installation Single Node Cluster
    
     $ sudo apt-get install openssh-server
     $ ssh hnname
@@ -164,7 +164,7 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
      - HNData3
     
      
-###  @HNName 
+##  @HNName 
 
      // Copy Ssh keys
      $ ssh-copy-id i $HOME/.ssh/id_rsa.pub web@HNData1
@@ -203,7 +203,7 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
 
 
 
-### @HNData1, @HNData2, @HNData3 
+## @HNData1, @HNData2, @HNData3 
 
      // Point task tracker to job tracker (mapred.site.xml)
      // Point data nodes to name nodes (core-site.xml)
@@ -232,7 +232,7 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
      </configuration>
      
  
-### Decommission A Node 
+## Decommission A Node 
 
     $ sudo touch /usr/local/hadoop/excludes
     $ sudo vi /usr/local/hadoop/excludes
@@ -257,7 +257,7 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     // Start the balancer
     $ start-balancer.sh 
 
-### Troubleshooting Hadoop  
+## Troubleshooting Hadoop  
 
     $HADOOP_PREFIX/logs
 
@@ -270,7 +270,7 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     Check for corruption
     $ fsck
 
-### Data Data Data, Sample datas
+## Data Data Data, Sample datas
 
 * http://www.gutenberg.org
 * http://aws.amazon.com/datasets
@@ -278,7 +278,7 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
 * http://www.infochimps.com/
 
 
-### Pig Latin
+## Pig Latin
 
 High level data flow scripting language
 
@@ -295,7 +295,7 @@ Load -> Transform -> Result
     sorted = ORDER bigSpender BY $1 DESC
     DUMP sorted;
 
-### Hive
+## Hive
 
 Installation
     
@@ -327,7 +327,7 @@ Example
            sort by count desc;
 
 
-### HBASE
+## HBASE
 
 Installation 
     
@@ -389,7 +389,7 @@ Running
      disable 'htest'
      drop 'htest' 
 
-### Sqoop
+## Sqoop
 
 A transferring tool from HDFS data to SQl or the other way around. 
 
@@ -404,14 +404,14 @@ A transferring tool from HDFS data to SQl or the other way around.
      // Export
      sqoop export --connect "jdbc:sqlserver://192.168.0.12:1433;database=demodb" --username sa --password root --export-dir /data/big/output/part-00000 --table HadoopResults --input-fields-terminated-by '\t'
 
-### Cloudera 
+## Cloudera 
 
      http://www.cloudera.com/content/support/en/downloads.html
 
      http://www.cloudera.com/content/support/en/downloads/quickstart_vms/cdh-5-1-x1.html
 
 
-### Amazon EMR
+## Amazon EMR
 
      EC2 for processing
      S3 for data storage
@@ -419,7 +419,7 @@ A transferring tool from HDFS data to SQl or the other way around.
 
      http://aws.amazon.com
 
-### Microsoft HDInsight
+## Microsoft HDInsight
 
     HD - Hadoop Distribution
 
