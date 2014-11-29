@@ -35,9 +35,14 @@ Then create a folder ./www
 
 ## Nameserver
 
-    $ sudo vim /etc/resolv.conf
+    $ sudo vim /etc/resolvconf/resolv.conf.d/head
     
     nameserver 8.8.8.8   
+
+    $ ln -s /etc/resolvconf/resolv.conf.d/head /etc/resolv.conf
+    $ resolvconf -u
+    $ /etc/init.d/networking restart
+
 
 ## Nginx
 
@@ -241,6 +246,10 @@ Grant access to localhost
 
     $ sudo php5enmod mcrypt
     $ sudo service php5-fpm restart
+
+## Redis
+
+    $ sudo apt-get install build-essential
 
 
 
