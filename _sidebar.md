@@ -25,7 +25,7 @@ LINUX
 [[Scaling PHP]]  
 [[Vagrant Box]]  
 [[Redis]]  
-[[Linux]] 
+[[Linux]]   
 [[DNS]]  
 [[HAProxy]]  
 [[Failover]]  
