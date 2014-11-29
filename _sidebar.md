@@ -1,18 +1,9 @@
-Table of Contents:
-
-LINUX
+**Table of Contents:**
 
 [[Introduction|Home]]  
-[[Virtualbox]]  
-[[Ubuntu]]  
-[[Network]]  
-[[Webmin]]  
-[[Samba]]  
 [[Apache]]  
-[[Exim]]  
 [[Git]]  
 [[Mysql]]  
-[[Vim]]  
 [[Tools]]  
 [[Mongodb]]  
 [[Hadoop]]  
@@ -24,7 +15,17 @@ LINUX
 [[PHPStorm]]  
 [[Vagrant Box]]  
 [[Redis]]  
-[[Linux]]   
+[[Linux]]  
+[[Vim]]   
 [[DNS]]  
 [[HAProxy]]  
 [[Failover]]  
+
+**Archive**
+
+[[Virtualbox]]  
+[[Ubuntu]]  
+[[Network]]  
+[[Webmin]]  
+[[Samba]]  
+[[Exim]]  
