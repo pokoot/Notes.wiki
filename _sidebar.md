@@ -8,7 +8,7 @@ LINUX
 [[Network]]  
 [[Webmin]]  
 [[Samba]]  
-[[Virtual Host]]  
+[[Apache]]  
 [[Mail]]  
 [[Git]]  
 [[Database]]  
