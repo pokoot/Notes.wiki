@@ -11,7 +11,7 @@ Things you need to know in-order to setup a high traffic website.
 * Reque
 
 
-## Tools
+## Dependencies
 
 Things you need to install.
 
@@ -19,6 +19,7 @@ Things you need to install.
     $ sudo apt-get install htop
     $ sudo apt-get install tree
     $ sudo apt-get install vim
+    $ sudo apt-get install vnstat
 
 ## Name Service Cache Daemon
 
