@@ -174,7 +174,13 @@ Grant access to localhost
     $ mysql -u root -p 
     mysql > GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'password';
     mysql > FLUSH PRIVILEGES;
+    mysql > use mysql;
+    mysql > select host, user from user;
+   
+    // Update privileges
+    mysql > update user set host=’%’ where user=’root’ and host=’ubuntuserv';
  
+
 ## Phpmyadmin
 
     $ sudo apt-get install phpmyadmin
