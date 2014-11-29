@@ -12,7 +12,7 @@ LINUX
 [[Exim]]  
 [[Git]]  
 [[Mysql]]  
-[[Text Editor]]  
+[[Vim]]  
 [[Tools]]  
 [[Mongodb]]  
 [[Hadoop]]  
