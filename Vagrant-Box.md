@@ -33,6 +33,12 @@ Then create a folder ./www
 
     $ vagrant reload
 
+## Nameserver
+
+    $ sudo vim /etc/resolv.conf
+    
+    nameserver 8.8.8.8   
+
 ## Nginx
 
 Install a web server
