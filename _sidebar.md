@@ -22,7 +22,6 @@ LINUX
 [[Laravel 5]]  
 [[Sublime Text]]  
 [[PHPStorm]]  
-[[Scaling PHP]]  
 [[Vagrant Box]]  
 [[Redis]]  
 [[Linux]]   
