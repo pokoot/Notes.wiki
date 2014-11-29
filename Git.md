@@ -2,7 +2,7 @@ In software development, Git is a distributed revision control and source code m
 
 We wIll be using `github` as our scm. Signup and register at [github.com](http://github.com).
 
-### Install
+## Install
 
     $ sudo apt-get install git-core
     $ sudo apt-get install openssh-client
@@ -11,7 +11,7 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
 
     $ rm -f ~/.gitconfig &&  curl -Sso ~/.gitconfig https://raw.githubusercontent.com/pokoot/Tools/master/.gitconfig
 
-### Git Setup
+## Git Setup
 
 > Replace `name` with your name
 
@@ -19,7 +19,7 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
     $ git config --global user.email  "name@gmail.com"
 
 
-### SSH Config
+## SSH Config
 
     $ mkdir ~/.ssh && cd .ssh
     $ ssh-keygen -t rsa -C "name@gmail.com"
@@ -43,17 +43,17 @@ Enter same passphrase again:
 
 
 
-### Add SSH keys to Github.com
+## Add SSH keys to Github.com
 
     $ cat ~/.ssh/git.pub
 
-### Authorized the keys
+## Authorized the keys
 
     $ cat ~/.ssh/git.pub >> ~/.ssh/authorized_key
 
 
 
-### Test Everything Out
+## Test Everything Out
 
     ssh -T git@github.com
 
