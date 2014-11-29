@@ -26,3 +26,6 @@ LINUX
 [[Vagrant Box]]  
 [[Redis]]  
 [[Linux]] 
+[[DNS]]  
+[[HAProxy]]  
+[[Failover]]  
