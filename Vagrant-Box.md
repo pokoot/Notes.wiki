@@ -82,7 +82,7 @@ Remove existing configuration
     $ sudo rm default
     $ sudo touch sandbox.com
 
-    $ sudo vim /etc/nginx/sites-available/sandbox.com
+    $ sudo vim /etc/nginx/sites-enabled/sandbox.com
    
     server {
             listen   80;         
@@ -113,12 +113,33 @@ Remove existing configuration
                     
             }
 
+            # This location block is used to view PHP-FPM stats
+            # TODO: Find a way to make this work.
+            location ~ ^/(php_status|php_ping)$ {
+                    fastcgi_pass unix:/var/run/php5-fpm.sock;
+                    fastcgi_param SCRIPT_FILENAME $fastcgi_script_name;
+                    include fastcgi_params;
+                    allow 127.0.0.1;
+                    deny all;
+            }
+
+
+            location /nginx_status { 
+                    stub_status on;
+                    access_log off;
+                    allow 127.0.0.1;
+                    deny all;
+            }
+
     }
     
     
 Restart nginx
 
     $ sudo service nginx restart
+
+    $ sudo curl 127.0.0.1/nginx_status
+    $ sudo curl 127.0.0.1/php_status 
 
 ## Percona
 
