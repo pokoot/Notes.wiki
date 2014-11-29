@@ -123,7 +123,7 @@ Remove existing configuration
                     deny all;
             }
 
-
+            # This location block is used to view nginx stats
             location /nginx_status { 
                     stub_status on;
                     access_log off;
