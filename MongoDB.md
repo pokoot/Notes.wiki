@@ -1,4 +1,4 @@
-### Installation
+## Installation
 
     Visit official for update version.
 
@@ -8,27 +8,27 @@
     $ sudo apt-get install -y mongodb-org
 
 
-### Starting Mongo DB 
+## Starting Mongo DB 
     
     $ sudo mongod --smallfiles  
 
-### Common Administration Commands
+## Common Administration Commands
 
     $ sudo service mongod start
     $ sudo service mongod stop
     $ sudo service mongod restart
 
-### Log File Location 
+## Log File Location 
     
     /var/log/mongodb/mongod.log    
     
 
-### Loading a Data
+## Loading a Data
 
     $ mongo 127.0.0.1/your_database data.js 
 
 
-### Common Queries Command 
+## Common Queries Command 
 
     db.users.find();
     db.users.find().forEach(printjson);
@@ -45,7 +45,7 @@
     // Exclude specific fields
     db.links.find({favourites: 100}, {title: 0});
 
-### Advance Queries
+## Advance Queries
 
     // Operators
     db.links.find({ favourites : { $gt: 50 }, {title: 1, favourites: 1 , _id: 0} });
@@ -73,7 +73,7 @@
     db.links.find({ logins: { $elemMatch: { at: { $lt: new Date(2012,3,30)} } } }, { name: 1, logins:1} )
     
 
-### Making Where More Complex
+## Making Where More Complex
 
     // Where
     db.users.find( {$where: 'this.name.first === "John"'} )
@@ -85,12 +85,12 @@
 
     db.users.find( { $where: f });    
 
-### Distinct
+## Distinct
    
     db.links.distinct('url');
     db.links.distinct('favourites');
 
-### Group
+## Group
 
     db.links.group({ 
         key: { userId: true },
@@ -100,29 +100,29 @@
     })
 
 
-### Regular Expression
+## Regular Expression
     
     db.links.find( {title: /test\+$/ } , {title: 1});   
     db.links.find( {title: { $regex: /test\+$/ } }, {title: 1} );   
     db.links.find( {title: { $regex: /test\+$/ , $ne: "sample" } }, {title: 1} );   
 
-### Count
+## Count
 
     db.users.find({ 'name.first' : "John"}).count();
     db.users.count({ 'name.first' : "John"});
 
 
-### Ordering (1) Ascending (-1) Descending
+## Ordering (1) Ascending (-1) Descending
 
     db.blinks.find( {} , { title: 1, _id: 0}).sort( { title: 1 });
     db.blinks.find( {} , { title: 1, favourites: 1, _id: 0}).sort( {favourites: -1 , title: 1});
 
-### Limit N Documents
+## Limit N Documents
 
     db.blinks.find( {} , { title: 1, favourites: 1, _id: 0}).sort( {favourites: -}).limit(10);
 
 
-### Pagination Example
+## Pagination Example
 
     // Page 1
     db.links.find({}, {title: 1, _id: 0}).skip(0 * 3).limit(3);
@@ -130,7 +130,7 @@
     // Page 2
     db.links.find({}, {title: 1, _id: 0}).skip(1 * 3).limit(3);
 
-### Updating Documents
+## Updating Documents
  
     // 1st parameter = Condition
     // 2nd parameter = Change its job to developer 
@@ -157,13 +157,13 @@
     db.users.update( { name : 'Jane' }, { $set : { job: "developer" } , false, true }
 
 
-### Saving (Another way)
+## Saving (Another way)
 
     var o = db.users.findOne( { name: "Kim" } );
     o.job = "Web Developer";
     db.users.save(o);
 
-### Find And Modify
+## Find And Modify
     
     // new : true -- is to display the modified document
     db.users.findAndModify({
@@ -181,7 +181,7 @@
     })
     
 
-### Push (Push to an object)
+## Push (Push to an object)
 
     var n = { title: "Sample" };
     db.links.update(n, { $push: { tags: 'blog' } } );
@@ -192,7 +192,7 @@
     // Adding items to an array.
     db.links.update(n, { $addToSet: { tags: { $each: ['one', 'four'] } } });
 
-### Pull (Removing an object)
+## Pull (Removing an object)
 
     // Remove one item
     db.link.update(n, { $pull: { tags : 'four'} });
@@ -201,7 +201,7 @@
     db.link.update(n, { $pullAll: { tags : ['two' , 'three'] } });
 
 
-### Pop
+## Pop
 
     var n = { title: "Sample" };
    
@@ -211,11 +211,11 @@
     // Pop array at the beginning
     db.links.pop(n, { $pop : { tags: 1 }); 
 
-### Rename All Fields
+## Rename All Fields
 
     db.user.update( { field_old: true} , { $rename ; { 'field_old' : 'new_field'} } , false, true);
 
-### Deleting
+## Deleting
 
     db.users.remove({ name: 'Kim' });
 
@@ -230,7 +230,7 @@
     // Deleting database
     db.dropDatabase();
 
-### Indexing
+## Indexing
 
     db.links.find( {title: "Test"}).explain();
     db.system.indexes.find();
@@ -252,7 +252,7 @@
     db.links.dropIndex( "title_1_url_1");
     
 
-### PHP
+## PHP
 
     $m = new Mongo();
     $db = $m->Projec;
@@ -286,7 +286,7 @@
     $user->remove( array( "_id" => new MongoID( $_GET['id'] ));
 
 
-### NodeJS + Express Framework
+## NodeJS + Express Framework
  
     mongo = require("mongodb");
     
