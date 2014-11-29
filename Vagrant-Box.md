@@ -149,7 +149,14 @@ Remove existing configuration
             }
 
     }
+
+Configure nginx.conf
+
+    $ sudo vim /etc/nginx/nginx.conf
     
+    // removes caching
+    sendfile off; 
+       
     
 Restart nginx
 
