@@ -24,6 +24,7 @@ LINUX
 [[Sublime Text]]  
 [[Scaling PHP]]  
 [[Vagrant Box]]  
+[[Redis]]  
 
 
 WINDOWS 
