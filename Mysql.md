@@ -19,7 +19,9 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
     $ sudo service mysql restart
 
 
-### Check if mysql is running and listining to th right ports
+## Netstats 
+
+Check if mysql is running and listining to the right ports
 
     $ sudo netstat -nap | grep mysql
 
