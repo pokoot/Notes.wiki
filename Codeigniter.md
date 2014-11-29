@@ -1,7 +1,6 @@
-### Codeigniter Best Practices and Notes
+### Codeigniter Best Practices
 
-
-### Build a cms in codeigniter
+### Build A CMS
 
     http://code.tutsplus.com/courses/build-a-cms-in-codeigniter
 
@@ -24,7 +23,7 @@
     * config.php  
     * database.php
 
-### Package Manager for Codeigniter
+### Package Manager
 
     http://getsparks.org/
 
@@ -87,7 +86,7 @@
     https://gist.github.com/accent-interactive/3838495
 
 
-### Replacing an Existing Library
+### Replacing Existing Library
 
     ./libraries/session.php
 
