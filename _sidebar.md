@@ -14,7 +14,7 @@ LINUX
 [[Mysql]]  
 [[Text Editor]]  
 [[Tools]]  
-[[MongoDB]]  
+[[Mongodb]]  
 [[Hadoop]]  
 [[Codeigniter]]  
 [[Bootstrap]]  
