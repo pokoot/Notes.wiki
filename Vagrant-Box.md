@@ -164,6 +164,16 @@ Debugging my.cnf
 
     $ /usr/sbin/mysqld --help --verbose --skip-networking --defaults-file=/etc/mysql/my.cnf --pid-file=$(tempfile) 1>/dev/null
  
+Grant access to localhost
+
+    $ sudo vim /etc/mysql/my.cnf
+    
+    bind-address = 0.0.0.0
+
+    // Access root from anywhere
+    $ mysql -u root -p 
+    mysql > GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'password';
+    mysql > FLUSH PRIVILEGES;
  
 ## Phpmyadmin
 
