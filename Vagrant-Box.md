@@ -184,7 +184,7 @@ Grant access to localhost
     mysql > select host, user from user;
    
     // Update privileges
-    mysql > update user set host=’%’ where user=’root’ and host=’ubuntuserv';
+    mysql > update user set host=’%’ where user=’root’ and host=’localhost';
  
 
 ## Phpmyadmin
