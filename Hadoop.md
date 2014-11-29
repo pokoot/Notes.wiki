@@ -154,7 +154,7 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     $ hadoop-daemons.sh start namenode 
 
  
-### Installing Hadoop Multi Node 
+## Installing Hadoop Multi Node 
 
      // Assumtions
      - HNName (Name Node and Job Tracker)
@@ -195,14 +195,6 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
     $ start-dfs.sh
     $ start-mapred.sh
 
-
-
-
-
-
-
-
-
 ## @HNData1, @HNData2, @HNData3 
 
      // Point task tracker to job tracker (mapred.site.xml)
@@ -231,7 +223,6 @@ EMR = Elastic Map Reduce from Amazon (Cloud Solution)
          </property>
      </configuration>
      
- 
 ## Decommission A Node 
 
     $ sudo touch /usr/local/hadoop/excludes
@@ -326,7 +317,6 @@ Example
            having count > 50 
            sort by count desc;
 
-
 ## HBASE
 
 Installation 
@@ -359,7 +349,6 @@ Configuration
            <value>false</value>
        </property>
     </configuration>
-
 
 Running
 
@@ -425,90 +414,3 @@ A transferring tool from HDFS data to SQl or the other way around.
 
 
     https://azure.microsoft.com/en-us/pricing/free-trial/
-
-
-
-
-     
-
-
-
-
-
-   
-
-
-
-
-
-
-
-     
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-     
-    
- 
-     
-    
-
- 
-
-
-
-
-
-
-
-
-    
-
-
-     
-
-
-
-
-
-
-   
-
-    
-
-
-  
-
-    
-    
-
-
-
-
-    
-
-
-
-
-
-         
-
-
-
-
-
-
-
-
-    
