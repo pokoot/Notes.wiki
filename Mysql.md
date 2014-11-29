@@ -72,6 +72,3 @@ Check if mysql is running and listining to the right ports
 ### Alternative Client
 
 > http://www.heidisql.com/
-
-
-### [[Next >>|Text Editor]]
