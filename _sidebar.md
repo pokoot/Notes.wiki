@@ -11,7 +11,7 @@ LINUX
 [[Apache]]  
 [[Exim]]  
 [[Git]]  
-[[Database]]  
+[[Mysql]]  
 [[Text Editor]]  
 [[Tools]]  
 [[MongoDB]]  
