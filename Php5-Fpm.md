@@ -29,7 +29,7 @@
 
     date.timezone = 'UTC' 
   
-## www.conf
+## Conf
     
     $ sudo vim /etc/php5/fpm/pool.d/www.conf
 
