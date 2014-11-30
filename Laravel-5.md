@@ -1,12 +1,12 @@
-### Laracast
+## Laracast
 
     https://laracasts.com/series/whats-new-in-laravel-5/episodes/4
 
-### Change Namespace 
+## Change Namespace 
 
     php artisan app:name Groovey
 
-### Generators
+## Generators
 
     // Composer
     "way/generators" : "~3.0"
