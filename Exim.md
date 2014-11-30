@@ -1,10 +1,9 @@
-### Mail
+## Mail
 
 Exim is a message transfer agent (MTA)
 
 
-### Install
-
+## Install
 
     $ sudo apt-get install exim4
     $ sudo dpkg-reconfigure exim4-config
@@ -82,30 +81,26 @@ Exim is a message transfer agent (MTA)
     Replace "PASSWORD" with your password
 
 
-### Reboot Server
+## Reboot Server
 
     $ sudo reboot
 
 
-### Restart EXIM
+## Restart EXIM
 
     $ sudo service exim4 restart
 
 
-### Checking if Exim is listining to port 25
+## Checking if Exim is listining to port 25
 
     $ sudo netstat -nap | grep exim
 
 
-### Test everything out
+## Test everything out
 
     $ echo "This is a test." | mail -s Testing someone@gmail.com
 
 
-### Check logs
+## Check logs
 
     $ tail -F  /var/log/exim4/mainlog
-
-
-
-### [[Next >>|Git]]
