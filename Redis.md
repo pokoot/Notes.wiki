@@ -31,6 +31,7 @@
     $ make && make install 
  
     $ sudo vim /etc/php5/fpm/php.ini
+    $ sudo vim /etc/php5/conf.d/phpredis.ini  (Not sure why I cant find this).
     extension=redis.so
 
 
