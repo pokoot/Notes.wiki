@@ -4,7 +4,7 @@ Samba software, is a free, open source implementation of networking protocols to
 `M` - Message  
 `B` - Block  
 
-### Screenshots
+## Screenshots
 
 ![alt text](https://raw.github.com/pokoot/Tools/master/images/samba/01.png "Accessing via run")
 
@@ -12,18 +12,18 @@ Samba software, is a free, open source implementation of networking protocols to
 ![alt text](https://raw.github.com/pokoot/Tools/master/images/samba/02.png "Samba")
 
 
-### Create the Samba Share
+## Create the Samba Share
 
     $ sudo smbpasswd -a web
     $ sudo chown web:web -Rf /var/www/html
     $ sudo chmod 775 -Rf /var/www/html
 
-### Add a link to /var/www/html
+## Add a link to /var/www/html
 
     $ cd ~ && ln -s /var/www/html www
 
 
-### Edit SMB Configuration
+## Edit SMB Configuration
 
     $ sudo vim /etc/samba/smb.conf
 
@@ -45,14 +45,11 @@ security = `user`
     umask = 0775
 
 
-### Restart Samba
+## Restart Samba
 
     $ sudo service smbd restart
 
-### Access on Windows
+## Access on Windows
 
     \\192.168.1.200
     \\sandbox
-
-
-### [[Next >>|Virtual Host]]
