@@ -108,10 +108,7 @@ Fast, secure and stylishly simple, the Ubuntu operating system is used by 20 mil
 ![alt text](https://raw.github.com/pokoot/Tools/master/images/ubuntu/26.png "Step 26")
 
 
-### Update copy
+## Update copy
 
     $ sudo apt-get update
     $ sudo apt-get upgrade
-
-
-### [[Next >>|Network]]
