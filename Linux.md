@@ -15,4 +15,11 @@ Most common package I used.
     $ sudo sysctl -w net.ipv4.tcp_tw_reuse=1
     $ sudo sysctl -w net.ipv4.netfilter.ip_conntrack_tcp_timeout_time_wait=1
 
- 
+
+    // 
+    // In memory temp file 
+    $ sudo vim /etc/fstab
+    
+    tmpfs /tmp tmpfs defaults,nosuid,noatime 0 0
+    /dev/sdb1 / ext4 noatime,nodiratime,errors=remount-ro 0 1
+
