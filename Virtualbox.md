@@ -1,6 +1,6 @@
 Virtual box is a free software tool from Oracle that lets you run any operating system on top of your operating system.
 
-### Required Softwares
+## Required Softwares
 
 1. Download a copy of virutal box software.
 
@@ -13,8 +13,7 @@ Virtual box is a free software tool from Oracle that lets you run any operating 
 
 
 
-
-### Step by Step Guide.
+## Step by Step Guide.
 
 > All you need to do is follow the screen guide.
 
@@ -61,5 +60,3 @@ Change to fixed if your having some problems
 ![alt text](https://raw.github.com/pokoot/Tools/master/images/virtualbox/10.png "Step 10")
 
 
-
-### [[Next >>|Ubuntu]]
