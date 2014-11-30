@@ -1,7 +1,10 @@
-## PHP5 - FPM
+## Installation
 
     $ sudo apt-get install php5-fpm 
     $ sudo apt-get install php5-cli
+
+## Php.ini
+
     $ sudo vim /etc/php5/fpm/php.ini
     
     cgi.fix_pathinfo=0;
@@ -26,11 +29,14 @@
 
     date.timezone = 'UTC' 
   
+## www.conf
     
     $ sudo vim /etc/php5/fpm/pool.d/www.conf
 
     listen = /var/run/php5-fpm.sock
 
-Restart php
+## Service
+
+Restart server
 
     $ sudo service php5-fpm restart
