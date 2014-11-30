@@ -2,6 +2,16 @@
 
 There are 2 choices here. `nscd` and `dnsmasq`. 
 
+## Nameserver
+
+    $ sudo vim /etc/resolvconf/resolv.conf.d/head
+    
+    nameserver 8.8.8.8   
+
+    $ ln -s /etc/resolvconf/resolv.conf.d/head /etc/resolv.conf
+    $ resolvconf -u
+    $ /etc/init.d/networking restart
+
 ## NSCD
 
     $ sudo apt-get install nscd
@@ -25,14 +35,3 @@ There are 2 choices here. `nscd` and `dnsmasq`.
     198.51.100.17 server02.example
 
     $ service dnsmasq restart
-
-
-## Nameserver
-
-    $ sudo vim /etc/resolvconf/resolv.conf.d/head
-    
-    nameserver 8.8.8.8   
-
-    $ ln -s /etc/resolvconf/resolv.conf.d/head /etc/resolv.conf
-    $ resolvconf -u
-    $ /etc/init.d/networking restart
