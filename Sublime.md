@@ -1,6 +1,6 @@
 Here are the some list and settings that I generally use and like. 
 
-## Curated List 
+## Curated Packages
 
  * [Alignment](https://sublime.wbond.net/packages/Alignment)
  * [BracketHighligter]( https://sublime.wbond.net/packages/BracketHighlighter )
