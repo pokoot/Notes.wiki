@@ -14,7 +14,7 @@ Install a web server
 
 
 
-## Configure Nginx
+## Configure
 
 Remove existing configuration
    
