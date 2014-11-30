@@ -1,14 +1,14 @@
-### Documentation
+## Documentation
 
     laravel.com/docs
     laravel.io/forum
 
-### Generate Key
+## Generate Key
 
     php artisan key:generate
 
 
-### Passing variable to view
+## Passing variable to view
     
     return View::make('home.index')->with(array('var_1' => '1', 'var_2' => '2');
 
@@ -25,17 +25,17 @@
     return $view;
 
 
-### Helper functions
+## Helper functions
 
     dd - dump and die. Eg(dd(array(...));
 
-### Raw Query Binding
+## Raw Query Binding
 
     $title = "test title";
     $body = "Some body";
     DB::query('INSERT INTO post(title, body) VALUES (:title, :body)', array( $title, $body));
 
-### Fluent Query Builder
+## Fluent Query Builder
 
     DB::table('posts')->get();
     DB::table('posts')->first();
@@ -52,7 +52,7 @@
         $query->where('title', !=', 'My title');
     });
  
-### Eloquent
+## Eloquent
 
     $user = User::find(1);
     print $user->email;
@@ -80,7 +80,7 @@
         )
     );
 
-### Migration of DB
+## Migration of DB
 
     php artisan migrate:reset
     php artisan migrate:install
@@ -126,11 +126,11 @@
     // down
     $table->drop_unique('users_email_unique');
 
-### Generator
+## Generator
 
     https://github.com/JeffreyWay/Laravel-4-Generators
 
-### Sample Model
+## Sample Model
 
     class Url extends Eloquent {
         public static $timestamps = false;
@@ -151,7 +151,7 @@
         }   
     }
 
-### Controllers
+## Controllers
 
     // Register route
     Route::get('/', 'home@index');    
@@ -170,7 +170,7 @@
         return View::make('home.about');
     }    
 
-### Restful Guides
+## Restful Guides
 
 Teach a dog to rest : http://vimeo.com/17785736
 
@@ -185,9 +185,7 @@ Teach a dog to rest : http://vimeo.com/17785736
 |DELETE	|/photos/:id	|photos#destroy	| delete a specific photo |
     
 
-
-
-### Restful Controller
+## Restful Controller
 
 
     // Route
@@ -209,8 +207,8 @@ Teach a dog to rest : http://vimeo.com/17785736
     }    
 
 
-### Named Route
-    
+## Named Route
+   
     Route::get('movies', array('s' => 'moviews', 'uses => 'movies@index'));
     Route::get('movies/(:any)', array('as' => 'movie', 'uses' => 'movies@show');
     Route::get('movies/new'), array('as' => 'new_movie', 'uses' => 'movies@new'));
@@ -222,7 +220,7 @@ Teach a dog to rest : http://vimeo.com/17785736
     {{ HTML::link_to_route("new_movie", 'Create a new movie'); }}
     {{ HTML::link_to_route("movie", "show a moview", array(36)) }}
 
-### Nested Controller
+## Nested Controller
 
     // Folder path admin/...
     // Url path http://l.com/admin/preferences/edit  
@@ -232,7 +230,7 @@ Teach a dog to rest : http://vimeo.com/17785736
     }
 
 
-### Authentication
+## Authentication
 
     $credentials = array(
         'username' => 'kim@pokoot.com', 
@@ -253,7 +251,7 @@ Teach a dog to rest : http://vimeo.com/17785736
     }));
 
 
-### Eloquent 201
+## Eloquent 201
 
     Class Author extends Eloquent {      
       public function posts() {
@@ -285,63 +283,9 @@ Teach a dog to rest : http://vimeo.com/17785736
     // Delete Post
     Author::find(1)->posts()->delete();
 
-### Eager Loading
+## Eager Loading
     
     $posts = Post::with('author')->where('author_id', '=', $id)->get();
 
     rather than
     $posts = Author:find($id)->posts()->get();
-
-    
-
-
-
-
-
-        
-  
-
-
-
-
-    
-
-
-
-   
-
-    
-
-
-
-
-
-
-
-
-
-
-
-
-    
-    
-   
-
-    
-
-   
-
-   
-
-
-
-
-
-
-
-
-
-
-  
-  
-
