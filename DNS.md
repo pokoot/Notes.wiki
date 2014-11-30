@@ -1,7 +1,3 @@
-## Name Service Cache Daemon
-
-There are 2 choices here. `nscd` and `dnsmasq`. 
-
 ## Nameserver
 
     $ sudo vim /etc/resolvconf/resolv.conf.d/head
@@ -12,7 +8,7 @@ There are 2 choices here. `nscd` and `dnsmasq`.
     $ resolvconf -u
     $ /etc/init.d/networking restart
 
-## NSCD
+## NSCD (Name Server Cache Daemon)
 
     $ sudo apt-get install nscd
     $ sudo service nscd start
