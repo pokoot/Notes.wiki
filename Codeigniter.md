@@ -1,10 +1,10 @@
-### Codeigniter Best Practices
+## Codeigniter Best Practices
 
-### Build A CMS
+## Build A CMS
 
     http://code.tutsplus.com/courses/build-a-cms-in-codeigniter
 
-### .htaccess
+## .htaccess
 
     <IfModule mod_rewrite.c>
         Options +FollowSymLinks
@@ -15,7 +15,7 @@
         RewriteRule ^(.*)$ index.php/$1 [L]
     </IfModule> 
 
-### Configurations
+## Configurations
 
 ./config/development  
 ./config/production  
@@ -23,11 +23,11 @@
     * config.php  
     * database.php
 
-### Package Manager
+## Package Manager
 
     http://getsparks.org/
 
-### Composer
+## Composer
 
     on index.php
 
@@ -50,7 +50,7 @@
         print $parser->textileThis($string);
     }
 
-### Project Template
+## Project Template
    
     views/layouts/layout.php
 
@@ -62,7 +62,7 @@
     </div>
     
 
-### Debugging Tips
+## Debugging Tips
 
     $message = "Hacking attempt!";
     log_message($message, 'error');
@@ -76,7 +76,7 @@
     ...
     $this->benchmark->mark("sample_end");    
     
-### Helpers
+## Helpers
 
     ./config/autoload.php
 
@@ -86,7 +86,7 @@
     https://gist.github.com/accent-interactive/3838495
 
 
-### Replacing Existing Library
+## Replacing Existing Library
 
     ./libraries/session.php
 
@@ -94,7 +94,7 @@
      class CI_Session {
      }
 
-### Extending Core Class
+## Extending Core Class
 
     ./core/MY_Controller 
      
@@ -126,7 +126,7 @@
     }
 
 
-### MY_Model
+## MY_Model
 
     A good model class?
 
@@ -147,7 +147,7 @@
         }  
     }
       
-### Caching
+## Caching
 
     // cached for 60 minutes  
     // This is only good for static pages  
@@ -160,13 +160,13 @@
     http://framework.zend.com/manual/1.12/en/zend.cache.html
 
    
-### Modular HMVC
+## Modular HMVC
   
     https://wiredesignz/codeigniter=-modular-extensions-hmvc  
     https://bitbucket.org/wanwizard/modular-ci
 
 
-### Migration Command Line
+## Migration Command Line
 
 	<?php
 	class Migrate extends CI_Controller
@@ -244,7 +244,7 @@
 	}
 
 
-### Tips and Tricks
+## Tips and Tricks
  
      // xss
      $this->input->post('username', TRUE);
