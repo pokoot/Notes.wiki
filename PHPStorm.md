@@ -1,7 +1,6 @@
 PHP IDE that goes beyond the language.
 
-
-### Plugins
+## Plugins
 
 Here are some of the plugins that I do like personally. 
 
@@ -17,9 +16,7 @@ Here are some of the plugins that I do like personally.
 - JSTestDriver
 - Spell Checker
 
-
-
-### Project Settings
+## Project Settings
 
 - `Code Style`
   - Manage > Save as ... > Fig Standards 
@@ -72,9 +69,7 @@ Here are some of the plugins that I do like personally.
 - `Symonyfony 2 Plugin`
   - (check) Enable plugin for this project
 
-
-
-### IDE Settings
+## IDE Settings
 
 - `Appearance` 
   - (check) Show tool window bars
@@ -108,7 +103,7 @@ Here are some of the plugins that I do like personally.
 
 
 
-### Custom Shortcuts Keymap
+## Custom Shortcuts Keymap
 - Main menu > Window > Editor tabs > Close : `Ctrl`+`W`
 - Main menu > View > Tool Window > Structure : `Alt`+`2`
 - Main menu > View > Tool Window > Favorites : `Alt`+`3`
@@ -118,7 +113,7 @@ Here are some of the plugins that I do like personally.
 
 
 
-### Tips and Tricks
+## Tips and Tricks
 
 - Access All Shortcuts : `Ctrl`+`Shift`+`A`
 - Access Settings : `Ctrl`+`S`
