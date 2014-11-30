@@ -20,7 +20,20 @@
 
     $ redis-cli
 
-## PHP Session Via Redis
+## PHPRedis (Not sure if working)
 
+    $ sudo apt-get install build-essential
+    $ pecl install igbinary
+    $ git clone git://github.com/nicolasff/phpredis.git
+    $ cd phpredis
+    $ phpize
+    $ ./configure --enable-redis-igbinary
+    $ make && make install 
  
+    $ sudo vim /etc/php5/fpm/php.ini
+    extension=redis.so
+
+
+
+    
 
