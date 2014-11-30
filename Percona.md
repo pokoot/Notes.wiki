@@ -75,3 +75,41 @@ Grant access to localhost
     $ sudo php5enmod mcrypt
     $ sudo service php5-fpm restart
  
+## My.cnf
+
+/etc/mysql/my.cnf
+
+    // 2000 connections will use ~400MB of memory.
+    max_connections=2000
+
+    table_cache=250
+    query_cache_size=0
+    query_cache_type=0
+
+    // Splits up the file
+    innodb_file_per_table
+
+    innodb_file_format=barracuda
+    innodb_flush_method=O_DIRECT
+    innodb_flush_log_at_trx_commit=1
+    innodb_log_file_size=128M
+
+    // Only set to 1 on your master server
+    sync_binlog=1
+
+    // Set this to ~90% of your memory. This is probably the most important MySQL value that you need to tune.
+    innodb_buffer_pool_size=57000M  
+    
+    innodb_read_io_threads=32
+    innodb_write_io_threads=32
+    innodb_io_capacity = 5000
+    innodb_thread_concurrency=0
+    
+    
+
+
+
+
+
+    
+
