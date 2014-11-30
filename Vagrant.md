@@ -34,3 +34,11 @@ Then create a folder ./www
     $ vagrant reload
 
 
+## Standard Installation Checklist
+
+* Linux
+* DNS
+* Nginx
+* Php5-FPM
+* Percona
+
