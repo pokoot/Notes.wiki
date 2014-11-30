@@ -1,12 +1,12 @@
-### Broadcase Ip Address
+## Broadcase Ip Address
 
 > [Calculate your broadcast address](http://www.remotemonitoringsystems.ca/broadcast.php)
 
-### Change Ip Address
+## Change Ip Address
 
     $ sudo vim /etc/network/interfaces
 
-### Ipv4
+## Ipv4
 
 > You might have a hard time on figuring on what is your ip information, so be patient. 
 > YOur gateway ip address can be found in `ipconfig` of windows shell command.
@@ -21,28 +21,27 @@
     dns-nameservers 8.8.8.8 8.8.4.4
 
 
-### Resolv.conf
+## Resolv.conf
 
     $ sudo vi /etc/resolv.conf
 
     nameserver 8.8.8.8
     nameserver 8.8.4.4
 
-
-### Restart Network
+## Restart Network
 
     $ sudo service networking restart
 
-### Check Internet
+## Check Internet
 
     $ ping www.google.com
 
 
-### Download Putty
+## Download Putty
 
 > http://www.putty.org/
 
 From now on, you will be connecting to server via ssh putty.
 
 
-### [[Next >>|Environment]]
+## [[Next >>|Environment]]
