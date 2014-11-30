@@ -14,6 +14,7 @@ Most common package I used.
     $ sudo sysctl -w net.ipv4.ip_local_port_range="10000 65535"
     $ sudo sysctl -w net.ipv4.tcp_tw_reuse=1
     $ sudo sysctl -w net.ipv4.netfilter.ip_conntrack_tcp_timeout_time_wait=1
+    $ sudo sysctl -w vm.swappiness=0
 
 
     // Disable time log 
