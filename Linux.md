@@ -16,10 +16,12 @@ Most common package I used.
     $ sudo sysctl -w net.ipv4.netfilter.ip_conntrack_tcp_timeout_time_wait=1
 
 
-    // 
+    // Disable time log 
     // In memory temp file 
     $ sudo vim /etc/fstab
     
     tmpfs /tmp tmpfs defaults,nosuid,noatime 0 0
     /dev/sdb1 / ext4 noatime,nodiratime,errors=remount-ro 0 1
+
+    $ df -h
 
