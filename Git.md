@@ -15,8 +15,8 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
 
 > Replace `name` with your name
 
-    $ git config --global user.name "Name"
-    $ git config --global user.email  "name@gmail.com"
+    $ git config --global user.name "pokoot"
+    $ git config --global user.email  "pokoot@gmail.com"
 
 
 ## SSH Config
