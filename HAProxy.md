@@ -11,7 +11,7 @@ Tutorial: https://www.youtube.com/watch?v=dRU7rqqX7ho
 
 HAProxy won’t run until you enable the init.d script, so let’s do that now.
 
-    $ sudo vi /etc/default/haproxy
+    $ sudo vim /etc/default/haproxy
     
     # Set ENABLED to 1 if you want the init script to start haproxy.
     ENABLED=1
@@ -19,7 +19,7 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
     $ service haproxy start
 
 ## Haproxy.cfg
-    $ vi /etc/haproxy/haproxy.cfg
+    $ sudo vim /etc/haproxy/haproxy.cfg
 
     global
         maxconn 50000
