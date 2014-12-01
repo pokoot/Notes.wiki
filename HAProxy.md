@@ -16,6 +16,8 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
     # Set ENABLED to 1 if you want the init script to start haproxy.
     ENABLED=1
 
+## Start
+
     $ service haproxy start
 
 ## Haproxy.cfg
