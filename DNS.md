@@ -3,8 +3,12 @@
     $ sudo vim /etc/resolvconf/resolv.conf.d/head
     
     nameserver 8.8.8.8   
+  
+    // Backup resolve.conf and delete
+    $ sudo cp /etc/resolv.conf /etc/resolv.conf.backup
+    $ sudo rm /etc/resolv.conf
 
-    $ ln -s /etc/resolvconf/resolv.conf.d/head /etc/resolv.conf
+    $ sudo ln -s /etc/resolvconf/resolv.conf.d/head /etc/resolv.conf
     $ resolvconf -u
     $ /etc/init.d/networking restart
 
