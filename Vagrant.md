@@ -37,6 +37,7 @@ Then create a folder ./www
 
 ## Standard Installation Checklist
 
+* [Workflow](https://github.com/groovey/Workflow)
 * Linux
 * DNS
 * Nginx
