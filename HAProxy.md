@@ -3,8 +3,22 @@
 Website: http://www.haproxy.org/  
 Tutorial: https://www.youtube.com/watch?v=dRU7rqqX7ho  
 
+## Installation
 
     $ sudo apt-get install haproxy
+
+## Enable Haproxy
+
+HAProxy won’t run until you enable the init.d script, so let’s do that now.
+
+    $ vi /etc/default/haproxy
+    
+    # Set ENABLED to 1 if you want the init script to start haproxy.
+    ENABLED=1
+
+    $ service haproxy start
+
+## Haproxy.cfg
     $ vi /etc/haproxy/haproxy.cfg
 
     global
@@ -47,14 +61,7 @@ Tutorial: https://www.youtube.com/watch?v=dRU7rqqX7ho
         stats hide-version
         stats auth Username:Password
 
-HAProxy won’t run until you enable the init.d script, so let’s do that now.
 
-    $ vi /etc/default/haproxy
-    
-    # Set ENABLED to 1 if you want the init script to start haproxy.
-    ENABLED=1
-
-    $ service haproxy start
 
 ## Web-UI
 
