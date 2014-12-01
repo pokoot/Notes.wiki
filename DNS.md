@@ -12,6 +12,19 @@
     $ resolvconf -u
     $ /etc/init.d/networking restart
 
+## Hostname
+
+    $ sudo vim /etc/hostname
+    
+    your-server-name
+
+    $ sudo vim /etc/hosts
+
+    127.0.1.1 your-server-name
+
+ 
+
+
 ## NSCD (Name Server Cache Daemon)
 
     $ sudo apt-get install nscd
@@ -35,3 +48,5 @@
     198.51.100.17 server02.example
 
     $ service dnsmasq restart
+
+
