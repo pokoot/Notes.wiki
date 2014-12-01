@@ -10,8 +10,8 @@ https://vagrantcloud.com
 
 ## Up 
 
-    $ vagrant box add ubuntu/trusty64
-    $ vagrant init ubuntu/trusty64
+    $ vagrant box add ubuntu/trusty32
+    $ vagrant init ubuntu/trusty32
     $ vagrant up
     $ vagrant ssh
 
