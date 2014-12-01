@@ -4,7 +4,7 @@ Website: http://www.haproxy.org/
 Tutorial: https://www.youtube.com/watch?v=dRU7rqqX7ho  
 
 
-    $ apt-get install haproxy
+    $ sudo apt-get install haproxy
     $ vi /etc/haproxy/haproxy.cfg
 
     global
