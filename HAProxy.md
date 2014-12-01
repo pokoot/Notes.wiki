@@ -47,7 +47,7 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
         stats enable
         stats uri /
         stats hide-version
-        stats auth Username:Password
+        stats auth username:password
 
     frontend example.com
         bind *:80
@@ -60,8 +60,8 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
         balance roundrobin
         option httpchk HEAD / HTTP/1.1\r\nHost:\ example.com
         #option ssl-hello-chk
-        server web02 192.168.1.101:80 check
-        server web03 192.168.1.102:80 check
+        server web01 2.2.2.3:80 check
+        server web01 2.2.2.4:80 check
 
 ## Web-UI
 
