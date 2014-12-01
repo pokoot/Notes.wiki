@@ -8,7 +8,7 @@ Install a web server
 
 ## Change Host File
 
-    $ sudo vim /etc/host
+    $ sudo vim /etc/hosts
 
     2.2.2.2 sandbox.com
 
