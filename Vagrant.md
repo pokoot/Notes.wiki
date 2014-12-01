@@ -5,6 +5,7 @@ http://www.vagrantbox.es/
 
 https://vagrantcloud.com
 
+* ubuntu/trusty32
 * ubuntu/trusty64
 
 ## Up 
