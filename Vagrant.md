@@ -38,8 +38,8 @@ Then create a folder ./www
 ## Standard Installation Checklist
 
 * [Workflow](https://github.com/groovey/Workflow)
-* Linux
-* DNS
+* [Linux](https://github.com/pokoot/Notes/wiki/Linux)
+* [DNS](https://github.com/pokoot/Notes/wiki/DNS)
 * Nginx
 * Php5-FPM
 * Percona
