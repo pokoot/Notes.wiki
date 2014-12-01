@@ -49,16 +49,16 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
         stats hide-version
         stats auth username:password
 
-    frontend example.com
+    frontend frontend
         bind *:80
         bind *:443
         mode tcp
         default_backend application_servers
 
-    backend application_servers
+    backend servers
         mode tcp
         balance roundrobin
-        option httpchk HEAD / HTTP/1.1\r\nHost:\ example.com
+        option httpchk HEAD / HTTP/1.1\r\nHost:\ groovey.com
         #option ssl-hello-chk
         server web01 2.2.2.3:80 check
         server web02 2.2.2.4:80 check
