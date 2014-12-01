@@ -65,7 +65,7 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
 
 ## Web-UI
 
-    example.com:1936
+    http://groovey.com:1936
 
 ## CLi Monitoring
 
