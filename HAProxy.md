@@ -74,3 +74,7 @@ Haproxy cli monitoring service
 
     $ sudo apt-get install hatop
     $ hatop -s /tmp/haproxy
+
+## Session & Cookies
+
+    TODO
