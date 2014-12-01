@@ -53,7 +53,7 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
         bind *:80
         bind *:443
         mode tcp
-        default_backend application_servers
+        default_backend servers
 
     backend servers
         mode tcp
