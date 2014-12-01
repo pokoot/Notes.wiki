@@ -39,6 +39,19 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
         timeout client 5000ms
         timeout server 5000ms
         maxconn 50000
+    
+    listen stats *:1936
+        mode http
+        stats enable
+        stats uri /
+        stats hide-version
+        stats auth Username:Password
+
+    frontend example.com
+        bind *:80
+        bind *:443
+        mode tcp
+        default_backend application_servers
 
     backend application_servers
         mode tcp
@@ -47,21 +60,6 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
         option ssl-hello-chk
         server web02 192.168.1.101:80 check
         server web03 192.168.1.102:80 check
-
-    frontend example.com
-        bind *:80
-        bind *:443
-        mode tcp
-        default_backend application_servers
-
-    listen stats *:1936
-        mode http
-        stats enable
-        stats uri /
-        stats hide-version
-        stats auth Username:Password
-
-
 
 ## Web-UI
 
