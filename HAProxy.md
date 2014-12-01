@@ -57,7 +57,7 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
         mode tcp
         balance roundrobin
         option httpchk HEAD / HTTP/1.1\r\nHost:\ example.com
-        option ssl-hello-chk
+        #option ssl-hello-chk
         server web02 192.168.1.101:80 check
         server web03 192.168.1.102:80 check
 
