@@ -61,8 +61,8 @@ HAProxy won’t run until you enable the init.d script, so let’s do that now.
         balance roundrobin
         option httpchk HEAD / HTTP/1.1\r\nHost:\ groovey.com
         #option ssl-hello-chk
-        server web01 2.2.2.3:80 check
-        server web02 2.2.2.4:80 check
+        server web01 10.0.0.2:80 check
+        server web02 10.0.0.3:80 check
 
 ## Web-UI
 
