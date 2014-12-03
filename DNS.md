@@ -9,8 +9,8 @@
     $ sudo rm /etc/resolv.conf
 
     $ sudo ln -s /etc/resolvconf/resolv.conf.d/head /etc/resolv.conf
-    $ resolvconf -u
-    $ /etc/init.d/networking restart
+    $ sudo resolvconf -u
+    $ sudo /etc/init.d/networking restart
 
 ## Hostname
 
