@@ -39,6 +39,29 @@ Note: Must have at least 1Gig of RAM.
     // Secure Mysql
     /usr/bin/mysql_secure_installation
  
+## Problem Installing? 
+
+Try this it might work.
+
+[Source](http://nilinfobin.com/2014/01/percona-server-5-55-6-installation-failed-on-ubuntu-13-0413-10amd64/)
+
+
+    // The problems
+    $ dpkg --get-selections | grep -i libmysqlclient18
+    $ dpkg --get-selections | grep -i percona 
+
+    // The solution
+    $ sudo dpkg --purge libmysqlclient18:i386
+    $ dpkg --purge libmysqlclient18:amd64
+    $ sudo dpkg --purge libmysqlclient18.1
+    $ dpkg --get-selections | grep -i libmysql
+    $ sudo dpkg --purge percona-server-client-5.6
+    $ sudo dpkg --purge percona-server-server-5.6    
+    $ sudo apt-get -f install
+
+
+
+
 
 ## Configure Mysql
    
