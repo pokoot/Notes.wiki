@@ -60,9 +60,6 @@ Try this it might work.
     $ sudo apt-get -f install
 
 
-
-
-
 ## Configure Mysql
    
 Backup my.cnf
@@ -88,7 +85,7 @@ Debugging my.cnf
     mysql > use mysql;
     mysql > select host, user from user;
    
-    // Or ipdate privileges
+    // Or update privileges
     mysql > update user set host='%' where user='root' and host='localhost';
  
     $ sudo service mysql restart
