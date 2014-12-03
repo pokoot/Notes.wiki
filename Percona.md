@@ -62,7 +62,7 @@ Debugging my.cnf
     mysql > select host, user from user;
    
     // Update privileges
-    mysql > update user set host=’%’ where user=’root’ and host=’localhost';
+    mysql > update user set host='%' where user='root' and host='localhost';
  
 
 ## Phpmyadmin
