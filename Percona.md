@@ -64,8 +64,7 @@ Debugging my.cnf
     // Or ipdate privileges
     mysql > update user set host='%' where user='root' and host='localhost';
  
-
-Restart mysql `$ sudo service mysql restart`
+    $ sudo service mysql restart
 
 ## Phpmyadmin
 
