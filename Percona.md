@@ -186,10 +186,12 @@ Open a new window
     $ sudo service mysql restart
 
     $ mysql -u root -p
-    CHANGE MASTER TO MASTER_HOST='12.34.56.789',MASTER_USER='slave_user', MASTER_PASSWORD='password',     MASTER_LOG_FILE='mysql-bin.000001', MASTER_LOG_POS=  403;
-    START SLAVE;
-    SHOW SLAVE STATUS\G
-    SET GLOBAL SQL_SLAVE_SKIP_COUNTER = 1; SLAVE START; 
+    > CHANGE MASTER TO MASTER_HOST='10.0.0.110',MASTER_USER='slave_user', MASTER_PASSWORD='webdevel', MASTER_LOG_FILE='mysql-bin.000001', MASTER_LOG_POS = 403; 
+    > START SLAVE;
+    > SHOW SLAVE STATUS\G
+
+    // If there is an issue in connecting, you can try starting slave with a command to skip over it:
+    > SET GLOBAL SQL_SLAVE_SKIP_COUNTER = 1; SLAVE START; 
 
 
 
