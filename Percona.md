@@ -1,3 +1,7 @@
+## Tutorial
+
+https://www.digitalocean.com/community/tutorials/how-to-install-a-fresh-percona-server-or-replace-mysql
+
 ## Installation
 
 Note: Must have at least 1Gig of RAM.
@@ -113,4 +117,3 @@ Debugging my.cnf
 
 
     
-
