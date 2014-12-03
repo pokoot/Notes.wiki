@@ -168,8 +168,28 @@ Open a new window
 
 
     
+## Configure Slave
 
+    $ mysql -u root -p
+    > CREATE DATABASE test_replication;
+    > EXIT
 
+    $ mysql -u root -p test_replication < /tmp/test_replication.sql
+
+    $ sudo vim /etc/mysql/my.cnf
+    
+    server-id = 2
+    relay-log = /var/log/mysql/mysql-relay-bin.log    
+    log_bin = /var/log/mysql/mysql-bin.log
+    binlog_do_db = test_replication
+
+    $ sudo service mysql restart
+
+    $ mysql -u root -p
+    CHANGE MASTER TO MASTER_HOST='12.34.56.789',MASTER_USER='slave_user', MASTER_PASSWORD='password',     MASTER_LOG_FILE='mysql-bin.000001', MASTER_LOG_POS=  403;
+    START SLAVE;
+    SHOW SLAVE STATUS\G
+    SET GLOBAL SQL_SLAVE_SKIP_COUNTER = 1; SLAVE START; 
 
 
 
