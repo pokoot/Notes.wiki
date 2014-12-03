@@ -56,7 +56,7 @@ Debugging my.cnf
 
     // Access root from anywhere
     $ mysql -u root -p 
-    mysql > GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'password';
+    mysql > GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'webdevel';
     mysql > FLUSH PRIVILEGES;
     mysql > use mysql;
     mysql > select host, user from user;
