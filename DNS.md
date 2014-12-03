@@ -20,7 +20,7 @@
 
     $ sudo vim /etc/hosts
 
-    127.0.1.1 your-server-name
+    127.0.0.1 your-server-name
 
     // Restart to take effect
     $ sudo hostname your-server-name
