@@ -8,9 +8,12 @@ https://vagrantcloud.com
 * ubuntu/trusty32
 * ubuntu/trusty64
 
-## Up 
+## Add
 
     $ vagrant box add ubuntu/trusty32
+
+## Up 
+
     $ vagrant init ubuntu/trusty32
     $ vagrant up
     $ vagrant ssh
@@ -43,4 +46,3 @@ Then create a folder ./www
 * Nginx
 * Php5-FPM
 * Percona
-
