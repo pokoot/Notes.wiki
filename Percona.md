@@ -131,6 +131,41 @@ Debugging my.cnf
     innodb_thread_concurrency=0
     
     
+## Configure Master
+
+    $ sudo vim /etc/mysql/my.cnf
+    
+    server-id = 1
+    log_bin = /var/log/mysql/mysql-bin.log
+    binlog_do_db = test_replication
+   
+    $ sudo service mysql restart
+
+Grant slave access 
+    
+    mysql -u root -p
+    > GRANT REPLICATION SLAVE ON *.* TO 'slave_user'@'%' IDENTIFIED BY 'webdevel';
+    > FLUSH PRIVILEGES;
+    > use test_replication;
+    > FLUSH TABLES WITH READ LOCK;
+    > SHOW MASTER STATUS;
+
+```bash
++------------------+----------+------------------+------------------+-------------------+
+| File             | Position | Binlog_Do_DB     | Binlog_Ignore_DB | Executed_Gtid_Set |
++------------------+----------+------------------+------------------+-------------------+
+| mysql-bin.000001 |      403 | test_replication |                  |                   |
++------------------+----------+------------------+------------------+-------------------+
+1 row in set (0.01 sec) 
+```
+
+Open a new window 
+    $ mysqldump -u root -p --opt test_replication > /tmp/test_replication.sql
+
+
+
+
+    
 
 
 
