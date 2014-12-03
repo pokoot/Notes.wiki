@@ -61,9 +61,11 @@ Debugging my.cnf
     mysql > use mysql;
     mysql > select host, user from user;
    
-    // Update privileges
+    // Or ipdate privileges
     mysql > update user set host='%' where user='root' and host='localhost';
  
+
+Restart mysql `$ sudo service mysql restart`
 
 ## Phpmyadmin
 
