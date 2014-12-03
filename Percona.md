@@ -160,6 +160,7 @@ Grant slave access
 ```
 
 Open a new window 
+
     $ mysqldump -u root -p --opt test_replication > /tmp/test_replication.sql
 
 
