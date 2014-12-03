@@ -52,7 +52,7 @@ Try this it might work.
 
     // The solution
     $ sudo dpkg --purge libmysqlclient18:i386
-    $ dpkg --purge libmysqlclient18:amd64
+    $ sudo dpkg --purge libmysqlclient18:amd64
     $ sudo dpkg --purge libmysqlclient18.1
     $ dpkg --get-selections | grep -i libmysql
     $ sudo dpkg --purge percona-server-client-5.6
