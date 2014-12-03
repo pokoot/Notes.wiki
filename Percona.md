@@ -48,7 +48,7 @@ Debugging my.cnf
 
     $ /usr/sbin/mysqld --help --verbose --skip-networking --defaults-file=/etc/mysql/my.cnf --pid-file=$(tempfile) 1>/dev/null
  
-Grant access to localhost
+## Grant Access To Localhost
 
     $ sudo vim /etc/mysql/my.cnf
     
