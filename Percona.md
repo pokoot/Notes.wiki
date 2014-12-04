@@ -194,5 +194,14 @@ Open a new window
     > SET GLOBAL SQL_SLAVE_SKIP_COUNTER = 1; SLAVE START; 
 
 
+## Xtrabackup
+
+This needs to be installed on a different machine.
+
+    $ sudo apt-get install xtrabackup
+    $ innobackupex /backup/
+    $ innobackupex --apply-log /backup
+    $ tar -zcf backup.tar.gz -C /backup
+
 
     
