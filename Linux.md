@@ -26,3 +26,9 @@ Most common package I used.
 
     $ df -h
 
+
+## Most important Command In Linux
+
+    > ps ax | grep php-fpm
+    > strace -r -p 11662
+
