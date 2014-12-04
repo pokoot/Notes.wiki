@@ -12,7 +12,7 @@
     $ cd utils
     $ sudo ./install_server.sh
     
-## Start and Stop
+## Start
     
     $ sudo service redis_6379 start
     $ sudo service redis_6379 stop
