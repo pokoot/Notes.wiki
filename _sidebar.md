@@ -21,7 +21,7 @@
 [[Failover]]  
 [[Nginx]]  
 [[Php5 Fpm]]  
-[[Percona]] 
+[[Percona]]  
 [[Benchmarking]]  
 
 **Archive**
