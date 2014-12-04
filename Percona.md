@@ -196,7 +196,7 @@ Open a new window
 
 ## Xtrabackup
 
-This needs to be installed on a different machine.
+A dedicated slave for backup.
 
     $ sudo apt-get install xtrabackup
     $ innobackupex /backup/
