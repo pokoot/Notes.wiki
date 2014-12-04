@@ -20,6 +20,7 @@
 ## Cli
 
     $ redis-cli
+    > set server:name "groovey" 
 
 ## PHPRedis (Not sure if working)
 
