@@ -146,6 +146,9 @@ Grant slave access
     mysql -u root -p
     > GRANT REPLICATION SLAVE ON *.* TO 'slave_user'@'%' IDENTIFIED BY 'webdevel';
     > FLUSH PRIVILEGES;
+
+Backup db
+
     > use test_replication;
     > FLUSH TABLES WITH READ LOCK;
     > SHOW MASTER STATUS;
