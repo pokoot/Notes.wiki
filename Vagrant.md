@@ -38,6 +38,17 @@ Then create a folder ./www
     $ vagrant reload
 
 
+## Vagrant SSH
+
+On windows.
+
+- Convert the %USERPROFILE%\.vagrant.d\insecure_private_key to .ppk using `PuTTYGen`
+- Connection > SSH > Auth > Private key file
+- Host: 2.2.2.2
+- Port: 22
+- Default user: vagrant
+ 
+
 ## Standard Installation Checklist
 
 * [Workflow](https://github.com/groovey/Workflow)
