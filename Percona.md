@@ -160,7 +160,8 @@ Grant slave access
 ```
 
 Open a new window 
-    // Export database
+
+    // Export database  
     $ mysqldump -u root -p --opt test_replication > /tmp/test_replication.sql
 
     $ UNLOCK TABLES;
