@@ -42,7 +42,7 @@ Then create a folder ./www
 
 On windows.
 
-- Convert the %USERPROFILE%\.vagrant.d\insecure_private_key to .ppk using `PuTTYGen`
+- Convert the `%USERPROFILE%\.vagrant.d\insecure_private_key` to .ppk using `PuTTYGen`
 - `Connection` > `SSH` > `Auth` > `Private key file`
 - Host: `2.2.2.2`
 - Port: `22`
