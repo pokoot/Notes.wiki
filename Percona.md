@@ -198,12 +198,12 @@ Open a new window
     > SET GLOBAL SQL_SLAVE_SKIP_COUNTER = 1; SLAVE START; 
 
 
-## Xtrabackup
+## Xtrabackup (TODO)
 
 A dedicated slave for backup.
 
     $ sudo apt-get install xtrabackup
-    $ innobackupex /backup/
+    $ sudo innobackupex /backup
     $ innobackupex --apply-log /backup
     $ tar -zcf backup.tar.gz -C /backup
 
