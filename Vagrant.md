@@ -40,7 +40,7 @@ Then create a folder ./www
 
 ## Vagrant SSH
 
-On windows.
+On windows usign `putty`
 
 - Convert the `%USERPROFILE%\.vagrant.d\insecure_private_key` to .ppk using `PuTTYGen`
 - `Connection` > `SSH` > `Auth` > `Private key file`
