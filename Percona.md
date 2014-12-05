@@ -203,5 +203,8 @@ A dedicated slave for backup.
     $ innobackupex --apply-log /backup
     $ tar -zcf backup.tar.gz -C /backup
 
+## Percona Toolkit
+
+    $ sudo apt-get install percona-toolkit
 
     
