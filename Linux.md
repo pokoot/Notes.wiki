@@ -46,6 +46,12 @@ Host
 
 Remote Host
 
-    
 
+
+## SCP example commands
+
+http://www.hypexr.org/linux_scp_help.php
+
+
+    
 
