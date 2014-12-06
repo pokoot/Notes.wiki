@@ -36,11 +36,11 @@ Most common package I used.
 
 [Tutorial](https://www.youtube.com/watch?v=AyxPb-74r4U)
 
-Host
+Client
 
-    $ sudo useradd -m web
-    $ sudo usermod web -s /bin/bash
-    $ sudo passwd web
+    $ sudo useradd -m myuser
+    $ sudo usermod myuser -s /bin/bash
+    $ sudo passwd myuser
 
     $ ssh-keygen -t rsa
 
