@@ -36,15 +36,15 @@ Most common package I used.
 
 [Tutorial](https://www.youtube.com/watch?v=AyxPb-74r4U)
 
+Remote Host
+
+    $ sudo useradd -m web
+    $ sudo usermod web-s /bin/bash
+    $ sudo passwd web
+
 Client
 
-    $ sudo useradd -m myuser
-    $ sudo usermod myuser -s /bin/bash
-    $ sudo passwd myuser
-
     $ ssh-keygen -t rsa
-
-Remote Host
 
 
 
@@ -54,4 +54,3 @@ http://www.hypexr.org/linux_scp_help.php
 
 
     
-
