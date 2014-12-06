@@ -43,7 +43,7 @@ Remote Host (ex. 2.2.2.2)
     $ sudo passwd web
 
     // Authenticated user should have read and write permissions
-    $ chmod 600 .ssh/authorized_keys    
+    $ chmod 600 /home/web/.ssh/authorized_keys    
 
 Client
 
