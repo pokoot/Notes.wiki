@@ -65,7 +65,9 @@ Remote host
     $ cat id_rsa.pub >> authorized_keys
 
 
-## SCP example commands
+## SCP
+
+Some sample commands
 
 http://www.hypexr.org/linux_scp_help.php
 
