@@ -32,3 +32,20 @@ Most common package I used.
     > ps ax | grep php-fpm
     > strace -r -p 11662
 
+## OpenSSH 
+
+[Tutorial](https://www.youtube.com/watch?v=AyxPb-74r4U)
+
+Host
+
+    $ sudo useradd -m web
+    $ sudo usermod web -s /bin/bash
+    $ sudo passwd web
+
+    $ ssh-keygen -t rsa
+
+Remote Host
+
+    
+
+
