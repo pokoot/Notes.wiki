@@ -57,7 +57,7 @@ Client
 
     $ scp id_rsa.pub web@2.2.2.2:/home/web/.ssh/id_rsa.pub 
 
-Remove host
+Remote host
 
     $ cd /home/web/.ssh
     $ cat id_rsa.pub >> authorized_keys
