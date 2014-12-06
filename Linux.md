@@ -36,15 +36,26 @@ Most common package I used.
 
 [Tutorial](https://www.youtube.com/watch?v=AyxPb-74r4U)
 
-Remote Host
+Remote Host (ex. 2.2.2.2)
 
     $ sudo useradd -m web
     $ sudo usermod web-s /bin/bash
     $ sudo passwd web
 
+    // Authenticated user should have read and write permissions
+    $ chmod 600 .ssh/authorized_keys
+
+    // NOTE
+    // You can append manually the pub key (client) on the authorized_keys.
+
 Client
 
     $ ssh-keygen -t rsa
+    $ ssh-copy-id web@2.2.2.2
+
+
+
+
 
 
 
