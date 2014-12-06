@@ -34,7 +34,9 @@ Most common package I used.
 
 ## OpenSSH 
 
-[Tutorial](https://www.youtube.com/watch?v=AyxPb-74r4U)
+[Tutorial](https://help.ubuntu.com/12.04/serverguide/openssh-server.html)
+[Video Tutorial](https://www.youtube.com/watch?v=AyxPb-74r4U)
+
 
 Remote Host (ex. 2.2.2.2)
 
