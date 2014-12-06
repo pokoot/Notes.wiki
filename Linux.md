@@ -43,10 +43,7 @@ Remote Host (ex. 2.2.2.2)
     $ sudo passwd web
 
     // Authenticated user should have read and write permissions
-    $ chmod 600 .ssh/authorized_keys
-
-    // NOTE
-    // You can append manually the pub key (client) on the authorized_keys.
+    $ chmod 600 .ssh/authorized_keys    
 
 Client
 
@@ -54,9 +51,16 @@ Client
     $ ssh-copy-id web@2.2.2.2
 
 
+Another way of doing it.
 
+Client
 
+    $ scp id_rsa.pub web@2.2.2.2:/home/web/.ssh/id_rsa.pub 
 
+Remove host
+
+    $ cd /home/web/.ssh
+    $ cat id_rsa.pub >> authorized_keys
 
 
 ## SCP example commands
