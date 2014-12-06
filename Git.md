@@ -49,7 +49,7 @@ Enter same passphrase again:
 
 ## Authorized the keys
 
-    $ cat ~/.ssh/git.pub >> ~/.ssh/authorized_key
+    $ cat ~/.ssh/git.pub >> ~/.ssh/authorized_keys
 
 
 
