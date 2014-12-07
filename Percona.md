@@ -194,11 +194,11 @@ Open a new window
     $ mysql -u root -p
     > STOP SLAVE;
     > CHANGE MASTER TO 
-          MASTER_HOST='10.0.0.110',
-          MASTER_USER='slave_user', 
-          MASTER_PASSWORD='webdevel', 
-          MASTER_LOG_FILE='mysql-bin.000001', 
-          MASTER_LOG_POS = 403; 
+      MASTER_HOST='10.0.0.110',
+      MASTER_USER='slave_user', 
+      MASTER_PASSWORD='webdevel', 
+      MASTER_LOG_FILE='mysql-bin.000001', 
+      MASTER_LOG_POS = 403; 
 
     > START SLAVE;
     > SHOW SLAVE STATUS\G
@@ -230,7 +230,7 @@ A dedicated slave for backup.
     $ sudo innobackupex --apply-log /backup/2014-12-07_11-57-54
     $ sudo tar -zcf backup.tar.gz /backup/2014-12-07_11-57-54
 
-## Restore Backup
+## Restoring From Backup
    
     $ mysql -u root -p
     > show variables like 'datadir';
@@ -246,7 +246,30 @@ A dedicated slave for backup.
 
     // Backup existing mysql data
     $ cp -Rf /var/lib/mysql /var/lib/mysql_backup
-    
+    $ sudo rm -Rf /var/lib/mysql/*
+
+    // 1st way (best)
+    $ sudo innobackupex --copy-back ./2014-12-07_13-30-30/
+   
+    // 2nd. Scp copy.
+    // 3rd. Extract     
+
+
+    $ chown -R mysql:mysql /var/lib/mysql
+
+    $ sudo service mysql restart    
+
+    $ mysql -u root -p
+    > STOP SLAVE;
+    > CHANGE MASTER TO 
+      MASTER_HOST='10.0.0.110',
+      MASTER_USER='slave_user', 
+      MASTER_PASSWORD='webdevel', 
+      MASTER_LOG_FILE='mysql-bin.000009', 
+      MASTER_LOG_POS = 303; 
+
+    > START SLAVE;
+    > SHOW SLAVE STATUS\G
 
 
 ## Percona Toolkit
