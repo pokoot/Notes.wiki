@@ -41,7 +41,7 @@ Most common package I used.
 Remote Host (ex. 2.2.2.2)
 
     $ sudo useradd -m web
-    $ sudo usermod web-s /bin/bash
+    $ sudo usermod web -s /bin/bash
     $ sudo passwd web
 
     // Authenticated user should have read and write permissions
