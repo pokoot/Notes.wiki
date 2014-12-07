@@ -276,4 +276,8 @@ A dedicated slave for backup.
 
     $ sudo apt-get install percona-toolkit
 
+## 
+
+
+http://www.slideshare.net/prkart/percona-tool-kitfordba
     
