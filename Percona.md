@@ -192,7 +192,13 @@ Open a new window
     $ sudo service mysql restart
 
     $ mysql -u root -p
-    > CHANGE MASTER TO MASTER_HOST='10.0.0.110',MASTER_USER='slave_user', MASTER_PASSWORD='webdevel', MASTER_LOG_FILE='mysql-bin.000001', MASTER_LOG_POS = 403; 
+    > CHANGE MASTER TO 
+          MASTER_HOST='10.0.0.110',
+          MASTER_USER='slave_user', 
+          MASTER_PASSWORD='webdevel', 
+          MASTER_LOG_FILE='mysql-bin.000001', 
+          MASTER_LOG_POS = 403; 
+
     > START SLAVE;
     > SHOW SLAVE STATUS\G
 
