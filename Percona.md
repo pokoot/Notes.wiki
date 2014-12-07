@@ -244,7 +244,8 @@ A dedicated slave for backup.
 1 row in set (0.00 sec)
 ```
 
-
+    // Backup existing mysql data
+    $ cp -Rf /var/lib/mysql /var/lib/mysql_backup
     
 
 
