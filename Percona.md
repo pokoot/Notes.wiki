@@ -138,6 +138,7 @@ Debugging my.cnf
     server-id = 1
     log_bin = /var/log/mysql/mysql-bin.log
     binlog_do_db = test_replication
+    binlog_do_db = percona
    
     $ sudo service mysql restart
 
@@ -166,21 +167,24 @@ Open a new window
 
     // Export database  
     $ mysqldump -u root -p --opt test_replication > /tmp/test_replication.sql
+    $ mysqldump -u root -p --opt percona > /tmp/percona.sql
 
     $ UNLOCK TABLES;
     $ QUIT
-
 
     
 ## Configure Slave
 
     $ mysql -u root -p
     > CREATE DATABASE test_replication;
+    > CREATE DATABASE percona;
     > EXIT
 
     // Copy .sql file from master. 
     $ scp web@10.0.0.110:/tmp/test_replication.sql /tmp
+    $ scp web@10.0.0.110:/tmp/percona.sql /tmp
     $ mysql -u root -p test_replication < /tmp/test_replication.sql
+    $ mysql -u root -p percona < /tmp/percona.sql
 
     $ sudo vim /etc/mysql/my.cnf
     
@@ -213,7 +217,7 @@ Open a new window
 [Tutorial 2](http://dennyglee.com/2014/02/11/quick-tips-on-restoring-a-mysql-full-innobackupex-backup/)  
 [Slideshare](http://www.slideshare.net/nilnandan/percona-xtrabackup-mysql-meetup-mumbai)
 
-First, install as slave. See above. 
+First, install as slave. See above for instructions. 
 
 Edit `my.cnf` to automatically connect
 
