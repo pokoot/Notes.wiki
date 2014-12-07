@@ -278,14 +278,16 @@ A dedicated slave for backup.
 
 ## Validate Data
 
-    $ sudo apt-get install percona-toolkit
-
- 
 [Tutorial 1](http://www.lexiconn.com/blog/2014/04/how-to-set-up-selective-master-slave-replication-in-mysql/)  
 [Slideshare](http://www.slideshare.net/prkart/percona-tool-kitfordba)
 
+    // Install
+    $ sudo apt-get install percona-toolkit
 
+    // Validate
     $ pt-table-checksum --user=root --password=webdevel --databases test_replication --nocheck-replication-filters
+    
+    // Sync And Fix
     $
 
     
