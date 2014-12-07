@@ -211,7 +211,7 @@ Open a new window
 
 [Tutorial 1](http://www.percona.com/doc/percona-xtrabackup/2.1/howtos/setting_up_replication.html)  
 [Tutorial 2](http://dennyglee.com/2014/02/11/quick-tips-on-restoring-a-mysql-full-innobackupex-backup/)  
-[Slidshare](http://www.slideshare.net/nilnandan/percona-xtrabackup-mysql-meetup-mumbai)
+[Slideshare](http://www.slideshare.net/nilnandan/percona-xtrabackup-mysql-meetup-mumbai)
 
 Edit `my.cnf` to automatically connect
 
