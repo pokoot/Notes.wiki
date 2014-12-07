@@ -179,8 +179,8 @@ Open a new window
     > EXIT
 
     // Copy .sql file from master. 
-    $ scp web@10.0.0.110:/tmp/test_replication.sql /backup/
-    $ mysql -u root -p test_replication < /backup/test_replication.sql
+    $ scp web@10.0.0.110:/tmp/test_replication.sql /tmp
+    $ mysql -u root -p test_replication < /tmp/test_replication.sql
 
     $ sudo vim /etc/mysql/my.cnf
     
