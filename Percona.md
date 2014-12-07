@@ -276,8 +276,9 @@ A dedicated slave for backup.
 
     $ sudo apt-get install percona-toolkit
 
-## 
-
+ 
+[Tutorial 1](http://www.lexiconn.com/blog/2014/04/how-to-set-up-selective-master-slave-replication-in-mysql/)
+[Slideshare](http://www.slideshare.net/prkart/percona-tool-kitfordba)
 
 http://www.slideshare.net/prkart/percona-tool-kitfordba
     
