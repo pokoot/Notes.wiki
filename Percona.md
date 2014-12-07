@@ -227,7 +227,7 @@ A dedicated slave for backup.
     $ sudo innobackupex /backup
     $ innobackupex --apply-log /backup
     $ sudo innobackupex --apply-log /backup/2014-12-07_11-57-54
-    $ tar -zcf backup.tar.gz -C /backup
+    $ tar -zcf backup.tar.gz /backup/2014-12-07_11-57-54
 
 ## Percona Toolkit
 
