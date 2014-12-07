@@ -231,7 +231,21 @@ A dedicated slave for backup.
     $ sudo tar -zcf backup.tar.gz /backup/2014-12-07_11-57-54
 
 ## Restore Backup
+   
+    $ mysql -u root -p
+    > show variables like 'datadir';
 
+```bash
++---------------+-----------------+
+| Variable_name | Value           |
++---------------+-----------------+
+| datadir       | /var/lib/mysql/ |
++---------------+-----------------+
+1 row in set (0.00 sec)
+```
+
+
+    
 
 
 ## Percona Toolkit
