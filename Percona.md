@@ -226,7 +226,7 @@ A dedicated slave for backup.
     $ sudo apt-get install xtrabackup
     $ sudo innobackupex /backup
     $ innobackupex --apply-log /backup
-    $ sudo innobackupex --apply-log /backup/2014-12-07_112-57-54
+    $ sudo innobackupex --apply-log /backup/2014-12-07_11-57-54
     $ tar -zcf backup.tar.gz -C /backup
 
 ## Percona Toolkit
