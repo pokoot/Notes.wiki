@@ -284,10 +284,12 @@ A dedicated slave for backup.
     // Install
     $ sudo apt-get install percona-toolkit
 
-    // Validate
+    // Validate. Execute in master.
     $ pt-table-checksum --user=root --password=webdevel --databases test_replication --nocheck-replication-filters
     
-    // Sync And Fix
-    $
+    // Sync And Fix. Execute in Slaves
+    $ pt-table-sync --execute --sync-to-master slave-01
+    $ pt-table-sync --execute --sync-to-master slave-02
+    $ pt-table-sync --execute --sync-to-master slave-backup
 
     
