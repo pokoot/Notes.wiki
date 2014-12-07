@@ -211,6 +211,7 @@ Open a new window
 
 [Tutorial 1](http://www.percona.com/doc/percona-xtrabackup/2.1/howtos/setting_up_replication.html)  
 [Tutorial 2](http://dennyglee.com/2014/02/11/quick-tips-on-restoring-a-mysql-full-innobackupex-backup/)
+[Slidshare](http://www.slideshare.net/nilnandan/percona-xtrabackup-mysql-meetup-mumbai)
 
 Edit `my.cnf` to automatically connect
 
@@ -225,6 +226,7 @@ A dedicated slave for backup.
     $ sudo apt-get install xtrabackup
     $ sudo innobackupex /backup
     $ innobackupex --apply-log /backup
+    $ sudo innobackupex --apply-log /backup/2014-12-07_112-57-54
     $ tar -zcf backup.tar.gz -C /backup
 
 ## Percona Toolkit
