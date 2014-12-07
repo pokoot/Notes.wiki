@@ -207,7 +207,7 @@ Open a new window
     > SET GLOBAL SQL_SLAVE_SKIP_COUNTER = 1; SLAVE START; 
 
 
-## Xtrabackup (TODO)
+## Xtrabackup (TODO backup automatically)
 
 [Tutorial 1](http://www.percona.com/doc/percona-xtrabackup/2.1/howtos/setting_up_replication.html)  
 [Tutorial 2](http://dennyglee.com/2014/02/11/quick-tips-on-restoring-a-mysql-full-innobackupex-backup/)  
@@ -227,7 +227,7 @@ A dedicated slave for backup.
     $ sudo innobackupex /backup
     $ innobackupex --apply-log /backup
     $ sudo innobackupex --apply-log /backup/2014-12-07_11-57-54
-    $ tar -zcf backup.tar.gz /backup/2014-12-07_11-57-54
+    $ sudo tar -zcf backup.tar.gz /backup/2014-12-07_11-57-54
 
 ## Percona Toolkit
 
