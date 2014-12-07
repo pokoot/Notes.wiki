@@ -285,7 +285,7 @@ A dedicated slave for backup.
 [Slideshare](http://www.slideshare.net/prkart/percona-tool-kitfordba)
 
 
-     $ 
-pt-table-checksum --user=root --password=webdevel --databases test_replication --nocheck-replication-filters
+    $ pt-table-checksum --user=root --password=webdevel --databases test_replication --nocheck-replication-filters
+    $
 
     
