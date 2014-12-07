@@ -192,6 +192,7 @@ Open a new window
     $ sudo service mysql restart
 
     $ mysql -u root -p
+    > STOP SLAVE;
     > CHANGE MASTER TO 
           MASTER_HOST='10.0.0.110',
           MASTER_USER='slave_user', 
