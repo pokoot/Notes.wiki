@@ -212,6 +212,14 @@ Open a new window
 [Tutorial 1](http://www.percona.com/doc/percona-xtrabackup/2.1/howtos/setting_up_replication.html)  
 [Tutorial 2](http://dennyglee.com/2014/02/11/quick-tips-on-restoring-a-mysql-full-innobackupex-backup/)
 
+Edit `my.cnf` to automatically connect
+
+    $ sudo vim /etc/mysql/my.cnf
+    
+    [client]
+    user = root
+    password = webdevel
+
 A dedicated slave for backup.
 
     $ sudo apt-get install xtrabackup
