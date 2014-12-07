@@ -207,11 +207,13 @@ Open a new window
     > SET GLOBAL SQL_SLAVE_SKIP_COUNTER = 1; SLAVE START; 
 
 
-## Xtrabackup (TODO backup automatically)
+## Slave Backup - Xtrabackup
 
 [Tutorial 1](http://www.percona.com/doc/percona-xtrabackup/2.1/howtos/setting_up_replication.html)  
 [Tutorial 2](http://dennyglee.com/2014/02/11/quick-tips-on-restoring-a-mysql-full-innobackupex-backup/)  
 [Slideshare](http://www.slideshare.net/nilnandan/percona-xtrabackup-mysql-meetup-mumbai)
+
+First, install as slave. See above. 
 
 Edit `my.cnf` to automatically connect
 
