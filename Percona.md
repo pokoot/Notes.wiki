@@ -294,7 +294,7 @@ A dedicated slave for backup.
 
 ## Promote Slave To Master
 
-(Tutorial Not Sure)
+(Tutorial Not Sure)  
 [Tutorial 1](http://www.clusterdb.com/mysql/replication-and-auto-failover-made-easy-with-mysql-utilities)  
 [Tutorial Video](https://www.youtube.com/watch?v=yZJECIq5-Ac)
 
