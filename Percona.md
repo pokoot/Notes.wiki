@@ -294,5 +294,27 @@ A dedicated slave for backup.
 
 ## Promote Slave To Master
 
-[Tutorial 1](http://www.clusterdb.com/mysql/replication-and-auto-failover-made-easy-with-mysql-utilities)
+(Tutorial Not Sure)
+[Tutorial 1](http://www.clusterdb.com/mysql/replication-and-auto-failover-made-easy-with-mysql-utilities)  
 [Tutorial Video](https://www.youtube.com/watch?v=yZJECIq5-Ac)
+
+On your `master`
+
+    > DROP user `slave_user`;
+    > SET GLOBAL read_only=1;
+    > FLUSH TABLES WITH READ LOCK;
+
+Promote `slave-01` to `master`
+
+- Backup your master server databases and configurations.
+- Copy my.cnf from `master` particularly `log-bin` settings
+- `SHOW MASTER STATUS` to determine the bin log position.
+
+Point slaves to `slave-01`
+
+    > STOP SLAVE;
+    > CHANGE MASTER TO MASTER_HOST="slave-01",
+      MASTER_LOG_FILE="master-bin.000001", 
+      MASTER_LOG_POS=98;
+
+
