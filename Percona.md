@@ -292,4 +292,6 @@ A dedicated slave for backup.
     $ pt-table-sync --execute --sync-to-master slave-02
     $ pt-table-sync --execute --sync-to-master slave-backup
 
-    
+## Promote Slave To Master
+
+[Tutorial](https://www.youtube.com/watch?v=yZJECIq5-Ac)
