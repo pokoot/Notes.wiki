@@ -1,4 +1,4 @@
-## Apache Benchmark
+## Apache 
 
 [Video](https://www.youtube.com/watch?v=47w66qKY-4k)
 
@@ -48,7 +48,11 @@ Multiple urls
     $ siege -c50 -t10s -i -f urls.txt
 
 
+## Sysbench
 
+    $ sudo apt-get install sysbench
+
+   
 
   
     
