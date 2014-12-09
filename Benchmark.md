@@ -52,6 +52,8 @@ Multiple urls
 
 Careful to run on your machine, This might shoot your bill.
 
+[Tutorial](http://www.howtoforge.com/how-to-benchmark-your-system-cpu-file-io-mysql-with-sysbench)
+
 A tool to test cpu, memory, disk
 
     $ sudo apt-get install sysbench
