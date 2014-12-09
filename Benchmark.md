@@ -72,9 +72,10 @@ Test FileIO
 
 Test Mysql
 
-    $ 
+    $ sysbench --test=oltp --oltp-table-size=1000000 --mysql-db=test --mysql-user=root --mysql-password=webdevel prepare
+    $ sysbench --test=oltp --oltp-table-size=1000000 --mysql-db=test --mysql-user=root --mysql-password=webdevel --max-time=60 --oltp-read-only=on --max-requests=0 --num-threads=8 run
+    $ sysbench --test=oltp --mysql-db=test --mysql-user=root --mysql-password=webdevel cleanup
    
 
   
     
-
