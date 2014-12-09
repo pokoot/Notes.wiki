@@ -6,12 +6,31 @@
  
 Things to note  
 
-- `n` Number of request to perform
-- `c` Number of multiple request to make
+`n` Number of request to perform  
+`c` Number of multiple request to make
 
+Lets start testing
 
     $ ab -n 100 -c 1 http://groovey.dev/post
 
+Most Important stats.
+
+```bash
+Requests per second:    1812.49 [#/sec] (mean)
+Time per request:       55.173 [ms] (mean)
+
+Percentage of the requests served within a certain time (ms)
+  50%     54
+  66%     57
+  75%     61
+  80%     63
+  90%     67
+  95%     70
+  98%     73
+  99%     76
+ 100%     91 (longest request)
+
+``` 
 
 
 
