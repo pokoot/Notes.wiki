@@ -38,7 +38,18 @@ Percentage of the requests served within a certain time (ms)
 
     $ siege -c50 -t10s http://127.0.0.1
 
+Multiple urls
+
+    $ vim urls.txt
+        http://127.0.0.1/index.php
+        http://127.0.0.1/index.php
+        http://127.0.0.1/index.php
+
+    $ siege -c50 -t10s -i -f urls.txt
 
 
+
+
+  
     
 
