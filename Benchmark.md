@@ -8,6 +8,7 @@ Things to note
 - `n` Number of request to perform
 - `c` Number of multiple request to make
 
+
     $ ab -n 100 -c 1 http://groovey.dev/post
 
 
