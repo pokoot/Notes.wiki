@@ -32,5 +32,13 @@ Percentage of the requests served within a certain time (ms)
 
 ``` 
 
+## Siege
 
+    $ sudo apt-get install siege
+
+    $ siege -c50 -t10s http://127.0.0.1
+
+
+
+    
 
