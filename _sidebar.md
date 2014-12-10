@@ -23,6 +23,8 @@
 [[Php5 Fpm]]  
 [[Percona]]  
 [[Benchmark]]  
+[[Resque]]  
+
 
 **Archive**
 
