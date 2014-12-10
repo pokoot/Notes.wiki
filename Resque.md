@@ -18,5 +18,21 @@
     $ sudo resque-web -r 10.0.0.120:6379
 
 
+## Sample 
 
+    // TODO Add symbolic link
+    $ cd /path/to/php-resque/    
+
+    $ QUEUE=notification php resque.php
+    $ QUEUE=notification VERBOSE=1 php resque.php
+ 
+    // As a daemon
+    $ QUEUE=notification php resque.php &
+
+    // Runs the queue even if the user is logged out.
+    $ nohup QUEUE=notification php resque.php &
+ 
+    // Creates multiple queue
+    $ QUEUE=* COUNT=2 APP_INCLUDE="../index.php" php resque.php
+ 
     
