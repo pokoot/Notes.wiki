@@ -7,7 +7,7 @@
 
     $ sudo vim /etc/php5/fpm/php.ini
     
-    cgi.fix_pathinfo=0;
+    cgi.fix_pathinfo=0
     error_reporting= E_ALL | E_STRICT
     display_errors = On
     log_errors = on
