@@ -1,3 +1,7 @@
+## Tutorial
+
+[Tutorial](http://kamisama.me/2012/10/09/background-jobs-with-php-and-resque-part-1-introduction/)
+
 ## Installation
 
     "chrisboulton/php-resque": ">=1.2"
