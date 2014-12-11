@@ -34,6 +34,7 @@ Remove existing configuration
 
             location / {
                     try_files $uri $uri/ /index.html;
+                    autoindex on;
             }
 
             error_page 404 /404.html;
