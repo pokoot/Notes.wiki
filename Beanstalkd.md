@@ -35,6 +35,8 @@
 
 Test on browser. `http://10.0.0.30:7654`    
 
+Or just simple install nginx and put project files in. 
+
 
 
 
