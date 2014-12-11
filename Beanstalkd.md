@@ -1,4 +1,17 @@
 ## Introduction 
 
-    [Basic Information](http://www.sitepoint.com/message-queues-comparing-beanstalkd-ironmq-amazon-sqs/)
+[Basic Information](http://www.sitepoint.com/message-queues-comparing-beanstalkd-ironmq-amazon-sqs/)
+
+
+## Installation 
+
+    $ sudo apt-get install beanstalkd
+
+    // Edit config
+    $ sudo vim /etc/default/beanstalkd
+    START=yes
+
+    $ sudo service beanstalkd restart
+
+
 
