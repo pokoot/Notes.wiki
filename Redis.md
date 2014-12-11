@@ -23,6 +23,13 @@
     > set server:name "groovey" 
     > get server:name
 
+## Securing Redis
+
+    https://redislabs.com/blog/using-stunnel-to-secure-redis#.VIkdHDGUdHU
+
+
+https://docs.dotcloud.com/tutorials/php/resque/
+
 ## PHPRedis (Not sure if working)
 
     $ sudo apt-get install build-essential
