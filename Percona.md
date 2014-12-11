@@ -102,7 +102,9 @@ Debugging my.cnf
  
 ## My.cnf
 
-`/etc/mysql/my.cnf` 
+Don't forget to backup!
+
+    $ sudo vim `/etc/mysql/my.cnf` 
 
     // 2000 connections will use ~400MB of memory.
     max_connections=2000
