@@ -14,4 +14,16 @@
     $ sudo service beanstalkd restart
 
 
+## Package
+
+   https://github.com/pda/pheanstalk
+
+```json
+{
+  "require": {
+    "pda/pheanstalk": "*"
+  }
+}
+``` 
+
 
