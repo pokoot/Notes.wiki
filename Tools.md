@@ -52,7 +52,7 @@ Change both `php.ini` for `CLI` and `APACHE`
 
 > http://getcomposer.org
 
-    $ cd /var/www/html && mkdir composer
+    $ cd /tmp
     $ curl -sS https://getcomposer.org/installer | php
     $ sudo mv composer.phar /usr/local/bin/composer
 
