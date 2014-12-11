@@ -26,4 +26,7 @@
 }
 ``` 
 
+## GUI Console
 
+    $ cd /usr/share/nginx/html
+    $ composer create-project ptrofimov/beanstalk_console -s dev 
