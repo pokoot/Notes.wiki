@@ -1,5 +1,6 @@
 **Table of Contents:**
 
+[[Vagrant]]  
 [[Git]]  
 [[Apache]]  
 [[Mysql]]  
@@ -12,7 +13,6 @@
 [[Laravel 5]]  
 [[Sublime]]  
 [[PhpStorm]]  
-[[Vagrant]]  
 [[Redis]]  
 [[Linux]]  
 [[Vim]]   
