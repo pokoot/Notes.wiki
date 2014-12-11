@@ -23,7 +23,6 @@
 [[Php5 Fpm]]  
 [[Percona]]  
 [[Benchmark]]  
-[[Resque]]  
 [[Beanstalkd]]  
 
 
@@ -35,3 +34,4 @@
 [[Webmin]]  
 [[Samba]]  
 [[Exim]]  
+[[Resque]]  
