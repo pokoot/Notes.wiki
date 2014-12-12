@@ -27,6 +27,7 @@ package: [php-resque](https://github.com/chrisboulton/php-resque)
     // To run on different redis server
     $ sudo resque-web -r 10.0.0.120:6379
 
+Access server: `http://queque.com:5678`
 
 ## Sample 
 
