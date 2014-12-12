@@ -1,3 +1,7 @@
+## Notes to Self
+
+Not a good choice due to in-memory design, when service crashed data is gone.
+
 ## Introduction 
 
 [Basic Information](http://www.sitepoint.com/message-queues-comparing-beanstalkd-ironmq-amazon-sqs/)  
@@ -52,5 +56,4 @@ Or just simple install nginx and put project files in.
 ## More Examples
 
 [Example 1](http://www.edzynda.com/working-with-queues-using-php-and-beanstalkd/)  
-
 
