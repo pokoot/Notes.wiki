@@ -4,7 +4,7 @@
 
 ## Installation
 
-prerequisite: [Redis](https://github.com/pokoot/Notes/wiki/Redis)
+prerequisite: [Redis](https://github.com/pokoot/Notes/wiki/Redis)  
 package: [php-resque](https://github.com/chrisboulton/php-resque)
 
     "chrisboulton/php-resque": ">=1.2"
