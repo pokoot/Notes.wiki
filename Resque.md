@@ -17,6 +17,9 @@ package: [php-resque](https://github.com/chrisboulton/php-resque)
     // On your root directory
     $ ln -s ./vendor/chrisboulton/php-resque/resque.php resque.php    
 
+    // Or add it to alias
+    $ alias resque="php vendor/chrisboulton/php-resque/resque.php"
+
 ##  Web UI
 
     $ sudo apt-get install ruby 
