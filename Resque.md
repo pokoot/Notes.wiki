@@ -57,8 +57,43 @@ Access server: `http://queque.com:5678`
 
     // Runs the queue even if the user is logged out.
     $ nohup QUEUE=notification php-resque &
+    
+    // Logs output
+    $ nohup QUEUE=notification php-resque >> /tmp/log_resque.php 2>&1 &
+    
+    // Avoid worker permissions
+    $ nohup sudo -u www-data QUEUE=notification php-resque >> /tmp/log_resque.php 2>&1 &
  
     // Creates multiple queue
     $ QUEUE=* COUNT=2 APP_INCLUDE="../index.php" php-resque
  
+    // 10 Seconds polling
+    $ INTERVAL=10 QUEUE=default php-resque
+
+    // 5 Workers
+    $ QUEUE=default COUNT=5 php-resque
+
+    // Priority queues
+    $ QUEUE=achievement,notification php-resque
+
+    // Poll existing queues
+    $ QUEUE=* php-resque
+
+    // Application autoloader
+    $ QUEUE=default APP_INCLUDE=/path/to/autoloader.php php-resque
+
+## Worker Commmands
+    
+    // To wait for all the jobs in the middle of processing to finish
+    $ kill -QUIT YOUR-WORKER-PID 
+
+    // Kill only the child, but keep the worker 
+    $ kill -USR1 YOUR-WORKER-PID
+
+    // Pause worker
+    $ kill -USR2 YOUR-WORKER-PID
+
+    // Resume a paused worker
+    $ kill -CONT YOUR-WORKER-PID
+
     
