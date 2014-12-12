@@ -33,21 +33,19 @@ package: [php-resque](https://github.com/chrisboulton/php-resque)
 
 Access server: `http://queque.com:5678`
 
-## Sample 
+## Sample (with alias)
+       
 
-    // TODO Add symbolic link
-    $ cd /path/to/php-resque/    
-
-    $ QUEUE=notification php resque.php
-    $ QUEUE=notification VERBOSE=1 php resque.php
+    $ QUEUE=notification php-resque
+    $ QUEUE=notification VERBOSE=1 php-resque
  
     // As a daemon
-    $ QUEUE=notification php resque.php &
+    $ QUEUE=notification php-resque &
 
     // Runs the queue even if the user is logged out.
-    $ nohup QUEUE=notification php resque.php &
+    $ nohup QUEUE=notification php-resque &
  
     // Creates multiple queue
-    $ QUEUE=* COUNT=2 APP_INCLUDE="../index.php" php resque.php
+    $ QUEUE=* COUNT=2 APP_INCLUDE="../index.php" php-resque
  
     
