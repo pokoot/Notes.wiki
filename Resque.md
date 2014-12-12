@@ -33,11 +33,24 @@ package: [php-resque](https://github.com/chrisboulton/php-resque)
 
 Access server: `http://queque.com:5678`
 
+
+## Parameters
+
+- `QUEUE` : The name of the queues to poll
+- `INTERVAL` : The polling interval (waiting time in seconds between each polling). Default to 5 seconds.
+- `APP_INCLUDE` : Path to your application autoloader. Workers need to know where to find your jobs classes
+- `COUNT` : Number of workers to create. All workers will have the same properties. Will always create one worker by default.
+- `REDIS_BACKEND` : Address of your Redis server, formatted as hostname:port. e.g: 127.0.0.1:6379, or localhost:6379. Default to localhost:6379
+- `VERBOSE` : 1 to enable verbose, will print basic debugging informations
+- `VVERBOSE` : 1 to enable advanced verbose, will print detailed debugging informations
+
+
 ## Sample (with alias)
        
 
     $ QUEUE=notification php-resque
     $ QUEUE=notification VERBOSE=1 php-resque
+    $ QUEUE=notification VVERBOSE=1 php-resque
  
     // As a daemon
     $ QUEUE=notification php-resque &
