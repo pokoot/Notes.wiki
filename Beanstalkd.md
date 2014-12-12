@@ -49,4 +49,8 @@ Or just simple install nginx and put project files in.
     > list-tubes
     > stats-tube default
 
+## More Examples
+
+[Example 1](http://www.edzynda.com/working-with-queues-using-php-and-beanstalkd/)  
+
 
