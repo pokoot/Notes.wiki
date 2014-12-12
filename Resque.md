@@ -4,6 +4,8 @@
 
 ## Installation
 
+prerequisite: [Redis](https://github.com/pokoot/Notes/Redis)
+
     "chrisboulton/php-resque": ">=1.2"
 
 ##  Web UI
