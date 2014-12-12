@@ -12,7 +12,7 @@ package: [php-resque](https://github.com/chrisboulton/php-resque)
 ##  Web UI
 
     $ sudo apt-get install ruby 
-    $ gem install resque
+    $ sudo gem install resque
  
     // Start
     $ sudo resque-web
