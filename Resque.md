@@ -14,7 +14,8 @@ package: [php-resque](https://github.com/chrisboulton/php-resque)
     }
 }
 ```
-    $ ln -s /usr/share/nginx/html/test_queue/vendor/chrisboulton/php-resque/resque.php resque.php    
+    // On your root directory
+    $ ln -s ./vendor/chrisboulton/php-resque/resque.php resque.php    
 
 ##  Web UI
 
