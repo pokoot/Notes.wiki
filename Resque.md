@@ -45,7 +45,7 @@ Access server: `http://queque.com:5678`
 - `VVERBOSE` : 1 to enable advanced verbose, will print detailed debugging informations
 
 
-## Sample (with alias)
+## Sample
        
 
     $ QUEUE=notification php-resque
@@ -82,7 +82,7 @@ Access server: `http://queque.com:5678`
     // Application autoloader
     $ QUEUE=default APP_INCLUDE=/path/to/autoloader.php php-resque
 
-## Worker Commmands
+## Worker Commands
     
 `Note`:  
 The worker id can be found by: `$ ps aux | grep resque` 
@@ -99,5 +99,7 @@ Or via the webui process number.
 
     // Resume a paused worker
     $ kill -CONT YOUR-WORKER-PID
+
+## 
 
     
