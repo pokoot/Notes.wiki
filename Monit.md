@@ -32,14 +32,7 @@
 
 ## Self Monitoring
 
-
-`Apache:`
-
-```bash
-check process apache with pidfile /run/apache2.pid
-    start program = "/etc/init.d/apache2 start" with timeout 60 seconds
-    stop program  = "/etc/init.d/apache2 stop"
-```
+[More Example](https://rtcamp.com/tutorials/monitoring/monit/) 
 
 `MySQL`
 
