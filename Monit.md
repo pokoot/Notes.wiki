@@ -30,6 +30,8 @@
     $ sudo monit status    
 
 
+Fire up browser `10.0.0.30:2812` 
+
 ## Self Monitoring
 
 [More Example](https://rtcamp.com/tutorials/monitoring/monit/) 
