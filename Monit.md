@@ -9,7 +9,7 @@
 ## Configure
 
     // Backup 
-    $ sudo cp /etc/monit/monitrc /etc/monit/monitrc.bak\
+    $ sudo cp /etc/monit/monitrc /etc/monit/monitrc.bak
 
     $ sudo vim /etc/monit/monitrc
 
