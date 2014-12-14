@@ -2,6 +2,7 @@
 
 [Tutorial1](https://www.digitalocean.com/community/tutorials/how-to-install-and-setup-postfix-on-ubuntu-12-04)  
 [Tutorial 2](https://www.digitalocean.com/community/tutorials/how-to-use-google-s-smtp-server)
+[Postfix and Google Apps](https://www.youtube.com/watch?v=fI0XTPdwGfQ)  
 
 ## Installation
 
