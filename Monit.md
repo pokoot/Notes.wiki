@@ -8,6 +8,9 @@
 
 ## Configure
 
+    // Backup 
+    $ sudo cp /etc/monit/monitrc /etc/monit/monitrc.bak\
+
     $ sudo vim /etc/monit/monitrc
 
 
@@ -54,4 +57,3 @@ check process nginx with pidfile /var/run/nginx.pid
     start program = "/etc/init.d/nginx start"
     stop program = "/etc/init.d/nginx stop"
 ```
-
