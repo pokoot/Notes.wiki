@@ -17,7 +17,10 @@ During the installation, you will see a dialogue box appear, asking you which ki
 
     $ sudo service postfix reload
 
+`NOTE` Log file can be found at
 
+    $ tail -f /var/log/mail.log
+ 
 
 
  
