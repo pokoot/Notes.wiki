@@ -6,6 +6,8 @@
 
     $ sudo apt-get install monit
 
+    $ sudo service monit status
+
 ## Configure
 
     // Backup 
