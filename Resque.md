@@ -84,7 +84,8 @@ Access server: `http://queque.com:5678`
 
 ## Worker Commmands
     
-Note: The worker id can be found by: `$ ps aux | grep resque` Or via the webui proces number.
+`Note`: The worker id can be found by: `$ ps aux | grep resque` 
+Or via the webui proces number.
 
     // To wait for all the jobs in the middle of processing to finish
     $ kill -QUIT YOUR-WORKER-PID 
