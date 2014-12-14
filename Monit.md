@@ -13,22 +13,19 @@
 
     $ sudo vim /etc/monit/monitrc
 
-
     set httpd port 2812
-       use address 12.34.56.789  # only accept connection from localhost
+       use address 10.0.0.30     # only accept connection from localhost
        allow 0.0.0.0/0.0.0.0     # allow localhost to connect to the server and
-       allow admin:monit         # require user 'admin' with password 'monit'
+       allow monit:webdevel      # require user 'admin' with password 'monit'
 
     // Check configuration 
-    $ monit -t
+    $ sudo monit -t
 
     $ sudo monit reload
 
-    $ monit start all 
+    $ sudo monit start all 
 
-    $ sudo monit status
-
-    $ sudo monit
+    $ sudo monit status    
 
 
 ## Self Monitoring
