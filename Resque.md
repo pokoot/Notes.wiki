@@ -108,12 +108,8 @@ Or via the webui process number.
 
 ```php
 <?php
-
 include './vendor/autoload.php';
-
-
 Resque::setBackend('localhost:6379');
-
 Resque::enqueue('test:email', 'Mail', array(
     'to' => 'pokoot@mail.com',
     'subject' => 'hi!',
@@ -135,9 +131,7 @@ class Mail
         $subject = $this->args['subject'];
         $body    = $this->args['body'];
         $time    = $this->args['time'];
-
         file_put_contents("$time.log", $to . time() );
-
 		mail($to, $subject, $body);
 		sleep(20);
     }
