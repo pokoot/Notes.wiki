@@ -11,6 +11,15 @@
 During the installation, you will see a dialogue box appear, asking you which kind of installation you would prefer. Select `Internet Site`.
 
     $ sudo vim /etc/postfix/main.cf
-    $ 
+    
+    myhostname = groovey.com
+    mynetworks = 127.0.0.0/8 [::ffff:127.0.0.0]/104 [::1]/128
+
+    $ sudo service postfix reload
+
+
+
+
+ 
 
 
