@@ -100,6 +100,54 @@ Or via the webui process number.
     // Resume a paused worker
     $ kill -CONT YOUR-WORKER-PID
 
-## 
+## Example.
+
+    $ QUEUE=test:email INTERVAL=10 COUNT=2 APP_INCLUDE='worker.php' php vendor/chrisboulton/php-resque/resque.php
+
+`job.php`
+
+```php
+<?php
+
+include './vendor/autoload.php';
+
+
+Resque::setBackend('localhost:6379');
+
+Resque::enqueue('test:email', 'Mail', array(
+    'to' => 'pokoot@mail.com',
+    'subject' => 'hi!',
+    'body' => 'this is a test content',
+    'time' => time()
+));
+```
+
+`worker.php`
+
+```php
+<?php
+include './vendor/autoload.php';
+class Mail
+{
+    public function perform()
+    {
+        $to      = $this->args['to'];
+        $subject = $this->args['subject'];
+        $body    = $this->args['body'];
+        $time    = $this->args['time'];
+
+        file_put_contents("$time.log", $to . time() );
+
+		mail($to, $subject, $body);
+		sleep(20);
+    }
+}
+```
+
+
+
+
+
+
 
     
