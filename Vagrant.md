@@ -27,7 +27,7 @@ https://vagrantcloud.com
 
 Open via sublime and change syntax to Ruby and change line below.
 
-    config.vm.network "private_network", ip: "2.2.2.2"    
+    config.vm.network "private_network", ip: "10.10.10.10"    
     config.vm.synced_folder "./www", "/usr/share/nginx/html", id: "vagrant-root", 
         owner: "vagrant",
         group: "www-data",
