@@ -55,7 +55,7 @@ Enter same passphrase again:
     $ cat ~/.ssh/github-pokoot.pub
     $ cat ~/.ssh/github-groovey.pub
 
-## Authorized the keys
+## Authorized The Keys
 
     $ cat ~/.ssh/github-pokoot.pub >> ~/.ssh/authorized_keys
     $ cat ~/.ssh/github-groovey.pub >> ~/.ssh/authorized_keys
