@@ -60,6 +60,7 @@ Enter same passphrase again:
 
 ## Test Everything Out
 
-    ssh -T git@github.com
+    $ ssh -T git@pokoot
+    $ ssh -T git@groovey
 
  
