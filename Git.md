@@ -24,22 +24,22 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
     $ mkdir ~/.ssh && cd .ssh
     $ ssh-keygen -t rsa -C "pokoot@gmail.com"
 
-Enter file in which to save the key (/home/web/.ssh/id_rsa): `github`  
+Enter file in which to save the key (/home/web/.ssh/id_rsa): `github-pokoot`  
 Enter passphrase (empty for no passphrase):  
 Enter same passphrase again:  
 
     $ cat >> ~/.ssh/config
-      Host pokoot
+      Host github-pokoot
       User git
       Hostname github.com
       PreferredAuthentications publickey
-      IdentityFile ~/.ssh/github
+      IdentityFile ~/.ssh/github-pokoot
 
-      Host groovey
+      Host github-groovey
       User git
       Hostname github.com
       PreferredAuthentications publickey
-      IdentityFile ~/.ssh/github
+      IdentityFile ~/.ssh/github-groovey
 
 
 
@@ -52,15 +52,15 @@ Enter same passphrase again:
 
 ## Add SSH keys to Github.com
 
-    $ cat ~/.ssh/github.pub
+    $ cat ~/.ssh/github-pokoot.pub
 
 ## Authorized the keys
 
-    $ cat ~/.ssh/github.pub >> ~/.ssh/authorized_keys
+    $ cat ~/.ssh/github-pokoot.pub >> ~/.ssh/authorized_keys
 
 ## Test Everything Out
 
-    $ ssh -T git@pokoot
-    $ ssh -T git@groovey
+    $ ssh -T git@github-pokoot
+    $ ssh -T git@github-groovey
 
  
