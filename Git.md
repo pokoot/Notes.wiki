@@ -50,16 +50,13 @@ Enter same passphrase again:
     $ chmod 600 -R ~/.ssh/*
 
 
-
 ## Add SSH keys to Github.com
 
-    $ cat ~/.ssh/git.pub
+    $ cat ~/.ssh/github.pub
 
 ## Authorized the keys
 
-    $ cat ~/.ssh/git.pub >> ~/.ssh/authorized_keys
-
-
+    $ cat ~/.ssh/github.pub >> ~/.ssh/authorized_keys
 
 ## Test Everything Out
 
