@@ -6,6 +6,12 @@ Install a web server
     $ sudo service nginx start
     $ curl localhost
 
+## Secure Data Directory
+
+    $ cd /usr/share/nginx
+    $ sudo chown -Rf vagrant:vagrant html
+    $ sudo chmod -Rf 755 html
+
 ## Change Host File
 
     $ sudo vim /etc/hosts
@@ -89,10 +95,4 @@ Restart nginx
     $ sudo curl 127.0.0.1/nginx_status
     $ sudo curl 127.0.0.1/php_status 
 
-
-## Secure Data Directory
-
-    $ cd /usr/share/nginx
-    $ sudo chown -Rf vagrant:vagrant html
-    $ sudo chmod -Rf 755 html
 
