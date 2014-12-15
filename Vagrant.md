@@ -43,6 +43,7 @@ Then create a folder ./www
 On windows using `putty`
 
 - Convert the `%USERPROFILE%\.vagrant.d\insecure_private_key` to .ppk using `PuTTYGen`
+  Example location: `C:\Users\User\.vagrant.d\insecure_private_key`
 - `Connection` > `SSH` > `Auth` > `Private key file`
 - Host: `2.2.2.2`
 - Port: `22`
@@ -57,4 +58,3 @@ On windows using `putty`
 * [Nginx](https://github.com/pokoot/Notes/wiki/Nginx)
 * [Php5-Fpm](https://github.com/pokoot/Notes/wiki/Php5-Fpm) 
 * [Percona](https://github.com/pokoot/Notes/wiki/Percona) 
-
