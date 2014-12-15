@@ -50,7 +50,7 @@ Enter same passphrase again:
     $ chmod 600 -R ~/.ssh/*
 
 
-## Add SSH keys to Github.com
+## Add SSH Keys to Github.com
 
     $ cat ~/.ssh/github-pokoot.pub
     $ cat ~/.ssh/github-groovey.pub
