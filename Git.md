@@ -29,7 +29,13 @@ Enter passphrase (empty for no passphrase):
 Enter same passphrase again:  
 
     $ cat >> ~/.ssh/config
-      Host github.com
+      Host pokoot
+      User git
+      Hostname github.com
+      PreferredAuthentications publickey
+      IdentityFile ~/.ssh/github
+
+      Host groovey
       User git
       Hostname github.com
       PreferredAuthentications publickey
