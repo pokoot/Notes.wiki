@@ -53,10 +53,12 @@ Enter same passphrase again:
 ## Add SSH keys to Github.com
 
     $ cat ~/.ssh/github-pokoot.pub
+    $ cat ~/.ssh/github-groovey.pub
 
 ## Authorized the keys
 
     $ cat ~/.ssh/github-pokoot.pub >> ~/.ssh/authorized_keys
+    $ cat ~/.ssh/github-groovey.pub >> ~/.ssh/authorized_keys
 
 ## Test Everything Out
 
