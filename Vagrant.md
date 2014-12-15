@@ -29,9 +29,9 @@ Open via sublime and change syntax to Ruby and change line below.
 
     config.vm.network "private_network", ip: "2.2.2.2"    
     config.vm.synced_folder "./www", "/usr/share/nginx/html", id: "vagrant-root", 
-          owner: "vagrant",
-  	  group: "www-data",
-  	  mount_options: ["dmode=775,fmode=664"]
+        owner: "vagrant",
+        group: "www-data",
+        mount_options: ["dmode=775,fmode=664"]
         
     config.vm.provider "virtualbox" do |vb|
         vb.customize ["modifyvm", :id, "--memory", "1024"]
