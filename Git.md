@@ -45,28 +45,35 @@ Enter same passphrase again:
       PreferredAuthentications publickey
       IdentityFile ~/.ssh/github-groovey
 
+      Host bitbucket-pokoot
+      User git
+      Hostname bitbucket.org
+      PreferredAuthentications publickey
+      IdentityFile ~/.ssh/bitbucket-pokoot
 
 
 > Ctrl-C to finish
-
 
     $ chmod 700 -R ~/.ssh
     $ chmod 600 -R ~/.ssh/*
 
 
-## Add SSH Keys to Github.com
+## Add SSH Keys to Github.com and Bitbucket.org
 
     $ cat ~/.ssh/github-pokoot.pub
     $ cat ~/.ssh/github-groovey.pub
+    $ cat ~/.ssh/bitbucket-pokoot.pub
 
 ## Authorized The Keys
 
     $ cat ~/.ssh/github-pokoot.pub >> ~/.ssh/authorized_keys
     $ cat ~/.ssh/github-groovey.pub >> ~/.ssh/authorized_keys
+    $ cat ~/.ssh/bitbucket-pokoot.pub >> ~/.ssh/authorized_keys
 
 ## Test Everything Out
 
     $ ssh -T git@github-pokoot
     $ ssh -T git@github-groovey
+    $ ssh -T git@bitbucket-pokoot
 
  
