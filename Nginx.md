@@ -88,3 +88,11 @@ Restart nginx
 
     $ sudo curl 127.0.0.1/nginx_status
     $ sudo curl 127.0.0.1/php_status 
+
+
+## Secure Data Directory
+
+    $ cd /usr/share/nginx
+    $ sudo chown -Rf vagrant:vagrant html
+    $ sudo chmod -Rf 755 html
+
