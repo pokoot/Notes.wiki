@@ -37,7 +37,7 @@ Remove existing configuration
             server_name sandbox.com;
 
             location / {
-                    try_files $uri $uri/ /index.html;
+                    try_files $uri $uri/ /index.php;
                     autoindex on;
             }
 
@@ -92,5 +92,46 @@ Restart nginx
 
     $ sudo curl 127.0.0.1/nginx_status
     $ sudo curl 127.0.0.1/php_status 
+
+## Vhost Example
+
+    $ sudo vim /etc/nginx/sites-enabled/example.com
+
+    
+```nginx    
+    server {
+        listen   80;
+
+        root /usr/share/nginx/html/Subaru;
+        index index.php index.html index.php;
+
+        server_name example.com;
+
+        location / {
+                try_files $uri $uri/ /index.html;
+                autoindex on;
+        }
+
+        error_page 404 /404.html;
+
+        error_page 500 502 503 504 /50x.html;
+        location = /50x.html {
+              root /usr/share/nginx/html;
+        }
+
+
+        location ~ \.php$ {
+                try_files $uri =404;
+                fastcgi_pass unix:/var/run/php5-fpm.sock;
+                fastcgi_index index.php;
+                fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+                include fastcgi_params;
+
+        }
+
+}
+```
+
+
 
 
