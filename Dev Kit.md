@@ -33,7 +33,7 @@
     $ phpcs --standard=psr2 test.php
 
 
-## PHPCS Fixer
+## Phpcs Fixer
 
 > https://github.com/fabpot/PHP-CS-Fixer
 
@@ -42,13 +42,13 @@
 
     $ phpcs-fixer fix test.php
 
-## PHPLOC
+## Phploc
 
 > https://github.com/sebastianbergmann/phploc
 
     $ composer global require 'phploc/phploc=*'
 
-## PHPunit
+## Phpunit
 
 > http://phpunit.de
 
@@ -59,7 +59,7 @@
     $ phpunit
 
 
-## Node.JS
+## Node Js
 
 > http://nodejs.org
 
@@ -75,7 +75,7 @@
     $ node -v
 
 
-### NPM Packages
+### Npm Packages
 
 > https://npmjs.org/
 
