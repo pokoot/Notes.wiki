@@ -12,3 +12,22 @@
     $ sudo dpkg -i elasticsearch-1.4.1.deb
     $ sudo service elasticsearch start
 
+## Test Server
+    
+    $ curl localhost:9200
+
+```json
+{
+  "status" : 200,
+  "name" : "Bob",
+  "cluster_name" : "elasticsearch",
+  "version" : {
+    "number" : "1.4.1",
+    "build_hash" : "89d3241d670db65f994242c8e8383b169779e2d4",
+    "build_timestamp" : "2014-11-26T15:49:29Z",
+    "build_snapshot" : false,
+    "lucene_version" : "4.10.2"
+  },
+  "tagline" : "You Know, for Search"
+}
+```
