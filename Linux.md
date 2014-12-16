@@ -1,3 +1,7 @@
+## Hardening of Server
+
+[Tutorial](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04)
+
 ## Dependencies
 
 Most common package I used.
