@@ -31,6 +31,7 @@
     extension = mysql.so
     extension = mysqli.so
     extension = mcrypt.so
+    extension = redis.so
 
 ## Php.ini (Cli)
 
