@@ -1,9 +1,8 @@
 ## Installation
 
-    $ sudo apt-get install php5-fpm 
-    $ sudo apt-get install php5-cli
+    $ sudo apt-get install php5-fpm php5-cli php5-mysql
 
-## Php.ini
+## Php.ini (Http)
 
     $ sudo vim /etc/php5/fpm/php.ini
     
@@ -28,6 +27,13 @@
     max_file_uploads = 20
 
     date.timezone = 'UTC' 
+
+## Php.ini (Cli)
+
+    $ cd /etc/php5/cli
+    $ sudo cp php.ini php.ini.backup
+
+    // Do whatever you want with the ini.
   
 ## Conf
     
