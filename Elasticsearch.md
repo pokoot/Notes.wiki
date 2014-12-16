@@ -11,9 +11,7 @@
     $ wget https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.4.1.deb
     $ sudo dpkg -i elasticsearch-1.4.1.deb
     $ sudo service elasticsearch start
-
-## Test Server
-    
+     
     $ curl localhost:9200
 
 ```json
