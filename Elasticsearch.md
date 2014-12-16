@@ -29,3 +29,12 @@
   "tagline" : "You Know, for Search"
 }
 ```
+
+## Securing Elastic Search
+
+http://brudtkuhl.com/securing-elasticsearch/
+
+
+
+
+
