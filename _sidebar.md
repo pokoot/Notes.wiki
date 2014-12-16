@@ -27,6 +27,7 @@
 [[Resque]]  
 [[Postfix]]  
 [[Monit]]  
+[[Elasticsearch]]  
 [[Keepalived]]  
 
 **Archive**
