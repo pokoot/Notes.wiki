@@ -63,14 +63,13 @@
 
 > http://nodejs.org
 
-    $ cd /var/www/html
+    $ cd /tmp
     $ git clone git://github.com/ry/node.git
     $ cd node
     $ ./configure
     $ sudo make
     $ sudo make install
     $ sudo make doc
-    $ sudo rm -Rf /var/www/node
 
     $ node -v
 
@@ -79,27 +78,16 @@
 
 > https://npmjs.org/
 
+    $ sudo npm install bower -g
     $ sudo npm install forever -g
     $ sudo npm install jshint  -g
     $ sudo npm install csslint -g
     $ sudo npm install html-inspector -g
-    $ sudo npm install bower -g
     $ sudo npm install grunt-cli -g
     $ sudo npm install less -g
-
-    $ sudo npm install yo -g
-    $ sudo npm install generator-webapp -g
-    $ sudo npm install generator-angular -g
-
 
 ## Gems
 
     $ sudo gem install sass
     $ sudo gem install scss-lint
-    $ sudo gem install compass
-
- 
-
-   
-
-   
+    $ sudo gem install compass 
