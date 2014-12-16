@@ -9,16 +9,14 @@ Install a web server
 ## Secure Data Directory
 
     $ cd /usr/share/nginx
-    $ sudo chown -Rf vagrant:vagrant html
+    $ sudo chown -Rf vagrant:www-data html
     $ sudo chmod -Rf 755 html
 
 ## Change Host File
 
     $ sudo vim /etc/hosts
 
-    2.2.2.2 sandbox.com
-
-
+    10.10.10.10 sandbox.com
 
 ## Configure
 
