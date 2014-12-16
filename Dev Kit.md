@@ -1,6 +1,4 @@
-## Composer - Installer
-
-> http://getcomposer.org
+## Composer
 
     $ cd /tmp
     $ curl -sS https://getcomposer.org/installer | php
@@ -8,8 +6,7 @@
 
     $ composer
 
-
-## Composer - Iniscan
+## Iniscan
 
     $ cd ~ && composer global require "psecio/iniscan=dev-master"
 
