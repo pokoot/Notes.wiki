@@ -122,7 +122,6 @@ server {
           root /usr/share/nginx/html;
     }
 
-
     location ~ \.php$ {
             try_files $uri =404;
             fastcgi_pass unix:/var/run/php5-fpm.sock;
