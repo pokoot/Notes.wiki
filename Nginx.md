@@ -27,7 +27,8 @@ Remove existing configuration
     $ sudo touch sandbox.com
 
     $ sudo vim /etc/nginx/sites-enabled/sandbox.com
-   
+
+```nginx   
     server {
             listen   80;         
 
@@ -77,6 +78,8 @@ Remove existing configuration
             }
 
     }
+```
+
 
 Configure nginx.conf
 
