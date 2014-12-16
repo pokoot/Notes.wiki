@@ -5,7 +5,6 @@
 [[Git]]  
 [[Apache]]  
 [[Mysql]]  
-[[Tools]]  
 [[Mongodb]]  
 [[Hadoop]]  
 [[Codeigniter]]  
