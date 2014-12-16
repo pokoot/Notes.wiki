@@ -28,6 +28,10 @@
 
     date.timezone = 'UTC' 
 
+    extension = mysql.so
+    extension = mysqli.so
+    extension = mcrypt.so
+
 ## Php.ini (Cli)
 
     $ cd /etc/php5/cli
