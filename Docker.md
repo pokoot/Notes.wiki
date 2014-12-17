@@ -1,7 +1,8 @@
 ## Tutorials
 
 [Video 1](https://www.youtube.com/watch?v=umJYDAYxZys)  
-[Tutorial 1](http://www.syncano.com/getting-started-docker/)
+[Tutorial 1](http://www.syncano.com/getting-started-docker/)  
+[Tutorial 2](https://serversforhackers.com/getting-started-with-docker/)
 
 ## Installation 
 
