@@ -18,6 +18,16 @@ Install a web server
 
     10.10.10.10 sandbox.com
 
+
+
+### Nginx.conf
+
+    $ sudo vim /etc/nginx/nginx.conf
+    
+    // removes caching
+    sendfile off; 
+    client_max_body_size 50M;
+
 ## Configure
 
 Remove existing configuration
@@ -78,16 +88,7 @@ server {
         }
 
 }
-```
-
-
-Configure nginx.conf
-
-    $ sudo vim /etc/nginx/nginx.conf
-    
-    // removes caching
-    sendfile off; 
-       
+```     
     
 Restart nginx
 
