@@ -1,3 +1,8 @@
+## Root Access
+
+username: `root`  
+password: `vagrant`  
+
 ## Vagratbox.es
 http://www.vagrantbox.es/
 
