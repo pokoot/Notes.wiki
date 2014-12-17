@@ -20,7 +20,7 @@ Install a web server
 
 
 
-### Nginx.conf
+## Nginx.conf
 
     $ sudo vim /etc/nginx/nginx.conf
     
