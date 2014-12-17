@@ -25,6 +25,8 @@
 
 > http://pear.php.net/package/PHP_CodeSniffer/
 
+    $ sudo apt-get install php-pear
+
     $ sudo pear install PHP_CodeSniffer
 
     $ phpcs test.php
