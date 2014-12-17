@@ -26,6 +26,7 @@ Install a web server
     
     // removes caching
     sendfile off; 
+
     client_max_body_size 50M;
 
 ## Configure
