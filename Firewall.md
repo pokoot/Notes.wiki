@@ -19,10 +19,25 @@ More examples and tutorial [here](https://www.digitalocean.com/community/tutoria
 
 ## Installation
 
-    $ sudo apt-get install ufw
- 
-    $ sudo ufw status
+    $ sudo apt-get install ufw 
+
     $ sudo ufw enable
+    $ sudo ufw status verbose
+    $ sudo ufw default deny incoming
+    $ sudo ufw default deny outgoing
+
+    $ sudo ufw allow ssh
+    $ sudo ufw allow 80
+
+    // Ssh
+    $ sudo ufw allow 443
+
+    // Ftp
+    $ sudo ufw allow ftp
+    $ sudo ufw deny ftp
+
+    // Reset 
+    $ sudo ufw reset   
 
     $ sudo reboot
 
