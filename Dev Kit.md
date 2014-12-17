@@ -49,6 +49,8 @@
 > https://github.com/sebastianbergmann/phploc
 
     $ composer global require 'phploc/phploc=*'
+   
+    $ phphploc ./application
 
 ## Phpunit
 
