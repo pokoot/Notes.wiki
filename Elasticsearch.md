@@ -55,7 +55,7 @@ http://brudtkuhl.com/securing-elasticsearch/
      http://localhost:9200/twitter/user/user-1
 
 
-     
+## Searching      
 
      
 
