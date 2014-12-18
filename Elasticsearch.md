@@ -37,6 +37,27 @@
 
 http://brudtkuhl.com/securing-elasticsearch/
 
+## Adding (PUT & POST)
+
+     http://localhost:9200/twitter/user/user-1
+
+     {
+         "name" : "User One"  
+     }
+
+
+## Retrieving (GET)
+
+     http://localhost:9200/twitter/user/user-1
+
+## Delete (DELETE)
+
+     http://localhost:9200/twitter/user/user-1
+
+
+     
+
+     
 
 
 
