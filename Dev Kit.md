@@ -2,6 +2,7 @@
 
     $ sudo apt-get install php5-mcrypt
     $ sudo apt-get install php5-mysql
+    $ sudo apt-get install php5-gd
     
 
 ## Composer
