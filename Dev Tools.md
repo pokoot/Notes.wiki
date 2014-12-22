@@ -76,8 +76,6 @@
 
 > http://nodejs.org
 
-`Note: ` when using vagrant use `$ npm install --no-bin-links`
-
     $ cd /tmp
     $ git clone git://github.com/ry/node.git
     $ cd node
@@ -92,6 +90,8 @@
 ### Npm Packages
 
 > https://npmjs.org/
+
+`Note: ` when using vagrant use `$ npm install --no-bin-links`
 
     $ sudo npm install bower -g
     $ sudo npm install gulp -g
