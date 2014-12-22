@@ -92,9 +92,10 @@
 > https://npmjs.org/
 
     $ sudo npm install bower -g
-    $ sudo npm install forever -g
+    $ sudo npm install gulp -g
     $ sudo npm install jshint  -g
     $ sudo npm install csslint -g
+    $ sudo npm install forever -g
     $ sudo npm install html-inspector -g
     $ sudo npm install grunt-cli -g
     $ sudo npm install less -g
@@ -104,3 +105,9 @@
     $ sudo gem install sass
     $ sudo gem install scss-lint
     $ sudo gem install compass 
+
+
+## Project Specific (Groovey)
+
+
+    
