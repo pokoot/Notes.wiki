@@ -106,8 +106,4 @@
     $ sudo gem install scss-lint
     $ sudo gem install compass 
 
-
-## Project Specific (Groovey)
-
-
-    
+ 
