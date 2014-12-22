@@ -76,7 +76,7 @@
 
 > http://nodejs.org
 
-`Note : ` when using vagrant use `npm install --nob-in-links`
+`Note: ` when using vagrant use `npm install --nob-in-links`
 
     $ cd /tmp
     $ git clone git://github.com/ry/node.git
