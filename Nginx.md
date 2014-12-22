@@ -100,7 +100,7 @@ Restart nginx
 
 ## Vhost Example
 
-    $ sudo vim /etc/nginx/sites-enabled/example.com
+    $ sudo vim /etc/nginx/sites-enabled/groovey.dev
 
     
 ```nginx    
@@ -110,7 +110,7 @@ server {
     root /usr/share/nginx/html/Groovey;
     index index.php index.html index.php;
 
-    server_name groovey.com;
+    server_name groovey.dev;
 
     location / {
             try_files $uri $uri/ /index.html;
