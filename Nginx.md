@@ -107,10 +107,10 @@ Restart nginx
 server {
     listen   80;
 
-    root /usr/share/nginx/html/Subaru;
+    root /usr/share/nginx/html/Groovey;
     index index.php index.html index.php;
 
-    server_name example.com;
+    server_name groovey.com;
 
     location / {
             try_files $uri $uri/ /index.html;
