@@ -287,7 +287,7 @@ A dedicated slave for backup.
     $ sudo apt-get install percona-toolkit
 
     // Validate. Execute in master.
-    $ pt-table-checksum --user=root --password=webdevel --databases test_replication,percona --nocheck-replication-filters
+    $ pt-table-checksum --user=root --password=webdevel --databases test_replication,groovey --nocheck-replication-filters
     
     // Sync And Fix. Execute in Slaves
     $ pt-table-sync --execute --sync-to-master mysql-slave-01
