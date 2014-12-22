@@ -91,7 +91,7 @@
 
 > https://npmjs.org/
 
-`Note: ` when using vagrant use `$ npm install --no-bin-links`
+`Note: ` when using vagrant use `$ npm install --no-bin-link`
 
     $ sudo npm install bower -g
     $ sudo npm install gulp -g
