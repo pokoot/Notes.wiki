@@ -1,6 +1,7 @@
 **Table of Contents:**
 
 [[Dev Kit]]  
+[[Dev Tools]]  
 [[Vagrant]]  
 [[Git]]  
 [[Apache]]  
