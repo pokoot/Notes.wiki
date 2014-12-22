@@ -107,14 +107,14 @@ Restart nginx
 server {
     listen   80;
 
-    root /usr/share/nginx/html/Groovey;
+    root /usr/share/nginx/html/Groovey/public;
     index index.php index.html index.php;
 
     server_name groovey.dev;
 
     location / {
             try_files $uri $uri/ /index.html;
-            autoindex on;
+            #autoindex on;
     }
 
     error_page 404 /404.html;
