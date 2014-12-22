@@ -53,6 +53,14 @@
    
     $ phphploc ./application
 
+## Phpmetrics
+
+> https://github.com/Halleck45/PhpMetrics
+
+    $ wget https://github.com/Halleck45/PhpMetrics/raw/master/build/phpmetrics.phar
+    $ chmod +x phpmetrics.phar
+    $ mv phpmetrics.phar /usr/local/bin/phpmetrics
+
 ## Phpunit
 
 > http://phpunit.de
