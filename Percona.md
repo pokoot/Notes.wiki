@@ -290,9 +290,9 @@ A dedicated slave for backup.
     $ pt-table-checksum --user=root --password=webdevel --databases test_replication --nocheck-replication-filters
     
     // Sync And Fix. Execute in Slaves
-    $ pt-table-sync --execute --sync-to-master slave-01
-    $ pt-table-sync --execute --sync-to-master slave-02
-    $ pt-table-sync --execute --sync-to-master slave-backup
+    $ pt-table-sync --execute --sync-to-master mysql-slave-01
+    $ pt-table-sync --execute --sync-to-master mysql-slave-02
+    $ pt-table-sync --execute --sync-to-master mysql-slave-backup
 
 ## Promote Slave To Master
 
