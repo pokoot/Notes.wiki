@@ -1,7 +1,7 @@
 ## Tutorial
 
-https://www.digitalocean.com/community/tutorials/how-to-install-a-fresh-percona-server-or-replace-mysql
-
+[Tutorial 1](https://www.digitalocean.com/community/tutorials/how-to-install-a-fresh-percona-server-or-replace-mysql)  
+[Tutorial 2](http://www.percona.com/doc/percona-xtrabackup/2.1/howtos/setting_up_replication.html)
 ## Installation
 
 Note: Must have at least 1Gig of RAM.
