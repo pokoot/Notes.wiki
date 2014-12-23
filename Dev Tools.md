@@ -96,7 +96,7 @@
 `$ sudo npm install --save-dev --no-bin-links gulp-imagemin`  
 `$ sudo npm install --no-bin-links`
 
-Shared folder should be transfered to 'C:/SHARED' due to windows limitation of 256 characters. 
+Shared folder should be transfered to `C:/SHARED` due to windows limitation of 256 characters. 
 
     $ sudo npm install bower -g
     $ sudo npm install gulp -g
