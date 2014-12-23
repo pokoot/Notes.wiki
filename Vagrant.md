@@ -33,7 +33,7 @@ https://vagrantcloud.com
 Open via sublime and change syntax to Ruby and change line below.
 
     config.vm.network "private_network", ip: "10.10.10.10"    
-    config.vm.synced_folder "./www", "/usr/share/nginx/html", id: "vagrant-root", 
+    config.vm.synced_folder "C:/SHARED", "/usr/share/nginx/html", id: "vagrant-root", 
         owner: "vagrant",
         group: "www-data",
         mount_options: ["dmode=775,fmode=664"]
