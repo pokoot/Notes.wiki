@@ -29,6 +29,10 @@ Install a web server
 
     client_max_body_size 50M;
 
+    access_log /tmp/nginx_access.log;
+    error_log /tmp/nginx_error.log;
+    
+
 ## Configure
 
 Remove existing configuration
@@ -135,7 +139,6 @@ server {
 
 }
 ```
-
 
 
 
