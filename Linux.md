@@ -79,6 +79,13 @@ http://www.hypexr.org/linux_scp_help.php
 
     $ sudo apt-get install sendmail
 
+    $ sudo vim /etc/hosts
 
+    127.0.0.1 localhost localhost.localdomain sandbox
+
+    $ /etc/init.d/networking stop
+    $ /etc/init.d/networking start
+
+    $ sendmailconfig
 
     
