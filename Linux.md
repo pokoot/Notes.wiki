@@ -75,5 +75,10 @@ Some sample commands
 
 http://www.hypexr.org/linux_scp_help.php
 
+## Sendmail
+
+    $ sudo apt-get install sendmail
+
+
 
     
