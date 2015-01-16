@@ -141,7 +141,14 @@ Don't forget to backup!
 
     // Only set to 1 on your master server
     sync_binlog=1    
-    
+
+    // Optional of production servers
+    log_error = /var/log/mysql/error.log
+    slow-query-log = 1
+    slow-query-log-file = /var/log/mysql/mysql-slow.log
+    long_query_time = 1
+    log-queries-not-using-indexes    
+   
 ## Configure Master
 
     $ sudo vim /etc/mysql/my.cnf
