@@ -115,17 +115,17 @@ Don't forget to backup!
 
     $ sudo vim `/etc/mysql/my.cnf` 
 
-    // 2000 connections will use ~400MB of memory.
+    # 2000 connections will use ~400MB of memory.
     max_connections=2000
 
-    // Todo Check this value.
+    # Todo Check this value.
     table_cache=250   
 
     query_cache_size=0
     query_cache_type=0
 
-    // TODO on innodb!!
-    // Splits up the file
+    # TODO on innodb!!
+    # Splits up the file
     innodb_file_per_table
     innodb_file_format=barracuda
     innodb_flush_method=O_DIRECT
@@ -136,13 +136,13 @@ Don't forget to backup!
     innodb_io_capacity = 5000
     innodb_thread_concurrency=0
 
-    // Set this to ~90% of your memory. This is probably the most important MySQL value that you need to tune.
+    # Set this to ~90% of your memory. This is probably the most important MySQL value that you need to tune.
     innodb_buffer_pool_size=57000M      
 
-    // Only set to 1 on your master server
+    # Only set to 1 on your master server
     sync_binlog=1    
 
-    // Optional of production servers
+    # Optional of production servers
     log_error = /var/log/mysql/error.log
     slow-query-log = 1
     slow-query-log-file = /var/log/mysql/mysql-slow.log
