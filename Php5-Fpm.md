@@ -33,6 +33,10 @@
     extension = mcrypt.so
     extension = redis.so
 
+## Enable mcrypt
+
+    $ sudo php5enmod mcrypt
+
 ## Php.ini (Cli)
 
     $ cd /etc/php5/cli
