@@ -96,8 +96,7 @@
 `$ sudo npm install --save-dev --no-bin-links gulp-imagemin`  
 `$ sudo npm install --no-bin-links`
 
-
-## Upgrading nodejs
+Upgrading nodejs
 
     $ sudo npm cache clean -f
     $ sudo npm install -g n
