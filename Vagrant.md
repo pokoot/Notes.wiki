@@ -63,11 +63,11 @@ On windows using `putty`
 
 [Ticket issue](https://github.com/mitchellh/vagrant/issues/3341)
 
-$ vagrant plugin install vagrant-vbguest
-$ vagrant up
-$ vagrant ssh
-$ sudo ln -s /opt/VBoxGuestAdditions-4.3.10/lib/VBoxGuestAdditions /usr/lib/VBoxGuestAdditions
-$ vagrant reload
+$ vagrant plugin install vagrant-vbguest  
+$ vagrant up  
+$ vagrant ssh  
+$ sudo ln -s /opt/VBoxGuestAdditions-4.3.10/lib/VBoxGuestAdditions /usr/lib/VBoxGuestAdditions  
+$ vagrant reload  
 
 
 ## Standard Installation Checklist
