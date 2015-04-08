@@ -34,7 +34,7 @@ Here are the some list and settings that I generally use and like.
 ## Settings - User
 
     {
-	 
+	"word_wrap": false, 
 	"font_size": 11,
 	"ignored_packages":
 	[
