@@ -16,7 +16,7 @@ Install a web server
 
     $ sudo vim /etc/hosts
 
-    10.10.10.10 sandbox.com
+    88.88.88.88 sandbox.dev
 
 
 
@@ -39,9 +39,9 @@ Remove existing configuration
    
     $ cd /etc/nginx/sites-enabled/
     $ sudo rm default
-    $ sudo touch sandbox.com
+    $ sudo touch sandbox.dev
 
-    $ sudo vim /etc/nginx/sites-enabled/sandbox.com
+    $ sudo vim /etc/nginx/sites-enabled/sandbox.dev
 
 ```nginx   
 server {
@@ -50,7 +50,7 @@ server {
         root /usr/share/nginx/html;
         index index.php index.html index.htm;
 
-        server_name sandbox.com;
+        server_name sandbox.dev;
 
         location / {
                 try_files $uri $uri/ /index.php;
