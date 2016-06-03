@@ -2,15 +2,6 @@ In software development, Git is a distributed revision control and source code m
 
 We wIll be using `github` as our scm. Signup and register at [github.com](http://github.com).
 
-## Windows Clients
-
-    TortoiseGIT : 1.8.13.0
-    https://download.tortoisegit.org/tgit/
-
-    Msysgit: 1.9.5
-    https://github.com/msysgit/msysgit/releases
-    
-
 ## Installation
 
     $ sudo apt-get install git-core
