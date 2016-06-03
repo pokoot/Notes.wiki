@@ -19,9 +19,23 @@ Name the keys to:
     github-groovey
     bitbucket-groovey
 
+
+SSH Add
+ 
+    ssh-add github-pokoot
+    ssh-add github-groovey
+    ssh-add bitbucket-groovey
+
+    ssh-add -l    
+
+
+
+    
+
 ## Add keys to github.
 
     $ clip < ~/.ssh/github-groovey.pub
+
 
 
  
