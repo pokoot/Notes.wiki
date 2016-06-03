@@ -30,24 +30,24 @@ Name the keys to:
 
 ## SSH Config
 
-cat >> ~/.ssh/config
-  Host github-pokoot
-  User git
-  Hostname github.com
-  PreferredAuthentications publickey
-  IdentityFile ~/.ssh/github-pokoot
+    cat >> ~/.ssh/config
+    Host github-pokoot
+    User git
+    Hostname github.com
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/github-pokoot
 
-  Host github-groovey
-  User git
-  Hostname github.com
-  PreferredAuthentications publickey
-  IdentityFile ~/.ssh/github-groovey
+    Host github-groovey
+    User git
+    Hostname github.com
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/github-groovey
 
-  Host bitbucket-pokoot
-  User git
-  Hostname bitbucket.org
-  PreferredAuthentications publickey
-  IdentityFile ~/.ssh/bitbucket-pokoot
+    Host bitbucket-pokoot
+    User git
+    Hostname bitbucket.org
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/bitbucket-pokoot
 
 
 Ctrl+C to finish
