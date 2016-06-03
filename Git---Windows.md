@@ -10,8 +10,8 @@
 
 Open your msysgit
 
-$ cd /c/Users/pokoot/.ssh
-$ ssh-keygen -t rsa -b 4096 -C "pokoot@gmail.com"
+    $ cd /c/Users/pokoot/.ssh
+    $ ssh-keygen -t rsa -b 4096 -C "pokoot@gmail.com"
 
 Name the keys to:
 github-pokoot
@@ -20,7 +20,7 @@ bitbucket-groovey
 
 ## Add keys to github.
 
-$ clip < ~/.ssh/github-groovey.pub
+    $ clip < ~/.ssh/github-groovey.pub
 
 
  
