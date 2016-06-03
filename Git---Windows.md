@@ -6,6 +6,11 @@
     Msysgit: 1.9.5
     https://github.com/msysgit/msysgit/releases
 
+
+## Tortoisegit SSH Client
+
+   Settings > Network > SSH Client > D:\Program Files (x86)\Git\bin\ssh.exe
+
 ## Create Keys  
 
 Open your msysgit
@@ -60,5 +65,7 @@ Ctrl+C to finish
     $ clip < ~/.ssh/bitbucket-groovey.pub
 
 
+## Test
 
+    ssh -vT git@github.com
  
