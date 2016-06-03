@@ -2,7 +2,7 @@
 
 [[Dev Tools]]  
 [[Vagrant]]  
-[[Git]]  
+[[Git - Linux]]  
 [[Git - Windows]]  
 [[Virtualbox]]  
 [[Apache]]  
