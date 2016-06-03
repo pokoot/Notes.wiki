@@ -3,6 +3,7 @@
 [[Dev Tools]]  
 [[Vagrant]]  
 [[Git]]  
+[[Git - Windows]]  
 [[Virtualbox]]  
 [[Apache]]  
 [[Mysql]]  
