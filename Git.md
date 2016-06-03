@@ -2,7 +2,12 @@ In software development, Git is a distributed revision control and source code m
 
 We wIll be using `github` as our scm. Signup and register at [github.com](http://github.com).
 
-## Install
+## Other clients
+
+TortoiseGIT : 1.8.13.0
+Msysgit: 1.9.5
+
+## Installation
 
     $ sudo apt-get install git-core
     $ sudo apt-get install openssh-client
