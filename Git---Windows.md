@@ -9,7 +9,7 @@
 
 ## Tortoisegit SSH Client
 
-   Settings > Network > SSH Client > D:\Program Files (x86)\Git\bin\ssh.exe
+    Settings > Network > SSH Client > D:\Program Files (x86)\Git\bin\ssh.exe
 
 ## Create Keys  
 
