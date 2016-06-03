@@ -20,7 +20,7 @@ Name the keys to:
     bitbucket-groovey
 
 
-SSH Add
+## SSH Add
  
     ssh-add github-pokoot
     ssh-add github-groovey
@@ -28,8 +28,29 @@ SSH Add
 
     ssh-add -l    
 
+## SSH Config
+
+cat >> ~/.ssh/config
+  Host github-pokoot
+  User git
+  Hostname github.com
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/github-pokoot
+
+  Host github-groovey
+  User git
+  Hostname github.com
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/github-groovey
+
+  Host bitbucket-pokoot
+  User git
+  Hostname bitbucket.org
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/bitbucket-pokoot
 
 
+Ctrl+C to finish
     
 
 ## Add keys to github.
