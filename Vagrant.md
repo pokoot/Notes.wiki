@@ -1,3 +1,8 @@
+## Vagrant Release 
+Currently using: 1.7.2
+
+https://releases.hashicorp.com/vagrant/1.8.1/vagrant_1.8.1.msi
+
 ## Root Access
 
 username: `root`  
