@@ -8,6 +8,7 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
     https://download.tortoisegit.org/tgit/
 
     Msysgit: 1.9.5
+    https://github.com/msysgit/msysgit/releases
     
 
 ## Installation
