@@ -4,8 +4,8 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
 
 ## Other clients
 
-TortoiseGIT : 1.8.13.0
-Msysgit: 1.9.5
+    TortoiseGIT : 1.8.13.0
+    Msysgit: 1.9.5
 
 ## Installation
 
