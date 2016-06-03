@@ -14,9 +14,9 @@ Open your msysgit
     $ ssh-keygen -t rsa -b 4096 -C "pokoot@gmail.com"
 
 Name the keys to:
-github-pokoot
-github-groovey
-bitbucket-groovey
+    github-pokoot
+    github-groovey
+    bitbucket-groovey
 
 ## Add keys to github.
 
