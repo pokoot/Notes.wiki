@@ -56,6 +56,8 @@ Ctrl+C to finish
 ## Add keys to github.
 
     $ clip < ~/.ssh/github-groovey.pub
+    $ clip < ~/.ssh/github-pokoot.pub
+    $ clip < ~/.ssh/bitbucket-groovey.pub
 
 
 
