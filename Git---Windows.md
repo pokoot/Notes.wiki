@@ -72,4 +72,4 @@ Ctrl+C to finish
 
 ## FAQ and Tutorials
 
-    https://help.github.com/articles/error-permission-denied-publickey/ (Permission Denied)
+[Permission Denied](https://help.github.com/articles/error-permission-denied-publickey/)
