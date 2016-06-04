@@ -2,8 +2,8 @@
 
 [[Dev Tools]]  
 [[Vagrant]]  
-[[Git - Linux]]  
 [[Git - Windows]]  
+[[Git - Linux]]  
 [[Virtualbox]]  
 [[Apache]]  
 [[Mysql]]  
