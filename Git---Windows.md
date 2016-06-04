@@ -69,3 +69,7 @@ Ctrl+C to finish
 
     ssh -vT git@github.com
  
+
+## FAQ and Tutorials
+
+    https://help.github.com/articles/error-permission-denied-publickey/
