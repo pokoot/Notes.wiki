@@ -74,7 +74,7 @@ Ctrl+C to finish
 
 ## Cloning
 
-   git clone git@github-groovey:groovey/Test.git
+    git clone git@github-groovey:groovey/Test.git
 
 
 ## FAQ and Tutorials
