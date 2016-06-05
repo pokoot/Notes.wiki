@@ -1,7 +1,8 @@
 We will be using Mysql as our primary datatabase. Mysql is an open-source relational database management system (RDBMS). The SQL phrase stands for Structured Query Language.
 
 ## Installation 
-
+    
+    $ sudo apt-get install mysql-server
     $ sudo apt-get install php5-mysql
 
 ## Configuration
