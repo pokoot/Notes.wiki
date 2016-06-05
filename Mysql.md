@@ -6,6 +6,12 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
     $ sudo apt-get install mysql-client
     $ sudo apt-get install php5-mysql
 
+    // Run initial command for installation
+    $ sudo mysql_install_db
+    $ sudo /usr/bin/mysql_secure_installation
+
+
+
 ## Configuration
 
     $ sudo vi /etc/mysql/my.cnf
