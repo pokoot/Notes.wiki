@@ -2,7 +2,7 @@
 
     $ sudo vim /etc/resolvconf/resolv.conf.d/head
     
-    nameserver 8.8.8.8   
+    nameserver 88.88.88.88   
   
     // Backup resolve.conf and delete
     $ sudo cp /etc/resolv.conf /etc/resolv.conf.backup
@@ -16,16 +16,14 @@
 
     $ sudo vim /etc/hostname
     
-    your-server-name
+    sandbox.dev
 
     $ sudo vim /etc/hosts
 
-    127.0.0.1 your-server-name
+    127.0.0.1 sandbox.dev
 
     // Restart to take effect
-    $ sudo hostname your-server-name
-
- 
+    $ sudo hostname sandbox.dev 
 
 
 ## NSCD (Name Server Cache Daemon)
