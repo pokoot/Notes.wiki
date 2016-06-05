@@ -25,8 +25,10 @@ Name the keys to:
     bitbucket-groovey
 
 
-## SSH Add
+## SSH Start 
  
+    eval "$(ssh-agent -s)"
+
     ssh-add ~/.ssh/github-pokoot
     ssh-add ~/.ssh/github-groovey
     ssh-add ~/.ssh/bitbucket-groovey
