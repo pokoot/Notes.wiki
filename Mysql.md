@@ -47,7 +47,8 @@ Check if mysql is running and listining to the right ports
     $ sudo apt-get install phpmyadmin
 
     // Skip on choosing between apache & lighthttpd
-    // Note vagrant does not support symlink on shared server due to security. There might be a workaround...
+    // Note vagrant does not support symlink on shared server due to security. 
+    // There might be a workaround...
     sudo ln -s /usr/share/phpmyadmin /usr/share/nginx/html
 
     
