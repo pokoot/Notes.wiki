@@ -1,6 +1,6 @@
 **Table of Contents:**
 
-[[Start]] 
+[[Start]]  
 [[Dev Tools]]  
 [[Vagrant]]  
 [[Git - Windows]]  
