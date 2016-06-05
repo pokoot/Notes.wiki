@@ -27,9 +27,9 @@ Name the keys to:
 
 ## SSH Add
  
-    ssh-add github-pokoot
-    ssh-add github-groovey
-    ssh-add bitbucket-groovey
+    ssh-add ~/.ssh/github-pokoot
+    ssh-add ~/.ssh/github-groovey
+    ssh-add ~/.ssh/bitbucket-groovey
 
     ssh-add -l    
 
