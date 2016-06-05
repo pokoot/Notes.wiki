@@ -16,7 +16,7 @@
 Open your msysgit
 
     $ cd /c/Users/pokoot/.ssh
-    $ ssh-keygen -t rsa -b 4096 -C "pokoot@gmail.com"
+    $ ssh-keygen -t rsa -C "pokoot@gmail.com"
 
 Name the keys to:
 
