@@ -59,7 +59,7 @@ On windows using `putty`
 - Convert the `%USERPROFILE%\.vagrant.d\insecure_private_key` to .ppk using `PuTTYGen`
   Example location: `C:\Users\User\.vagrant.d\insecure_private_key`
 - `Connection` > `SSH` > `Auth` > `Private key file`
-- Host: `10.10.10.10`
+- Host: `88.88.88.88`
 - Port: `22`
 - Default user: `vagrant`
  
