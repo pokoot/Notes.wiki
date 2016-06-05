@@ -69,7 +69,9 @@ Ctrl+C to finish
 
 ## Test
 
-    ssh -vT git@github.com
+    ssh github-pokoot
+    ssh github-groovey
+    ssh bitbucket-groovey
  
 
 ## Cloning
