@@ -1,15 +1,15 @@
 ## Windows Clients
 
-    TortoiseGIT : 1.8.13.0
+    TortoiseGIT : 2.1.0.0-64bit
     https://download.tortoisegit.org/tgit/
 
-    Msysgit: 1.9.5
+    Msysgit: 2.8.3-64-bit
     https://github.com/msysgit/msysgit/releases
 
 
 ## Tortoisegit SSH Client
 
-    Settings > Network > SSH Client > D:\Program Files (x86)\Git\bin\ssh.exe
+    Settings > Network > SSH Client > D:\Program Files\Git\usr\bin\ssh.exe
 
 ## Create Keys  
 
@@ -71,6 +71,11 @@ Ctrl+C to finish
 
     ssh -vT git@github.com
  
+
+## Cloning
+
+   git clone git@github-groovey:groovey/Test.git
+
 
 ## FAQ and Tutorials
 
