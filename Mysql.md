@@ -38,9 +38,13 @@ Check if mysql is running and listining to the right ports
 
     $ sudo netstat -nap | grep mysql
 
-### Connect Via CLI
+### Update Priviledges
 
     $ mysql -u root -p
+    $ user mysql
+    $ GRANT ALL ON *.* to root@'%' IDENTIFIED BY 'webdevel';
+    $ FLUSH PRIVILEGES;
+    $ SELECT host FROM mysql.user WHERE User = 'root';
 
 ## Phpmyadmin
 
