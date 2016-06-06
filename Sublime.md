@@ -50,7 +50,8 @@ Here are the some list and settings that I generally use and like.
 	"translate_tabs_to_spaces": true,
 	"theme": "Soda Dark 3.sublime-theme",
 	"soda_classic_tabs": true,
-	"soda_folder_icons": true
+	"soda_folder_icons": true,
+        "trim_trailing_white_space_on_save": true
     }
 
 
