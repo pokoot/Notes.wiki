@@ -58,18 +58,17 @@ Enter same passphrase again:
     $ chmod 700 -R ~/.ssh
     $ chmod 600 -R ~/.ssh/*
 
+## Authorized The Keys
+
+    $ cat ~/.ssh/github-pokoot.pub >> ~/.ssh/authorized_keys
+    $ cat ~/.ssh/github-groovey.pub >> ~/.ssh/authorized_keys
+    $ cat ~/.ssh/bitbucket-pokoot.pub >> ~/.ssh/authorized_keys
 
 ## Add SSH Keys to Github.com and Bitbucket.org
 
     $ cat ~/.ssh/github-pokoot.pub
     $ cat ~/.ssh/github-groovey.pub
     $ cat ~/.ssh/bitbucket-pokoot.pub
-
-## Authorized The Keys
-
-    $ cat ~/.ssh/github-pokoot.pub >> ~/.ssh/authorized_keys
-    $ cat ~/.ssh/github-groovey.pub >> ~/.ssh/authorized_keys
-    $ cat ~/.ssh/bitbucket-pokoot.pub >> ~/.ssh/authorized_keys
 
 ## Test Everything Out
 
