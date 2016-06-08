@@ -22,7 +22,7 @@ Name the keys to:
 
     github-pokoot
     github-groovey
-    bitbucket-groovey
+    bitbucket-pokoot
 
 
 ## SSH Start 
@@ -31,7 +31,7 @@ Name the keys to:
 
     ssh-add ~/.ssh/github-pokoot
     ssh-add ~/.ssh/github-groovey
-    ssh-add ~/.ssh/bitbucket-groovey
+    ssh-add ~/.ssh/bitbucket-pokoot
 
     ssh-add -l    
 
@@ -64,14 +64,14 @@ Ctrl+C to finish
 
     $ clip < ~/.ssh/github-groovey.pub
     $ clip < ~/.ssh/github-pokoot.pub
-    $ clip < ~/.ssh/bitbucket-groovey.pub
+    $ clip < ~/.ssh/bitbucket-pokoot.pub
 
 
 ## Test
 
     ssh github-pokoot
     ssh github-groovey
-    ssh bitbucket-groovey
+    ssh bitbucket-pokoot
  
 
 ## Cloning
