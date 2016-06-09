@@ -7,7 +7,7 @@
 [[Virtualbox]]  
 [[Vagrant]]  
 [[Git - Windows]]  
-[[Git - Linux]] 
+[[Git - Linux]]   
 [[Php5 Fpm]]  
 [[Mysql]]  
 [[Apache]]  
