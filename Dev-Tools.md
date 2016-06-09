@@ -32,11 +32,8 @@
 
     $ composer global require "squizlabs/php_codesniffer=*"
 
-    $ phpcs test.php
-    $ phpcs --standard=psr test.php
-    $ phpcs --standard=psr1 test.php
-    $ phpcs --standard=psr2 test.php
-
+    $ phpcs --standard=PSR2 test.php
+    $ phpcbf --standard=PSR2 test.php
 
 ## Phpcs Fixer
 
