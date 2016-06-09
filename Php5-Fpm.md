@@ -35,6 +35,7 @@
 
 ## Enable mcrypt
 
+    $ sudo apt-get install php5-mcrypt
     $ sudo php5enmod mcrypt
 
 ## Php.ini (Cli)
