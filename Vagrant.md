@@ -17,6 +17,8 @@ https://vagrantcloud.com
 
 * ubuntu/trusty32
 * ubuntu/trusty64
+* ubuntu/xenial32
+* ubuntu/xenial64
 
 ## Add
 
