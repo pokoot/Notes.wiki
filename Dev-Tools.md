@@ -14,7 +14,7 @@
 
 ## Linux Path
 
-    $ export PATH=$PATH:~/.config/composer/vendor/bin/
+    $ export PATH="$PATH:$HOME/.composer/vendor/bin"
 
 ## Iniscan
 
@@ -39,10 +39,8 @@
 
 > https://github.com/fabpot/PHP-CS-Fixer
 
-    $ sudo curl http://cs.sensiolabs.org/get/php-cs-fixer.phar -o /usr/local/bin/phpcs-fixer 
-    $ sudo chmod 775 /usr/local/bin/phpcs-fixer
-
-    $ phpcs-fixer fix test.php
+    $ composer global require fabpot/php-cs-fixer
+    $ php-cs-fixer fix phpinfo.php
 
 ## Phploc
 
