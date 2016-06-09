@@ -54,9 +54,7 @@
 
 > https://github.com/Halleck45/PhpMetrics
 
-    $ wget https://github.com/Halleck45/PhpMetrics/raw/master/build/phpmetrics.phar
-    $ chmod +x phpmetrics.phar
-    $ mv phpmetrics.phar /usr/local/bin/phpmetrics
+    $ composer global require 'phpmetrics/phpmetrics'
 
 ## Phpunit
 
