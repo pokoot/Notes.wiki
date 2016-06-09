@@ -14,6 +14,8 @@
 
 ## Iniscan
 
+    [Github Page](https://github.com/psecio/iniscan)
+
     $ cd ~ && composer global require "psecio/iniscan=dev-master"
     $ composer global require psecio/iniscan
 
