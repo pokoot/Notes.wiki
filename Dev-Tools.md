@@ -15,6 +15,7 @@
 ## Iniscan
 
     $ cd ~ && composer global require "psecio/iniscan=dev-master"
+    $ composer global require psecio/iniscan
 
     $ iniscan scan --path=/etc/php5/cli/php.ini
     $ iniscan scan --path=/etc/php5/fpm/php.ini
