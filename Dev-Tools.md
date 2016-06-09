@@ -16,13 +16,11 @@
 
 > https://github.com/psecio/iniscan
 
-    $ cd ~ && composer global require "psecio/iniscan=dev-master"
     $ composer global require psecio/iniscan
 
-    $ iniscan scan --path=/etc/php5/cli/php.ini
-    $ iniscan scan --path=/etc/php5/fpm/php.ini
-    $ iniscan scan --path=/etc/php5/apache2/php.ini
-
+    $ ~/.config/composer/vendor/bin/iniscan scan --path=/etc/php5/fpm/php.ini 
+    $ ~/.config/composer/vendor/bin/iniscan scan --path=/etc/php5/cli/php.ini
+    $ ~/.config/composer/vendor/bin/iniscan scan --path=/etc/php5/apache2/php.ini
 
 ## Code Sniffer
 
