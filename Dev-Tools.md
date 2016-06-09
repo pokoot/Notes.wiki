@@ -24,7 +24,7 @@
 
 ## Code Sniffer
 
-> http://pear.php.net/package/PHP_CodeSniffer/
+> https://github.com/squizlabs/PHP_CodeSniffer
 
     $ sudo apt-get install php-pear
 
