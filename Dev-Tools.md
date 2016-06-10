@@ -71,25 +71,16 @@
 
 > http://nodejs.org
 
-    $ cd /tmp
-    $ git clone git://github.com/ry/node.git
-    $ cd node
-    $ ./configure
-    $ sudo make
-    $ sudo make install
-    $ sudo make doc
+    $ sudo apt-get update
+    $ sudo apt-get install nodejs
 
-    $ node -v
-
-Upgrading nodejs
-
-    $ sudo npm cache clean -f
-    $ sudo npm install -g n
-    $ sudo n stable
+    $ node -v 
 
 ## Npm Packages
 
 > https://npmjs.org/
+
+    $ sudo apt-get install npm
 
 `Note: ` when using vagrant use  
 
