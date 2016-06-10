@@ -1,17 +1,3 @@
-## Nameserver
-
-    $ sudo vim /etc/resolvconf/resolv.conf.d/head
-    
-    nameserver 88.88.88.88   
-  
-    // Backup resolve.conf and delete
-    $ sudo cp /etc/resolv.conf /etc/resolv.conf.backup
-    $ sudo rm /etc/resolv.conf
-
-    $ sudo ln -s /etc/resolvconf/resolv.conf.d/head /etc/resolv.conf
-    $ sudo resolvconf -u
-    $ sudo /etc/init.d/networking restart
-
 ## Hostname
 
     $ sudo vim /etc/hostname
@@ -25,6 +11,19 @@
     // Restart to take effect
     $ sudo hostname sandbox.dev 
 
+## Nameserver
+
+    $ sudo vim /etc/resolvconf/resolv.conf.d/head
+    
+    nameserver 88.88.88.88   
+  
+    // Backup resolve.conf and delete
+    $ sudo cp /etc/resolv.conf /etc/resolv.conf.backup
+    $ sudo rm /etc/resolv.conf
+
+    $ sudo ln -s /etc/resolvconf/resolv.conf.d/head /etc/resolv.conf
+    $ sudo resolvconf -u
+    $ sudo /etc/init.d/networking restart
 
 ## NSCD (Name Server Cache Daemon)
 
