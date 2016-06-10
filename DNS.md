@@ -11,7 +11,7 @@
     // Restart to take effect
     $ sudo hostname sandbox.dev 
 
-## Nameserver
+## Nameserver (Dont use)
 
     $ sudo vim /etc/resolvconf/resolv.conf.d/head
     
