@@ -40,4 +40,7 @@ server {
 ## Setup .env file
   
     $ touch .env
+    $ sudo vim .env
+    
+    LOCALHOST
     
