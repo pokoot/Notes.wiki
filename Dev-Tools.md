@@ -37,6 +37,8 @@
 
     $ composer global require fabpot/php-cs-fixer
     $ php-cs-fixer fix phpinfo.php
+    $ php-cs-fixer fix src --level=psr2
+    $ php-cs-fixer fix src --level=symfony
 
 ## Phploc
 
