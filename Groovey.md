@@ -39,5 +39,5 @@ server {
 
 ## Setup .env file
   
-   $ touch .env
+    $ touch .env
     
