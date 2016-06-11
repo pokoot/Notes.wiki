@@ -52,6 +52,14 @@ Check if mysql is running and listining to the right ports
 
     Then paste to the shared folder:
     /usr/share/nginx/html/phpmyadmin
+
+## Configure Phpmyadmin
+
+    config.inc.php
+
+    $cfg['Servers'][$i]['auth_type'] = 'config';
+    $cfg['Servers'][$i]['username'] = 'root';
+    $cfg['Servers'][$i]['password'] = 'webdevel';
  
 
 ## Access Phpmyadmin Thru Browser
