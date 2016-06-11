@@ -42,5 +42,5 @@ server {
     $ touch .env
     $ sudo vim .env
     
-    LOCALHOST
+    ENVIRONMENT=LOCALHOST
     
