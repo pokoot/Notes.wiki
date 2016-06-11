@@ -12,10 +12,6 @@
 
     $ composer
 
-## Linux Path
-
-    $ export PATH="$PATH:$HOME/.config/composer/vendor/bin"
-
 ## Iniscan
 
 > https://github.com/psecio/iniscan
