@@ -39,7 +39,7 @@ https://vagrantcloud.com
 
 Open via sublime and change syntax to Ruby and change line below.
 
-    config.vm.network "private_network", ip: "10.10.10.10"    
+    config.vm.network "private_network", ip: "88.88.88.88"    
     config.vm.synced_folder "./www", "/usr/share/nginx/html", id: "vagrant-root", 
         owner: "vagrant",
         group: "www-data",
@@ -52,6 +52,25 @@ Open via sublime and change syntax to Ruby and change line below.
 Then create a folder ./www 
 
     $ vagrant reload
+
+
+## Symbolick Links
+
+   Give shared folder access to symbolic links.
+
+   Start -> Run: secpol.msc
+   Browse to: Security Settings -> Local Policies -> User Rights Assignments
+   Double-click Create symbolic links
+   Add yourself to the list of allowed users
+
+
+   Disable UAC
+
+   Start -> Control Panel -> Uer Accounts
+   Change User Account Control settings
+   Slide the slider down to Never notify
+
+   Finally, reboot for these changes to take effect.
 
 
 ## Vagrant SSH
