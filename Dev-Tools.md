@@ -98,7 +98,6 @@ Shared folder should be transfered to `C:/SHARED` due to windows limitation of 2
     $ sudo npm install csslint -g
     $ sudo npm install forever -g
     $ sudo npm install html-inspector -g
-    $ sudo npm install grunt-cli -g
     $ sudo npm install less -g
 
 ## Gems
