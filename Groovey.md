@@ -37,10 +37,17 @@ server {
 }
 ```
 
+## Initial Setup
+
+    $ sudo composer update
+    $ sudo npm install --no-bin-links
+
 ## Setup .env file
   
     $ touch .env
     $ sudo vim .env
     
     ENVIRONMENT=LOCALHOST
+
+
     
