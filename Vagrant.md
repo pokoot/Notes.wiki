@@ -101,7 +101,7 @@ On windows using `putty`
 - Default user: `vagrant`
  
 
-## Vagrant cant mount issues (Not sure why?)
+## Vagrant cant mount issues (only install if needed)
 
 [Ticket issue](https://github.com/mitchellh/vagrant/issues/3341)
 
