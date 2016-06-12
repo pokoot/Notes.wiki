@@ -1,3 +1,7 @@
+## Useful Tips
+
+> [Dev Setup](http://www.palladiumconsulting.com/2015/06/vagrant-npm-webpack-mocha-karma-one-big-happy-family/)
+
 ## Common Depedencies
 
     $ sudo apt-get install php5-mcrypt
