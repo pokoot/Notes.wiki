@@ -39,7 +39,7 @@ server {
 
 ## Initial Setup
 
-    $ sudo composer update
+    $ composer update
     $ sudo npm install --no-bin-links
 
 ## Setup .env file
