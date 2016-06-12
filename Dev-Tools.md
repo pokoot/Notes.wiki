@@ -104,6 +104,17 @@
     To add a package
     $ sudo npm install --save-dev --no-bin-links gulp-imagemin
 
+    To remove a package
+    $ sudo npm rm gulp-imagemin
+
+    To show list of global libraries
+    $ sudo npm list -g
+
+    To check where the current modules been installed
+    $ sudo root -g
+    /home/vagrant/npm/lib/node_modules
+
+
 
 ## Gems
 
