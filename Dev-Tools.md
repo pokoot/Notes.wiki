@@ -99,10 +99,10 @@
 
 
     On Project Depedencies
-    `$ sudo npm install --no-bin-links`
+    $ sudo npm install --no-bin-links
 
     To add a package
-    `$ sudo npm install --save-dev --no-bin-links gulp-imagemin`  
+    $ sudo npm install --save-dev --no-bin-links gulp-imagemin
 
 
 ## Gems
