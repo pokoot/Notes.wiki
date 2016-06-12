@@ -120,6 +120,5 @@
 
     $ sudo gem install sass
     $ sudo gem install scss-lint
-    $ sudo gem install compass 
 
  
