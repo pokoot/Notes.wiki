@@ -93,7 +93,7 @@
 Shared folder should be transfered to `C:/SHARED` due to windows limitation of 256 characters. 
 
     $ sudo npm install bower -g
-    $ sudo npm install gulp -g
+    $ sudo npm install gulp-cli -g
     $ sudo npm install jshint  -g
     $ sudo npm install csslint -g
     $ sudo npm install forever -g
