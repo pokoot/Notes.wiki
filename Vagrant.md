@@ -72,6 +72,21 @@ Then create a folder ./www
   
     Finally, reboot for these changes to take effect.  
 
+## Windows Long Path
+
+> [Github Snippet](https://github.com/mitchellh/vagrant/pull/5495/commits/7d17574a76e97ec5548dce44a4d13e43886eaa6d)
+
+    This is a fix only for vagrant 1.7.2. 
+    
+    D:\Program Files\HashiCorp\Vagrant\embedded\gems\gems\vagrant-1.7.2\plugins\providers\virtualbox\driver\version_4_3.rb
+    
+    Edit line 502
+    Change from:
+    folder[:hostpath]]
+
+    to:
+    Vagrant::Util::Platform.windows? ? ("//?/" + File.expand_path(folder[:hostpath])).gsub("/","\\") : folder[:hostpath]]    
+
 
 ## Vagrant SSH
 
