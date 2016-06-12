@@ -81,10 +81,11 @@ Then create a folder ./www
     D:\Program Files\HashiCorp\Vagrant\embedded\gems\gems\vagrant-1.7.2\plugins\providers\virtualbox\driver\version_4_3.rb
     
     Edit line 502
-    Change from:
+
+    From:
     folder[:hostpath]]
 
-    to:
+    To:
     Vagrant::Util::Platform.windows? ? ("//?/" + File.expand_path(folder[:hostpath])).gsub("/","\\") : folder[:hostpath]]    
 
 
