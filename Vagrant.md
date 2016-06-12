@@ -58,19 +58,19 @@ Then create a folder ./www
 
    Give shared folder access to symbolic links.
 
-   Start -> Run: secpol.msc
-   Browse to: Security Settings -> Local Policies -> User Rights Assignments
-   Double-click Create symbolic links
-   Add yourself to the list of allowed users
+   Start -> Run: secpol.msc  
+   Browse to: Security Settings -> Local Policies -> User Rights Assignments  
+   Double-click Create symbolic links  
+   Add yourself to the list of allowed users  
 
 
-   Disable UAC
+   Disable UAC  
 
-   Start -> Control Panel -> Uer Accounts
-   Change User Account Control settings
-   Slide the slider down to Never notify
-
-   Finally, reboot for these changes to take effect.
+   Start -> Control Panel -> Uer Accounts  
+   Change User Account Control settings  
+   Slide the slider down to Never notify  
+  
+   Finally, reboot for these changes to take effect.  
 
 
 ## Vagrant SSH
