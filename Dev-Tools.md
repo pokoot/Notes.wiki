@@ -89,13 +89,6 @@
 
     $ sudo apt-get install npm
 
-`Note: ` when using vagrant use  
-
-`$ sudo npm install --save-dev --no-bin-links gulp-imagemin`  
-`$ sudo npm install --no-bin-links`
-
-Shared folder should be transfered to `C:/SHARED` due to windows limitation of 256 characters. 
-
     $ sudo npm install bower -g
     $ sudo npm install gulp-cli -g
     $ sudo npm install jshint  -g
@@ -103,6 +96,14 @@ Shared folder should be transfered to `C:/SHARED` due to windows limitation of 2
     $ sudo npm install forever -g
     $ sudo npm install html-inspector -g
     $ sudo npm install less -g
+
+
+    On Project Depedencies
+    `$ sudo npm install --no-bin-links`
+
+    To add a package
+    `$ sudo npm install --save-dev --no-bin-links gulp-imagemin`  
+
 
 ## Gems
 
