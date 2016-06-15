@@ -26,7 +26,7 @@
     post_max_size = 50M
     max_file_uploads = 20
 
-    date.timezone = 'UTC' 
+    date.timezone = 'Asia/Singapore' 
 
     extension = mysql.so
     extension = mysqli.so
