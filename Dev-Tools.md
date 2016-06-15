@@ -15,6 +15,9 @@
     $ sudo mv composer.phar /usr/local/bin/composer
 
     $ composer
+   
+    // To show the list of installed repository versions
+    $ composer show -i
 
 ## Iniscan
 
