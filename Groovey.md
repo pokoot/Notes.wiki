@@ -41,6 +41,7 @@ server {
 
     $ composer update
     $ sudo npm install --no-bin-links
+    $ bower install
 
 ## Setup .env file
   
