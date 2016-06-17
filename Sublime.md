@@ -35,8 +35,10 @@ Here are the some list and settings that I generally use and like.
 ## Settings - User
 
     {
-	"word_wrap": false, 
+	"color_scheme": "Packages/User/SublimeLinter/Monokai (SL).tmTheme",
 	"font_size": 11,
+	"highlight_line": false,
+	"highlight_modified_tabs": true,
 	"ignored_packages":
 	[
 		"Vintage"
@@ -46,14 +48,15 @@ Here are the some list and settings that I generally use and like.
 		80,
 		120
 	],
-    "highlight_modified_tabs": true,
-    "highlight_line": false,
-	"translate_tabs_to_spaces": true,
-	"theme": "Soda Dark 3.sublime-theme",
 	"soda_classic_tabs": true,
 	"soda_folder_icons": true,
-        "trim_trailing_white_space_on_save": true
+	"theme": "Soda Dark 3.sublime-theme",
+	"translate_tabs_to_spaces": true,
+	"trim_trailing_white_space_on_save": true,
+	"highlight_modified_tabs": true,
+	"word_wrap": false
     }
+
 
 
 ## Key Bindings - User
