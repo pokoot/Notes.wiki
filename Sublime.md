@@ -37,8 +37,8 @@ Here are the some list and settings that I generally use and like.
 
 	1. Create a line such as alert('hello') and leave the cursor right after letter 'o'.
 	2. Then go to Tools > Record a Macro to start recording.
-	3. Press Command+→ to go to the end of line.
-	4. Press ; and hit Enter
+	3. Press `End` to go to the end of line.
+	4. Press `;` and hit Enter
 	5. Stop recording the macro by going to Tools > Stop Recording Macro
 	6. You can now test your macro by Tools > Playback Macro (optional)
 	7. Save your macro by going to Tools > Save Macro (ex: EndOfLine.sublime-macro)
