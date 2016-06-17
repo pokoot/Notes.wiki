@@ -50,5 +50,22 @@ server {
     
     ENVIRONMENT=LOCALHOST
 
+## Chrome Dev Tools + Sass Sourcemap
+
+    // Enable Sourcemaps
+    F12 -> Settings > (Check) Enable CSS source maps
+
+    // Add workspace
+    F12 > Workspace > Root folder of Groovey.
+    E:\BOX\Sandbox\www\Groovey
+
+    // Map sass soucemap to resource sass file.
+    F12 > Sources > source folder > theme.scss 
+
+    Map to:
+    E:/BOX/Sandbox/www/Groovey/resources/sass/theme.scss
+
+
+
 
     
