@@ -14,7 +14,7 @@ Here are the some list and settings that I generally use and like.
  * [jQuery]( https://sublime.wbond.net/packages/jQuery)
  * [HTML5](https://sublime.wbond.net/packages/HTML5)
  * [Color Highligter](https://sublime.wbond.net/packages/Color%20Highlighter)
- * [Color Picker]{https://github.com/weslly/ColorPicker)
+ * [Color Picker](https://github.com/weslly/ColorPicker)
  * [Pretty JSON](https://sublime.wbond.net/packages/Pretty%20JSON)
  * [HTMLBeautify](https://sublime.wbond.net/packages/HTMLBeautify)
  * [HTML-CSS-JS-Prettify](https://sublime.wbond.net/packages/HTML-CSS-JS%20Prettify)
