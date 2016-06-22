@@ -66,9 +66,8 @@ server {
     E:/BOX/Sandbox/www/Groovey/resources/sass/theme.scss
 
 
-For Developing Purposes
+## Link Groovey-Framework to development path
 
-    // Link composer framework to development path
     cd /usr/share/nginx/html/Groovey/vendor/groovey
     rm -Rf framework
 
