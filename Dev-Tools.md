@@ -117,6 +117,8 @@
     $ sudo root -g
     /home/vagrant/npm/lib/node_modules
 
+    Uninstall a component
+    $ sudo npm uninstall bower -g
 
 
 ## Gems
