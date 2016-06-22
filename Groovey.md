@@ -43,6 +43,13 @@ server {
     $ sudo npm install --no-bin-links
     $ bower install
 
+    rm -Rf /usr/share/nginx/html/Groovey/vendor/groovey/framework
+    ln -s /usr/share/nginx/html/Groovey-Framework framework
+
+    rm -Rf /usr/share/nginx/html/Groovey/public/packages/groovey    
+    ln -s /usr/share/nginx/html/Groovey-Assets groovey
+
+
 ## Setup .env file
   
     $ touch .env
@@ -65,16 +72,7 @@ server {
     Map to:
     E:/BOX/Sandbox/www/Groovey/resources/sass/theme.scss
 
-
-## Link Groovey-Framework 
-
-    cd /usr/share/nginx/html/Groovey/vendor/groovey
-    rm -Rf framework
-
-    ln -s /usr/share/nginx/html/Groovey-Framework framework
-
-
-
+ 
 
 
 
