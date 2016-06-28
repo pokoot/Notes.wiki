@@ -38,13 +38,20 @@ Check if mysql is running and listining to the right ports
 
     $ sudo netstat -nap | grep mysql
 
-### Update Priviledges
+## Update Priviledges (Secure)
 
     $ mysql -u root -p
     $ user mysql
     $ GRANT ALL ON *.* to root@'%' IDENTIFIED BY 'webdevel';
     $ FLUSH PRIVILEGES;
     $ SELECT host FROM mysql.user WHERE User = 'root';
+
+## Set Root No Password
+
+    $ use mysql;
+    $ update user set password=PASSWORD("NEW-ROOT-PASSWORD") where User='root';
+    $ flush privileges;
+    $ quit
 
 ## Phpmyadmin
 
