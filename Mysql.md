@@ -49,7 +49,7 @@ Check if mysql is running and listining to the right ports
 ## Set Root No Password
 
     $ use mysql;
-    $ update user set password=PASSWORD("NEW-ROOT-PASSWORD") where User='root';
+    $ update user set password=PASSWORD("") where User='root';
     $ flush privileges;
     $ quit
 
