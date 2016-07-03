@@ -81,7 +81,8 @@ Here are the some list and settings that I generally use and like.
         { "keys": ["ctrl+tab"], "command": "next_view" },
         { "keys": ["ctrl+shift+tab"], "command": "prev_view" },
         { "keys": ["ctrl+shift+enter"], "command": "run_macro_file", "args": {"file": "Packages/User/EndOfLine.sublime-macro"} },
-        { "keys": ["ctrl+alt+p"], "command": "prompt_select_workspace"}
+        { "keys": ["ctrl+alt+p"], "command": "prompt_select_workspace"},
+        { "keys": ["ctrl+alt+shift+a"], "command": "alignment" }
 
     ]
 
