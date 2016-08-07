@@ -45,10 +45,7 @@
     $ composer global require fabpot/php-cs-fixer
     $ php-cs-fixer fix phpinfo.php
     $ php-cs-fixer fix src --level=psr2 --dry-run
-    $ php-cs-fixer fix src --level=symfony
-
-    // Most used
-    $ php-cs-fixer --fixers=-unalign_double_arrow,-unalign_equals fix src
+    $ php-cs-fixer fix src --level=symfony   
 
 ## Phploc
 
