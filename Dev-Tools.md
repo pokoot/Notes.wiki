@@ -19,6 +19,15 @@
     // To show the list of installed repository versions
     $ composer show -i
 
+    // To show global install packages
+    $ composer global show -i
+
+    // To update all global packages.
+    $ composer global update
+
+    // To unistall global packages
+    $ composer global remove phpunit/phpunit
+
 ## Iniscan
 
 > https://github.com/psecio/iniscan
