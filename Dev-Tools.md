@@ -50,13 +50,6 @@
 
 ## Phpcs Fixer
 
-> https://github.com/fabpot/PHP-CS-Fixer
-
-    $ composer global require fabpot/php-cs-fixer
-    $ php-cs-fixer fix phpinfo.php
-    $ php-cs-fixer fix src --level=psr2 --dry-run
-    $ php-cs-fixer fix src --level=symfony   
-
 > https://github.com/FriendsOfPHP/PHP-CS-Fixer
 
     $ composer global require friendsofphp/php-cs-fixer
