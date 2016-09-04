@@ -47,6 +47,14 @@
     $ php-cs-fixer fix src --level=psr2 --dry-run
     $ php-cs-fixer fix src --level=symfony   
 
+> https://github.com/FriendsOfPHP/PHP-CS-Fixer
+
+    $ composer global require friendsofphp/php-cs-fixer
+    $ php-cs-fixer fix phpinfo.php
+    $ php-cs-fixer fix src --level=psr2 --dry-run
+    $ php-cs-fixer fix src --level=symfony 
+
+
 ## Phploc
 
 > https://github.com/sebastianbergmann/phploc
