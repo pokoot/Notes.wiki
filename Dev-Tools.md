@@ -128,6 +128,12 @@
     Uninstall a component
     $ sudo npm uninstall bower -g
 
+    To update all global packages
+    $ sudo npm update -g
+
+    To update a global specific package
+    $ sudo npm update -g jshint
+
 
 ## Gems
 
