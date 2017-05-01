@@ -107,6 +107,7 @@
     $ sudo npm install forever -g
     $ sudo npm install html-inspector -g
     $ sudo npm install less -g
+    $ sudo npm install webpack -g
 
 
     On Project Depedencies
