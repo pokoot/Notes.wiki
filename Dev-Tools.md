@@ -122,8 +122,8 @@
     To show list of global libraries
     $ sudo npm list -g
 
-    To check where the current modules been installed
-    $ sudo root -g
+    To check the current path of the NPM modules
+    $ sudo npm root -g
     /home/vagrant/npm/lib/node_modules
 
     Uninstall a component
