@@ -148,3 +148,4 @@
 
     $ sudo npm install css-loader --save-dev
     $ sudo npm install style-loader --save-dev
+    $ sudo npm install sass-loader node-sass --save-dev
