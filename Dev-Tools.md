@@ -146,4 +146,4 @@
     $ sudo npm install webpack -g
     $ sudo ln -s /home/vagrant/npm/lib/node_modules/webpack/bin/webpack.js /usr/local/bin/webpack
 
-    
+    $ sudo npm install css-loader --save-dev
