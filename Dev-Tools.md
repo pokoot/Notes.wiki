@@ -107,7 +107,7 @@
     $ sudo npm install forever -g
     $ sudo npm install html-inspector -g
     $ sudo npm install less -g
-    $ sudo npm install webpack -g
+    $ sudo npm install browserify -g
 
 
     On Project Depedencies
