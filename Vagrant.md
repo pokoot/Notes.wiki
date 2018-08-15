@@ -1,5 +1,5 @@
-## Vagrant Release 
-Currently using: 1.7.2
+## My version
+Windows 7 - 1.7.2
 
 https://releases.hashicorp.com/vagrant/
 
