@@ -1,6 +1,6 @@
 ## Installation
 
-    $ sudo apt-get install php5-fpm php5-cli
+    $ sudo apt-get install php-fpm php-cli
 
 ## Php.ini (Http)
 
