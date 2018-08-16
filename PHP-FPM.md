@@ -1,10 +1,10 @@
 ## Installation
 
-    $ sudo apt-get install php-fpm php-cli
+    $ sudo apt-get install php-fpm 
 
 ## Php.ini (Http)
 
-    $ sudo vim /etc/php5/fpm/php.ini
+    $ sudo vim /etc/php/7.0/fpm/php.ini
     
     cgi.fix_pathinfo=0
     error_reporting= E_ALL | E_STRICT
