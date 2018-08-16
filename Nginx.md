@@ -16,7 +16,7 @@ Install a web server
 
     $ sudo vim /etc/hosts
 
-    88.88.88.88 sandbox.dev
+    8.8.8.8 sandbox.dev
 
 
 
