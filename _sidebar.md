@@ -1,6 +1,7 @@
 **Table of Contents:**
 
 [[Start]]  
+[[Version]]
 [[Dev Tools]]  
 [[Sublime]]  
 [[Vim]]     
