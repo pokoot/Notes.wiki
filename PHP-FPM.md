@@ -55,4 +55,4 @@
 
 Restart server
 
-    $ sudo service php-fpm restart
+    $ sudo service php7.0-fpm restart
