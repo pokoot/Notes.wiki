@@ -1,4 +1,4 @@
-Software version (Windows7 - August 16, 2018) 
+Software version (Windows 7 - August 16, 2018) 
 
 * Vagrant - 2.1.2 
 * Virtualbox - 5.0.30 
