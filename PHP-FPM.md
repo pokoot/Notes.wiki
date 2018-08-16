@@ -35,24 +35,24 @@
 
 ## Enable mcrypt
 
-    $ sudo apt-get install php5-mcrypt
+    $ sudo apt-get install php-mcrypt
     $ sudo php5enmod mcrypt
 
 ## Php.ini (Cli)
 
-    $ cd /etc/php5/cli
+    $ cd /etc/php/7.0/cli
     $ sudo cp php.ini php.ini.backup
 
     // Do whatever you want with the ini.
   
 ## Conf
     
-    $ sudo vim /etc/php5/fpm/pool.d/www.conf
+    $ sudo vim /etc/php/7.0/fpm/pool.d/www.conf
 
-    listen = /var/run/php5-fpm.sock
+    listen = /run/php/php7.0-fpm.sock
 
 ## Service
 
 Restart server
 
-    $ sudo service php5-fpm restart
+    $ sudo service php-fpm restart
