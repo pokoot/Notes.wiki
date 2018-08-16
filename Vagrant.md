@@ -1,5 +1,5 @@
 ## My version
-Windows 7 - 1.7.2
+Windows 7 - 2.1.2
 
 https://releases.hashicorp.com/vagrant/
 
@@ -14,19 +14,17 @@ http://www.vagrantbox.es/
 ## Vagrant Cloud
 
 https://vagrantcloud.com
-
-* ubuntu/trusty32
-* ubuntu/trusty64
+ 
 * ubuntu/xenial32
 * ubuntu/xenial64
 
 ## Add
 
-    $ vagrant box add ubuntu/trusty32
+    $ vagrant box add ubuntu/xenial32
 
 ## Up 
 
-    $ vagrant init ubuntu/trusty32
+    $ vagrant init ubuntu/xenial32
     $ vagrant up
     $ vagrant ssh
 
