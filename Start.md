@@ -4,5 +4,5 @@
 * [DNS](https://github.com/pokoot/Notes/wiki/DNS)
 * [Linux](https://github.com/pokoot/Notes/wiki/Linux)
 * [Nginx](https://github.com/pokoot/Notes/wiki/Nginx)
-* [PHP FPM](https://github.com/pokoot/Notes/wiki/PHP_FPM) 
+* [PHP FPM](https://github.com/pokoot/Notes/wiki/PHP-FPM) 
 * [Percona](https://github.com/pokoot/Notes/wiki/Percona) 
