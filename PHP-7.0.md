@@ -1,6 +1,6 @@
 Installing php 7.0 on ubuntu/trusty64 (14.04)
 
-    Tutorial: https://www.digitalocean.com/community/tutorials/how-to-upgrade-to-php-7-on-ubuntu-14-04
+Tutorial: https://www.digitalocean.com/community/tutorials/how-to-upgrade-to-php-7-on-ubuntu-14-04
 
     $ sudo add-apt-repository ppa:ondrej/php
     $ sudo apt-get install -y language-pack-en-base
