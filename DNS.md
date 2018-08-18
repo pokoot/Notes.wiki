@@ -2,7 +2,7 @@
 
     $ sudo vim /etc/hostname
     
-    sandbox.dev
+    sandbox
 
     $ sudo vim /etc/hosts
 
