@@ -38,9 +38,9 @@ Check if mysql is running and listining to the right ports
 
     $ sudo netstat -nap | grep mysql
 
-## Outside access
+## Outside Access
 
-    $ GRANT ALL ON *.* TO 'someuser'@'%';
+    $ GRANT ALL ON *.* TO 'root'@'%';
     $ FLUSH PRIVILEGES;
 
 ## Update Priviledges (Secure)
