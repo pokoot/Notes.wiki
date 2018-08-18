@@ -1,6 +1,3 @@
-## My version
-Windows 7 - 2.1.2
-
 https://releases.hashicorp.com/vagrant/
 
 ## Root Access
@@ -14,17 +11,19 @@ http://www.vagrantbox.es/
 ## Vagrant Cloud
 
 https://vagrantcloud.com
- 
+
+* ubuntu/trusty32
+* ubuntu/trusty64
 * ubuntu/xenial32
 * ubuntu/xenial64
 
 ## Add
 
-    $ vagrant box add ubuntu/xenial32
+    $ vagrant box add ubuntu/trusty64
 
 ## Up 
 
-    $ vagrant init ubuntu/xenial32
+    $ vagrant init ubuntu/trusty64
     $ vagrant up
     $ vagrant ssh
 
