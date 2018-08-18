@@ -10,6 +10,11 @@ Tutorial: https://www.digitalocean.com/community/tutorials/how-to-upgrade-to-php
     $ sudo apt-get install php7.0
     $ sudo apt-get install php7.0-mysql
     
+Install Optional Packages 
+
+    $ sudo apt-get install php7.0-zip php7.0-curl php7-0.mcrypt php7.0-xml php7.0-dev
+
+
 
 
 
