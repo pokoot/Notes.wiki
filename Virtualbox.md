@@ -72,7 +72,7 @@ Change to fixed if your having some problems
 ![alt text](https://raw.github.com/pokoot/Tools/master/images/virtualbox/11.png "Step 11")
 
 
-On Ubuntu, Install vbox additions. 
+## On Ubuntu, Install vbox additions. 
 
     $ sudo apt-get install virtualbox-guest-utils
     
@@ -88,6 +88,6 @@ On Ubuntu, Install vbox additions.
     $ ll /media/
 
 
-Useful Tutorial
+## Useful Tutorial
     
     https://www.youtube.com/watch?v=ddExu55cJOI
