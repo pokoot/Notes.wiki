@@ -94,7 +94,7 @@ Change to fixed if your having some problems
     mount.vboxsf WWW /var/www/html vboxsf
     exit 0
 
-## Moving or sharing boxes.
+## Moving or Sharing Boxes.
 
     Copy the .vbox and .vdi then group it to a folder name. 
     Go to Machine > Add    
