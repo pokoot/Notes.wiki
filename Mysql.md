@@ -14,7 +14,7 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 
 ## Configuration
 
-    $ sudo vi /etc/mysql/my.cnf
+    $ sudo vim /etc/mysql/my.cnf
 
     bind-address = 0.0.0.0
 
@@ -40,7 +40,7 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 ## Update Priviledges (Secure)
 
     $ mysql -u root -p
-    $ user mysql
+    $ use mysql
     $ GRANT ALL ON *.* to root@'%' IDENTIFIED BY 'webdevel';
     $ FLUSH PRIVILEGES;
     $ SELECT host FROM mysql.user WHERE User = 'root';
