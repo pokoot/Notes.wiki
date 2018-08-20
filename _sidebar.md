@@ -2,6 +2,7 @@
 
 [[Start]]  
 [[Version]]  
+[[Ubuntu]]  
 [[Dev Tools]]  
 [[Sublime]]  
 [[Vim]]     
@@ -39,7 +40,6 @@
 
 **Archive**
 
-[[Ubuntu]]  
 [[Network]]  
 [[Webmin]]  
 [[Samba]]  
