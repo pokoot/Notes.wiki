@@ -32,12 +32,6 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
     $ sudo service mysql restart
 
 
-## Netstats 
-
-Check if mysql is running and listining to the right ports
-
-    $ sudo netstat -nap | grep mysql
-
 ## Outside Access
 
     $ GRANT ALL ON *.* TO 'root'@'%';
@@ -77,3 +71,9 @@ Check if mysql is running and listining to the right ports
 ## Access Phpmyadmin Thru Browser
 
 > http://sandbox.dev/phpmyadmin
+
+## Netstats 
+
+Check if mysql is running and listining to the right ports
+
+    $ sudo netstat -nap | grep mysql
