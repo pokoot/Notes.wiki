@@ -87,12 +87,17 @@ Change to fixed if your having some problems
     // Check if mount is successful (sf_WWW)
     $ ll /media/
 
-## Auto Mount
+## Auto Mount on Startup
 
     $ sudo vim /etc/rc.local
     
     mount.vboxsf WWW /var/www/html vboxsf
     exit 0
+
+## Moving or sharing boxes.
+
+    Copy the .vbox and .vdi then group it to a folder name. 
+    Go to Machine > Add    
 
 ## Useful Tutorial
     
