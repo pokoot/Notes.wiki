@@ -75,6 +75,17 @@ Change to fixed if your having some problems
 On Ubuntu, Install vbox additions. 
 
     $ sudo apt-get install virtualbox-guest-utils
+    
+    // Backup html folder
+    $ cd /var/www
+    $ sudo mv html html_original
+
+    // Create html folder
+    $ sudo mkdir html
+    $ sudo mount -t vboxsf WWW /var/www/html
+
+    // Check if mount is successful (sf_WWW)
+    $ ll /media/
 
 
 Useful Tutorial
