@@ -43,12 +43,12 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
     $ use mysql
     $ GRANT ALL ON *.* to root@'%' IDENTIFIED BY 'webdevel';
     $ FLUSH PRIVILEGES;
-    $ SELECT user, host FROM mysql.user WHERE User = 'root';
+    $ SELECT user, host FROM mysql.user WHERE user = 'root';
 
 ## Set Root No Password
 
     $ use mysql;
-    $ update user set password=PASSWORD("") where User='root';
+    $ update user set password=PASSWORD("") where user='root';
     $ flush privileges;
     $ quit
 
