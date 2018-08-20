@@ -67,4 +67,7 @@ Change to fixed if your having some problems
 
 ![alt text](https://raw.github.com/pokoot/Tools/master/images/virtualbox/10.png "Step 10")
 
+> **Step 11**  
+
+![alt text](https://raw.github.com/pokoot/Tools/master/images/virtualbox/11.png "Step 11")
 
