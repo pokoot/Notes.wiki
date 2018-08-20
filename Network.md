@@ -6,27 +6,14 @@
 
     $ sudo vim /etc/network/interfaces
 
-## Ipv4
-
-> You might have a hard time on figuring on what is your ip information, so be patient. 
-> YOur gateway ip address can be found in `ipconfig` of windows shell command.
+## Static IP address
 
     auto eth0
     iface eth0 inet static
-    address 192.168.1.200
+    address 192.168.1.100
     netmask 255.255.255.0
-    network 192.198.1.0
-    broadcast 192.168.1.255
-    gateway 192.168.1.254
+    gateway 192.168.1.1
     dns-nameservers 8.8.8.8 8.8.4.4
-
-
-## Resolv.conf
-
-    $ sudo vi /etc/resolv.conf
-
-    nameserver 8.8.8.8
-    nameserver 8.8.4.4
 
 ## Restart Network
 
@@ -36,11 +23,5 @@
 
     $ ping www.google.com
 
-
-## Download Putty
-
-> http://www.putty.org/
-
-From now on, you will be connecting to server via ssh putty.
 
  
