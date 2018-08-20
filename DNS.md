@@ -9,7 +9,7 @@
     127.0.0.1 sandbox.dev
 
     // Restart to take effect
-    $ sudo hostname sandbox.dev 
+    $ sudo hostname sandbox
 
 ## NSCD (Name Server Cache Daemon)
 
