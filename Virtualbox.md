@@ -87,6 +87,12 @@ Change to fixed if your having some problems
     // Check if mount is successful (sf_WWW)
     $ ll /media/
 
+## Auto Mount
+
+    $ sudo vim /etc/rc.local
+    
+    mount.vboxsf WWW /var/www/html vboxsf
+    exit 0
 
 ## Useful Tutorial
     
