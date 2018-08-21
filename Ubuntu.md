@@ -111,4 +111,38 @@ Fast, secure and stylishly simple, the Ubuntu operating system is used by 20 mil
 ## Update copy
 
     $ sudo apt-get update
-    $ sudo apt-get upgrade
+
+
+## On Ubuntu, Install vbox additions. 
+
+    $ sudo apt-get install virtualbox-guest-utils
+    
+    // Backup html folder
+    $ cd /var/www
+    $ sudo mv html html_original
+
+    // Create html folder
+    $ sudo mkdir html
+    $ sudo mount -t vboxsf WWW /var/www/html
+
+    // Check if mount is successful (sf_WWW)
+    $ ll /media/
+
+## Auto Mount on Startup
+
+    $ sudo mv /var/www/html /var/www/html_original
+    $ sudo mkdir /var/www/html
+    $ sudo vim /etc/rc.local
+    
+    mount.vboxsf WWW /var/www/html vboxsf
+    exit 0
+
+## Moving or Sharing Boxes.
+
+    Copy the .vbox and .vdi then group it to a folder name. 
+    Go to Machine > Add    
+
+## Useful Tutorial
+    
+    https://www.youtube.com/watch?v=ddExu55cJOI
+ 
