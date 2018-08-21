@@ -89,6 +89,8 @@ Change to fixed if your having some problems
 
 ## Auto Mount on Startup
 
+    $ sudo mv /var/www/html /var/www/html_original
+    $ sudo mkdir /var/www/html
     $ sudo vim /etc/rc.local
     
     mount.vboxsf WWW /var/www/html vboxsf
