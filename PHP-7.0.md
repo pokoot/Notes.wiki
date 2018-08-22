@@ -17,6 +17,17 @@ Install Depedencies
     $ sudo apt-get install php7-0.mcrypt 
     $ sudo apt-get install php7.0-xml 
     $ sudo apt-get install php7.0-dev
+    $ sudo apt-get install php-pear
+    $ sudo apt-get install php7.0-dev
+    $ sudo apt-get install php7.0-zip
+    $ sudo apt-get install php7.0-curl
+    $ sudo apt-get install php7.0-gd
+    $ sudo apt-get install php7.0-mysql
+    $ sudo apt-get install php7.0-mcrypt
+    $ sudo apt-get install php7.0-xml
+    $ sudo apt-get install libapache2-mod-php7.0
+ 
+
 
 Php.ini
 
