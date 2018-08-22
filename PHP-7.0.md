@@ -1,4 +1,4 @@
-Installing php 7.0 on ubuntu/trusty64 (14.04)
+## Installing php 7.0 on ubuntu/trusty64 (14.04)
 
 Tutorial: https://www.digitalocean.com/community/tutorials/how-to-upgrade-to-php-7-on-ubuntu-14-04
 
@@ -10,7 +10,7 @@ Tutorial: https://www.digitalocean.com/community/tutorials/how-to-upgrade-to-php
     $ sudo apt-get install php7.0
     $ sudo apt-get install php7.0-mysql
     
-Install Depedencies
+## Install Depedencies
 
     $ sudo apt-get install php7.0-zip 
     $ sudo apt-get install php7.0-curl 
@@ -29,7 +29,7 @@ Install Depedencies
  
 
 
-Php.ini
+## Php.ini
 
     $ php --ini
 
