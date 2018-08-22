@@ -134,7 +134,7 @@ Fast, secure and stylishly simple, the Ubuntu operating system is used by 20 mil
     $ sudo mkdir /var/www/html
     $ sudo vim /etc/rc.local
     
-    mount.vboxsf WWW /var/www/html vboxsf
+    sudo mount.vboxsf WWW /var/www/html vboxsf
     exit 0
 
 ## Moving or Sharing Boxes.
