@@ -10,5 +10,15 @@
 # Installation
 
     $ sudo apt-get install php7.2
+    $ php -v
 
 # Depedencies
+    $ sudo apt-get install php-pear
+    $ sudo apt-get install php7.2-curl
+    $ sudo apt-get install php7.2-dev
+    $ sudo apt-get install php7.2-gd
+    $ sudo apt-get install php7.2-mbstring
+    $ sudo apt-get install php7.2-zip
+    $ sudo apt-get install php7.2-mysql
+    $ sudo apt-get install php7.2-xml
+ 
