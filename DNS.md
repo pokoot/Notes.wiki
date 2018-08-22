@@ -6,7 +6,7 @@
 
     $ sudo vim /etc/hosts
 
-    127.0.0.1 sandbox.dev
+    127.0.0.1 sandbox
 
     // Restart to take effect
     $ sudo hostname sandbox
