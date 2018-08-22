@@ -3,7 +3,7 @@
     $ sudo apt-get update
     $ sudo apt-get upgrade
 
-# Bioni - PHP 7.2
+# Bionic - PHP 7.2
 
     $ sudo apt-get install php
     $ php -v
