@@ -2,12 +2,7 @@
 
 > [Symbolic Link + Long Path Fixes](http://www.palladiumconsulting.com/2015/06/vagrant-npm-webpack-mocha-karma-one-big-happy-family/)
 
-## Common Depedencies
-
-    $ sudo apt-get install php5-mcrypt
-    $ sudo apt-get install php5-gd
-    $ sudo apt-get install php5-curl
-    
+  
 
 ## Composer
 
