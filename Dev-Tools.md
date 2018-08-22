@@ -75,13 +75,15 @@
 
 ## Phpunit
 
-> http://phpunit.de
-
-    $ wget https://phar.phpunit.de/phpunit.phar
-    $ sudo mv phpunit.phar /usr/local/bin/phpunit
+> http://phpunit.de (Install base on php version). 
+   
+    // PHP 7.0
+    $ wget -O phpunit https://phar.phpunit.de/phpunit-6.phar
+    $ sudo mv phpunit /usr/local/bin/phpunit
     $ sudo chmod 775 /usr/local/bin/phpunit
 
-    $ phpunit
+    $ phpunit --version
+    phpunit 6.5.12
 
 
 ## Node Js
