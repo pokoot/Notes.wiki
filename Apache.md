@@ -1,5 +1,7 @@
-The term Virtual Host refers to the practice of running more than one web site (such as website1.com and website2.com) on a single machine.
+## Installation 
 
+    $ sudo apt-get install apache2
+ 
 ## Create Website Directory 
 
     $ cd /var/www/html
