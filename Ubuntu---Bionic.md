@@ -1,4 +1,4 @@
-# Static Ip Address
+## Static Ip Address
 
     network: 
         ethernets: 
