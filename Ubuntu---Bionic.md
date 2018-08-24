@@ -32,3 +32,4 @@
     sudo mount -t vboxsf WWW /var/www/html
     exit 0
 
+    $ sudo reboot
