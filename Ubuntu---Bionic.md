@@ -1,7 +1,7 @@
 ## Version As Of Writing
 
-   $ lsb_release -a
-   Ubuntu 18.04.1 LTS
+    $ lsb_release -a
+    Ubuntu 18.04.1 LTS
 
 ## Static Ip Address
 
