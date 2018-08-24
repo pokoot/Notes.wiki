@@ -13,3 +13,10 @@
     
     $ sudo netplan apply    
     $ sudo netplan --debug apply
+
+## Adding RC local
+
+    $ printf '%s\n' '#!/bin/bash' 'exit 0' | sudo tee -a /etc/rc.local
+    $ sudo chmod +x /etc/rc.local
+    $ sudo reboot
+
