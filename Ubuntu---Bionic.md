@@ -1,3 +1,8 @@
+## Version As Of Writing
+
+   $ lsb_release -a
+   Ubuntu 18.04.1 LTS
+
 ## Static Ip Address
 
     network: 
@@ -21,7 +26,8 @@
     $ sudo reboot    
     
 ## Auto Mount Shared Folder On Startup
-
+  
+    $ sudo apt-add-repository multiverse && sudo apt-get update
     $ sudo apt-get install virtualbox-guest-utils
 
     $ sudo mv /var/www/html /var/www/html_original
