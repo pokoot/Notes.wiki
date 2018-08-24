@@ -18,5 +18,17 @@
 
     $ printf '%s\n' '#!/bin/bash' 'exit 0' | sudo tee -a /etc/rc.local
     $ sudo chmod +x /etc/rc.local
-    $ sudo reboot
+    $ sudo reboot    
+    
+## Auto Mount Shared Folder on Startup
+
+    $ sudo apt-get install virtualbox-guest-utils
+
+    $ sudo mv /var/www/html /var/www/html_original
+    $ sudo mkdir /var/www/html
+    $ sudo vim /etc/rc.local
+    
+    sleep 10
+    sudo mount -t vboxsf WWW /var/www/html
+    exit 0
 
