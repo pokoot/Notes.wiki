@@ -25,7 +25,7 @@ We wIll be using `github` as our scm. Signup and register at [github.com](http:/
     $ cd ~/.ssh
     $ ssh-keygen -t rsa -C "pokoot@gmail.com"
 
-Enter file in which to save the key (/home/vagrant/.ssh/id_rsa):  
+Enter file in which to save the key (/home/web/.ssh):  
 `github-pokoot`  
 `github-groovey`  
 `bitbucket-pokoot`  
