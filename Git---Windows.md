@@ -69,10 +69,9 @@ Ctrl+C to finish
 
 ## Test
 
-    ssh github-pokoot
-    ssh github-groovey
-    ssh bitbucket-pokoot
- 
+    $ ssh -T git@github-pokoot
+    $ ssh -T git@github-groovey
+    $ ssh -T git@bitbucket-pokoot
 
 ## Cloning
 
