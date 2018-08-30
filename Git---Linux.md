@@ -70,6 +70,8 @@ Enter same passphrase again:
     $ cat ~/.ssh/github-groovey.pub
     $ cat ~/.ssh/bitbucket-pokoot.pub
 
+    Github.com > Settings > SSH and GPG keys > New SSH Keys
+
 ## Test Everything Out
 
     $ ssh -T git@github-pokoot
