@@ -39,3 +39,21 @@
     exit 0
 
     $ sudo reboot
+
+
+## Symbolick Links
+
+    Give shared folder access to symbolic links.
+
+    Start -> Run: secpol.msc  
+    Browse to: Security Settings -> Local Policies -> User Rights Assignments  
+    Double-click Create symbolic links  
+    Add yourself to the list of allowed users  
+
+    Disable UAC  
+
+    Start -> Control Panel -> User Accounts  
+    Change User Account Control settings  
+    Slide the slider down to Never notify  
+  
+    Finally, reboot for these changes to take effect.  
