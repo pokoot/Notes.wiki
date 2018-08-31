@@ -16,7 +16,7 @@
         ServerName groovey.test
         ServerAlias www.groovey.test
 
-        DocumentRoot /var/www/html/Groovey
+        DocumentRoot /var/www/html/Groovey/public
   
         <Directory /var/www/html/Groovey/public>
             Options Indexes FollowSymLinks MultiViews
