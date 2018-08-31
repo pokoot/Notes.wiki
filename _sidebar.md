@@ -20,7 +20,7 @@
 [[PHP FPM]]  
 [[Mysql]]  
 [[Groovey]]  
-[[Apache]]  
+[[Apache 2]]  
 [[Mongodb]]  
 [[Hadoop]]  
 [[Codeigniter]]  
