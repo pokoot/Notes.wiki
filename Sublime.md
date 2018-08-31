@@ -18,8 +18,8 @@ https://packagecontrol.io/browse/popular
 ## Settings - User
 
     {
-	"color_scheme": "Packages/User/SublimeLinter/Monokai (SL).tmTheme",
-	"font_size": 11,
+	"color_scheme": "Packages/Color Scheme - Default/Monokai.sublime-color-scheme",
+	"font_size": 13,
 	"highlight_line": false,
 	"highlight_modified_tabs": true,
 	"ignored_packages":
