@@ -76,6 +76,7 @@ Ctrl+C to finish
 ## Cloning
 
     git clone git@github-groovey:groovey/Test.git
+    git clone git@bitbucket-pokoot:pokoot/Groovey.git Groovey
 
 
 ## FAQ and Tutorials
