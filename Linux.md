@@ -11,6 +11,8 @@ Most common package I used.
     $ sudo apt-get install tree
     $ sudo apt-get install vim
     $ sudo apt-get install vnstat
+    $ sudo apt-get install zip
+    $ sudo apt-get install unzip
 
 ## Tuning For Network Heavy Load
 
