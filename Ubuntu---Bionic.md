@@ -57,3 +57,9 @@
     Slide the slider down to Never notify  
   
     Finally, reboot for these changes to take effect.  
+
+## Symbolic Links (Alternative).
+   
+    On cmd (administrator), c:\Program Files\Oracle\VirtualBox>
+
+    VBoxManage.exe setextradata SANDBOX-PHP72 VBoxInternal2/SharedFoldersEnableSymlinksCreate/WWW 1
