@@ -13,16 +13,12 @@
 
     <VirtualHost *:80>
         ServerAdmin webmaster@localhost
-        ServerName groovey.dev
-        ServerAlias www.groovey.dev
+        ServerName groovey.test
+        ServerAlias www.groovey.test
 
         DocumentRoot /var/www/html/Groovey
-
-        <Directory />
-            Options FollowSymLinks
-            AllowOverride None
-        </Directory>
-        <Directory /var/www/html/Groovey>
+  
+        <Directory /var/www/html/Groovey/public>
             Options Indexes FollowSymLinks MultiViews
             AllowOverride None
             Order allow,deny
@@ -47,8 +43,8 @@
 
 > C:\Windows\System32\drivers\etc\hosts
 
-    192.168.1.200 groovey.dev
+    192.168.1.100 groovey.test
 
 ## Test it
 
-> http://groovey.dev
+> http://groovey.test
