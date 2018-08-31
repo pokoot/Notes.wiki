@@ -78,4 +78,9 @@ Enter same passphrase again:
     $ ssh -T git@github-groovey
     $ ssh -T git@bitbucket-pokoot
 
+## Cloning
+
+    git clone git@github-groovey:groovey/Test.git
+    git clone git@bitbucket-pokoot:pokoot/Groovey.git Groovey
+
  
