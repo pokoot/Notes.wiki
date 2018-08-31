@@ -64,4 +64,4 @@
 
     VBoxManage.exe setextradata SANDBOX-PHP72 VBoxInternal2/SharedFoldersEnableSymlinksCreate/WWW 1
 
-    Article Link: https://ahtik.com/fixing-your-virtualbox-shared-folder-symlink-error/
+   Article Link: https://ahtik.com/fixing-your-virtualbox-shared-folder-symlink-error/
