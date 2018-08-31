@@ -66,8 +66,8 @@
 
 > http://phpunit.de (Install base on php version). 
    
-    // PHP 7.0
-    $ wget -O phpunit https://phar.phpunit.de/phpunit-6.phar
+    // PHP 7.2
+    $ wget -O phpunit https://phar.phpunit.de/phpunit-7.phar
     $ sudo mv phpunit /usr/local/bin/phpunit
     $ sudo chmod 775 /usr/local/bin/phpunit
 
