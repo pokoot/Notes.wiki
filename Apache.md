@@ -22,7 +22,7 @@
             Options FollowSymLinks
             AllowOverride None
         </Directory>
-        <Directory /var/www/html/Sandbox>
+        <Directory /var/www/html/Groovey>
             Options Indexes FollowSymLinks MultiViews
             AllowOverride None
             Order allow,deny
@@ -34,10 +34,11 @@
 
 ## Enable Site
 
-    $ sudo a2ensite groovey
-    $ sudo service apache2 reload
     $ sudo a2enmod rewrite
     $ sudo service apache2 restart
+    $ sudo a2ensite groovey
+    $ sudo service apache2 reload
+    
 
 ## Edit Windows Host File
 
