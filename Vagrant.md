@@ -60,10 +60,9 @@ Then create a folder ./www
     Double-click Create symbolic links  
     Add yourself to the list of allowed users  
 
-
     Disable UAC  
 
-    Start -> Control Panel -> Uer Accounts  
+    Start -> Control Panel -> User Accounts  
     Change User Account Control settings  
     Slide the slider down to Never notify  
   
