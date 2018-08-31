@@ -2,32 +2,27 @@
 
     $ sudo apt-get install apache2
  
-## Create Website Directory 
-
-    $ cd /var/www/html
-    $ mkdir www.sandbox.com
-
 ## Config Template
 
-    $ sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/www.sandbox.com.conf
+    $ sudo touch /etc/apache2/sites-available/groovey.conf
 
 
 ## Configuration Example
 
-    $ sudo vi /etc/apache2/sites-available/www.sandbox.com
+    $ sudo vi /etc/apache2/sites-available/groovey.conf
 
     <VirtualHost *:80>
         ServerAdmin webmaster@localhost
-        ServerName sandbox.com
-        ServerAlias www.sandbox.com
+        ServerName groovey.dev
+        ServerAlias www.groovey.dev
 
-        DocumentRoot /var/www/html/www.sandbox.com
+        DocumentRoot /var/www/html/Groovey
 
         <Directory />
             Options FollowSymLinks
             AllowOverride None
         </Directory>
-        <Directory /var/www/html/www.sandbox.com>
+        <Directory /var/www/html/Sandbox>
             Options Indexes FollowSymLinks MultiViews
             AllowOverride None
             Order allow,deny
@@ -39,7 +34,7 @@
 
 ## Enable Site
 
-    $ sudo a2ensite www.sandbox.com
+    $ sudo a2ensite groovey
     $ sudo service apache2 reload
     $ sudo a2enmod rewrite
     $ sudo service apache2 restart
@@ -48,8 +43,8 @@
 
 > C:\Windows\System32\drivers\etc\hosts
 
-    192.168.1.200 www.sandbox.com
+    192.168.1.200 groovey.dev
 
 ## Test it
 
-> http://www.sandbox.com
+> http://groovey.dev
