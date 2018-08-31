@@ -19,6 +19,16 @@
     // To unistall global packages
     $ composer global remove phpunit/phpunit
 
+## Phpcs Fixer
+
+> https://github.com/FriendsOfPHP/PHP-CS-Fixer
+
+    $ composer global require friendsofphp/php-cs-fixer
+    $ php-cs-fixer fix phpinfo.php
+    $ php-cs-fixer fix src --level=psr2 --dry-run
+    $ php-cs-fixer fix src --level=symfony 
+
+
 ## Iniscan
 
 > https://github.com/psecio/iniscan
@@ -37,16 +47,6 @@
 
     $ phpcs --standard=PSR2 test.php
     $ phpcbf --standard=PSR2 test.php
-
-## Phpcs Fixer
-
-> https://github.com/FriendsOfPHP/PHP-CS-Fixer
-
-    $ composer global require friendsofphp/php-cs-fixer
-    $ php-cs-fixer fix phpinfo.php
-    $ php-cs-fixer fix src --level=psr2 --dry-run
-    $ php-cs-fixer fix src --level=symfony 
-
 
 ## Phploc
 
