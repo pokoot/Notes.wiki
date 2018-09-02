@@ -19,6 +19,9 @@
     // To unistall global packages
     $ composer global remove phpunit/phpunit
 
+    // Dumps the autoloader
+    $ composer dump-autoload -o
+
 ## Phpcs Fixer
 
 > https://github.com/FriendsOfPHP/PHP-CS-Fixer
