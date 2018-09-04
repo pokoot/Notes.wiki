@@ -20,9 +20,9 @@
   
         <Directory /var/www/html/Groovey/public>
             Options Indexes FollowSymLinks MultiViews
-            AllowOverride None
+            AllowOverride All
             Order allow,deny
-            allow from all
+            Allow from all
         </Directory>
 
     </VirtualHost>
