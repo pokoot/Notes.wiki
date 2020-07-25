@@ -2,7 +2,7 @@
 
 [[Start]]  
 [[Version]]  
-[[Ubuntu]]  
+[[Ubuntu - Trusty]]  
 [[Ubuntu - Bionic]]  
 [[Dev Tools]]  
 [[Sublime]]  
