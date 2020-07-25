@@ -5,18 +5,25 @@
 
 ## Static Ip Address
    
-    sudo vim /etc/netplan/50-cloud-init.yaml
+    $ sudo vim /etc/netplan/50-cloud-init.yaml
 
-    network: 
-        ethernets: 
-            enp0s3: 
-                addresses: [192.168.1.100/24] 
+    network:
+        ethernets:
+            enp0s3:
+                dhcp4: true
+                match:
+                    macaddress: 02:28:76:2f:c2:b7
+                set-name: enp0s3
+            enp0s8:
+                addresses: [192.168.10.20/24]
+                gateway4: 192.168.10.1
                 dhcp4: no
-                dhcp6: no
-                gateway: 192.168.1.1
+                optional: true
                 nameservers:
                     addresses: [8.8.8.8, 8.8.4.4]
-        version: 2 
+
+        version: 2
+
     
     $ sudo netplan apply    
     $ sudo netplan --debug apply
