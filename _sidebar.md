@@ -22,7 +22,6 @@
 [[Groovey]]  
 [[Apache 2]]  
 [[Mongodb]]  
-[[Hadoop]]  
 [[Codeigniter]]  
 [[Bootstrap]]  
 [[Laravel 4.2]]  
@@ -47,3 +46,4 @@
 [[Samba]]  
 [[Exim]]  
 [[Beanstalkd]]  
+[[Hadoop]]  
