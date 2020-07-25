@@ -16,7 +16,7 @@
 [[Git - Linux]]   
 [[Nginx]]  
 [[PHP - 7.0]]  
-[[PHP 7.2]]    
+[[PHP - 7.2]]    
 [[PHP FPM]]  
 [[Mysql]]  
 [[Groovey]]  
