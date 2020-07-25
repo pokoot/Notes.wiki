@@ -4,11 +4,13 @@
     Ubuntu 18.04.1 LTS
 
 ## Static Ip Address
+   
+    sudo vim /etc/netplan/50-cloud-init.yaml
 
     network: 
         ethernets: 
             enp0s3: 
-                addresses[192.168.1.100/24] 
+                addresses: [192.168.1.100/24] 
                 dhcp4: no
                 dhcp6: no
                 gateway: 192.168.1.1
