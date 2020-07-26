@@ -89,11 +89,9 @@ Then create a folder ./www
 
 On windows using `putty`
 
-- Convert the `%USERPROFILE%\.vagrant.d\insecure_private_key` to .ppk using `PuTTYGen`
-  Example location: `C:\Users\User\.vagrant.d\insecure_private_key`
-- `Connection` > `SSH` > `Auth` > `Private key file`
-- Host: `88.88.88.88`
-- Port: `22`
+- Convert private_key file using `PuTTYGen`
+  Example location:  `E:\BOX\BIONIC-72\.vagrant\machines\default\virtualbox`
+- Add ppk file to putty: `Connection` > `SSH` > `Auth` > `Private key file`   
 - Default user: `vagrant`
  
 
