@@ -14,7 +14,9 @@ Most common package I used.
     $ sudo apt-get install vnstat
 
 
-## Fixing swap file
+## Fixing Swap File
+
+    $ free -m
 
     https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-18-04
 
