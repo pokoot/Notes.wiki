@@ -90,8 +90,9 @@
     $ node -v 
 
 ## Npm Packages
-
 > https://npmjs.org/
+
+    Troubleshooting: [Click Here](https://askubuntu.com/questions/1088662/npm-depends-node-gyp-0-10-9-but-it-is-not-going-to-be-installed)
 
     $ sudo apt-get install npm
 
