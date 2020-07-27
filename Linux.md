@@ -6,13 +6,13 @@
 
 Most common package I used.
 
-    $ sudo apt-get install tcpdump 
-    $ sudo apt-get install htop
-    $ sudo apt-get install tree
-    $ sudo apt-get install vim
-    $ sudo apt-get install vnstat
     $ sudo apt-get install zip
     $ sudo apt-get install unzip
+    $ sudo apt-get install tcpdump 
+    $ sudo apt-get install htop
+    $ sudo apt-get install tree 
+    $ sudo apt-get install vnstat
+
 
 ## Fixing swap file
 
