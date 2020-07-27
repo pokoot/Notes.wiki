@@ -1,7 +1,7 @@
 **Table of Contents:**
 
 [[Start]]  
-[[Version]] 
+[[Version]]  
 [[Virtualbox]]  
 [[Vagrant]]   
 [[Ubuntu - Trusty]]  
