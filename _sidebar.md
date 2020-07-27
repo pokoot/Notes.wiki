@@ -8,7 +8,7 @@
 [[Ubuntu - Bionic]]  
 [[PHP - 7.0]]  
 [[PHP - 7.2]]   
-[[PHP FPM]]  
+[[PHP - FPM]]  
 [[Apache 2]]  
 [[Dev Tools]]  
 [[Sublime]]  
