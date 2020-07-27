@@ -14,6 +14,10 @@ Most common package I used.
     $ sudo apt-get install zip
     $ sudo apt-get install unzip
 
+## Fixing swap file
+
+    https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-18-04
+
 ## Tuning For Network Heavy Load
 
     $ sudo sysctl -w net.core.somaxconn=100000
