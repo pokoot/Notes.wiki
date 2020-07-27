@@ -17,7 +17,8 @@ Most common package I used.
 ## Fixing Swap File
 
     $ free -m
-
+    
+    Tutorial for Bionic 18.04
     https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-18-04
 
 ## Tuning For Network Heavy Load
