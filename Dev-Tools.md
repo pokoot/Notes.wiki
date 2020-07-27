@@ -75,7 +75,7 @@
     $ sudo chmod 775 /usr/local/bin/phpunit
 
     $ phpunit --version
-    phpunit 6.5.12
+    phpunit 7.5.20
 
 
 ## Node Js
