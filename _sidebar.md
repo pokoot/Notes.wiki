@@ -11,7 +11,6 @@
 [[PHP - FPM]]  
 [[Apache 2]]  
 [[Dev Tools]]  
-[[Sublime]]  
 [[Vim]]     
 [[Linux]]  
 [[Git - Windows]]  
@@ -27,12 +26,13 @@
 [[Laravel - 4]]  
 [[Laravel - 5]]  
 [[Laravel - 7]]  
-[[PhpStorm]]  
 [[Redis]]  
 [[Percona]]  
 [[Benchmark]]  
 [[Docker]]  
 [[Atom]]  
+[[Sublime]]  
+[[PhpStorm]]  
 
 **Archive**
 
