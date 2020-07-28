@@ -5,3 +5,6 @@
     laravel 
     minimap
     
+## Settings - tabs
+
+    Untick - Enable MRU Tab Switching
