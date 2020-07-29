@@ -14,4 +14,5 @@ Software Version (Windows 7 - July 2020)
 * TortoiseGit - 2.7.0.0
 * Gitbash - 2.18.0.windows.1
 * Vagrant Guest Additions - 5.2.34
+* NodeJS - 8.10.0
 * NPM - 6.14.7
