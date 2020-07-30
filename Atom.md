@@ -4,6 +4,10 @@
     ide-php
     laravel 
     minimap
+    language-blade
+    docblockr
+    highlight-selected
+ 
     
 ## Settings - tabs
 
