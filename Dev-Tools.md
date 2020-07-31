@@ -26,7 +26,10 @@
 
 > https://github.com/FriendsOfPHP/PHP-CS-Fixer
 
-    $ composer global require friendsofphp/php-cs-fixer
+    $ wget https://cs.symfony.com/download/php-cs-fixer-v2.phar -O php-cs-fixer
+    $ sudo chmod a+x php-cs-fixer
+    $ sudo mv php-cs-fixer /usr/local/bin/php-cs-fixer
+
     $ php-cs-fixer fix phpinfo.php
     $ php-cs-fixer fix src --level=psr2 --dry-run
     $ php-cs-fixer fix src --level=symfony 
