@@ -11,6 +11,7 @@
     atom-alignment    
     pigments
     emmet
+    autoclose-html
 
  
     
