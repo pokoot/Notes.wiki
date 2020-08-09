@@ -10,6 +10,7 @@
     jshint
     atom-alignment    
     pigments
+    emmet
 
  
     
