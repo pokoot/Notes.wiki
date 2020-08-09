@@ -9,6 +9,7 @@
     highlight-selected
     jshint
     atom-alignment    
+    pigments
 
  
     
