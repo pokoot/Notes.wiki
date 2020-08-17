@@ -12,6 +12,7 @@
     pigments
     emmet
     autoclose-html
+    goto-definition
 
  
     
