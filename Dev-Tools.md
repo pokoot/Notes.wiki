@@ -84,6 +84,10 @@
 ## Node Js
 
 > http://nodejs.org
+   
+    Updte: Install nodejs via nvm
+    https://github.com/nvm-sh/nvm
+  
 
     $ sudo apt-get update
     $ sudo apt-get install nodejs
