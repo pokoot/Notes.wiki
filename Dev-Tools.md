@@ -98,7 +98,6 @@
     $ sudo apt-get install npm
     $ sudo npm install -g npm@latest
 
-    $ sudo npm install bower -g
     $ sudo npm install gulp-cli -g
     $ sudo npm install jshint  -g
     $ sudo npm install csslint -g
@@ -106,6 +105,7 @@
     $ sudo npm install html-inspector -g
     $ sudo npm install less -g
     $ sudo npm install browserify -g
+    $ sudo npm install -g @vue/cli
 
 
     On Project Depedencies
