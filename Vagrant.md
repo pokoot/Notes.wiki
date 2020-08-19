@@ -106,3 +106,7 @@ On windows using `putty`
     $ vagrant reload  
 
 
+## NodeJS known issues with shared folder.
+    http://perrymitchell.net/article/npm-symlinks-through-vagrant-windows/
+
+    The solution to create a shared folder and do a symlink to the shared folder.
