@@ -12,7 +12,7 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
 
 ## Timezone
 
-    sudo timedatectl set-timezone
+    sudo timedatectl set-timezone Asia/Singapore
 
 
 ## Configuration
