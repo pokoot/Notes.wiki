@@ -10,6 +10,9 @@ We will be using Mysql as our primary datatabase. Mysql is an open-source relati
     $ sudo mysql_install_db
     $ sudo /usr/bin/mysql_secure_installation
 
+## Timezone
+
+    sudo timedatectl set-timezone
 
 
 ## Configuration
