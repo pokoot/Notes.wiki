@@ -1,3 +1,8 @@
+## Version 
+
+Vagrant 2.2.6
+Virtual Box 5.2.20
+
 https://releases.hashicorp.com/vagrant/
 
 ## Root Access
