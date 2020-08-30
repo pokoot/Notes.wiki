@@ -1,17 +1,58 @@
-## Tutorials
+### Docker
 
-[Video 1](https://www.youtube.com/watch?v=umJYDAYxZys)  
-[Tutorial 1](http://www.syncano.com/getting-started-docker/)  
-[Tutorial 2](https://serversforhackers.com/getting-started-with-docker/)
+    $ docker images
 
-## Installation 
+    $ docker pull mysql
+    $ docker pull mysql:5.7
 
-    $ sudo apt-get update
-    $ sudo apt-get install docker.io
+    // Show a running docker containers
+    $ docker ps
+    $ docker ps -a
 
-## Common Commands
+    // Shows non running docker containers
+    docker ps -f "status=exited"
 
-    // Rearch images
-    $ sudo docker search -s 100 mysql
+    // Remove image
+    $ docker rmi mysql:5.7
+    $ docker rmi 718a6da099d8 
 
-    $ sudo docker pull mysql:latest
+    // Removing a container
+    $ docker st op random_name
+    $ docker rm random_name
+
+    or 
+
+    $ docker rm -f random_name
+
+    // Run an image and become containers
+    // -d is (daemon) meaning running on background
+    $ docker run -d mysql
+
+    // Port forwarding from my host port (9090) and my container port (80)
+    $ docker run -d -p 9090:80 nginx:alpine
+    $ docker run -d -p 80:80 nginx:alpine        
+    
+    // Running on docker toolbox
+    $ docker-machine ip default
+    192.168.99.101
+
+    // Creating images from a dockerfile (./)
+    $ docker build --tag centos_apache:v1 ./
+    $ docker build --tag centos_apache:v2 -f Dockerfile_v2 ./    
+    $ docker run -d -p 80:80 --name centos_v1 centos_apache:v1
+    $ docker run -d -p 443:443 --name app app:v1
+
+    // Going inside a container (ti = terminal interactive)
+    $ docker exec -ti app bash
+
+    // Remove unused containers
+    $ docker system prune
+    $ docker rmi $(dock docker images -f dangling=true -q)
+
+    // See log files
+    $ docker logs app
+
+  
+
+
+    
