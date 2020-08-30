@@ -5,18 +5,18 @@
     $ docker pull mysql
     $ docker pull mysql:5.7
 
-    // Show a running docker containers
+### Show a running docker containers
     $ docker ps
     $ docker ps -a
 
-    // Shows non running docker containers
+### Shows non running docker containers
     docker ps -f "status=exited"
 
-    // Remove image
+### Remove image
     $ docker rmi mysql:5.7
     $ docker rmi 718a6da099d8 
 
-    // Removing a container
+### Removing a container
     $ docker st op random_name
     $ docker rm random_name
 
@@ -24,15 +24,14 @@
 
     $ docker rm -f random_name
 
-    // Run an image and become containers
-    // -d is (daemon) meaning running on background
+### Run an image and become containers, -d is (daemon) meaning running on background
     $ docker run -d mysql
 
-    // Port forwarding from my host port (9090) and my container port (80)
+### Port forwarding from my host port (9090) and my container port (80)
     $ docker run -d -p 9090:80 nginx:alpine
     $ docker run -d -p 80:80 nginx:alpine        
     
-    // Running on docker toolbox
+### Running on docker toolbox
     $ docker-machine ip default
     192.168.99.101
 
@@ -42,10 +41,10 @@
     $ docker run -d -p 80:80 --name centos_v1 centos_apache:v1
     $ docker run -d -p 443:443 --name app app:v1
 
-    // Going inside a container (ti = terminal interactive)
+### Going inside a container (ti = terminal interactive)
     $ docker exec -ti app bash
 
-    // Remove unused containers
+### Remove unused containers
     $ docker system prune
     $ docker rmi $(dock docker images -f dangling=true -q)
 
