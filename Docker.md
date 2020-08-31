@@ -73,6 +73,8 @@
     docker info | grep -i root
     /mnt/sda1/var/lib/docker
 
-
+### Network
+    docker network ls
+    docker network inspect bridge
 
 
