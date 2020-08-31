@@ -51,6 +51,8 @@
     // See log files
     $ docker logs app
 
+### Copy files to container
+    $ docker cp test.html container_name:/var/www/html/test.html
   
 
 
