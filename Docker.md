@@ -62,5 +62,9 @@
 ### Copy files from the container to local host
     $ docker cp app:/etc/php.ini ./
 
-### Turn a container to an image
+### Make a container to an image
     $ docker commit app app:latest   
+
+### Volumes
+    $ docker create volume mysql_volume
+
