@@ -54,6 +54,6 @@
 ### Copy files to container
     $ docker cp test.html container_name:/var/www/html/test.html
   
-
-
+### Copy files from the container to local host
+    $ docker cp container_name:/var/www/html/test.html ./test.html
     
