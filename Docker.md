@@ -66,5 +66,13 @@
     $ docker commit app app:latest   
 
 ### Volumes
-    $ docker create volume mysql_volume
+    $ docker volume create mysql_volume
+    $ docker volume ls 
+
+### Volume location
+    docker info | grep -i root
+    /mnt/sda1/var/lib/docker
+
+
+
 
