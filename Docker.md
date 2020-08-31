@@ -3,7 +3,6 @@
     docker-machine start
     docker-machine restart
 
-
 ### Docker
 
     $ docker images
