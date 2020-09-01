@@ -68,13 +68,16 @@
 ### Volumes
     $ docker volume create mysql_volume
     $ docker volume ls 
+    $ docker volume prune
 
 ### Volume location
     docker info | grep -i root
     /mnt/sda1/var/lib/docker
 
 ### Network
-    docker network ls
-    docker network inspect bridge
+    $ docker network ls
+    $ docker network inspect bridge
+    $ docker network prune  
+  
 
 
