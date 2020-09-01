@@ -71,7 +71,7 @@
     $ docker volume prune
 
 ### Volume location
-    docker info | grep -i root
+    $ docker info | grep -i root
     /mnt/sda1/var/lib/docker
 
 ### Network
