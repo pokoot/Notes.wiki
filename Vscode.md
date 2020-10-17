@@ -7,3 +7,7 @@ Extensions
     Atom one dark
     Vscode icons
  
+Setting up ESLINT + Prettier + Airbnb 
+
+    https://www.youtube.com/watch?v=SydnKbGc7W8&ab_channel=TraversyMedia
+
