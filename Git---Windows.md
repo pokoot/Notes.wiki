@@ -1,9 +1,9 @@
 ## Windows Clients
 
     TortoiseGIT : 2.7.0.0-64bit
-    https://download.tortoisegit.org/tgit/
+    https://download.tortoisegit.org/tgit
 
-    Msysgit: 2.8.3-64-bit
+    Git for windows: 2.30.1
     https://github.com/msysgit/msysgit/releases
 
 
